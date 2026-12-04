@@ -46,5 +46,6 @@ refresh.addEventListener('click',()=>{
 });
 function advance(event){event.preventDefault();if(limit>=filtered().length)return;page++;limit+=6;render();}
 document.getElementById('loadMore').addEventListener('click',advance);
-document.getElementById('language').addEventListener('change',event=>{location.href=`./repeat-${event.target.value.toLowerCase()}.html`;});
+document.getElementById('language').addEventListener('change',event=>{const locale=event.target.value.toLowerCase();
+  location.href=event.target.dataset.route === 'orders' ? '/orders/'+locale : `./repeat-${locale}.html`;});
 render();

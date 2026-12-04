@@ -13,6 +13,8 @@ copy = json.loads((DEST / 'repeat-copy.json').read_text())
 digest = hashlib.sha256((DEST / 'repeat-demo.css').read_bytes() + (DEST / 'repeat-demo.js').read_bytes()).hexdigest()[:12]
 refresh = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20 6v5h-5M4 18v-5h5"/><path d="M6.1 6.1A8 8 0 0 1 20 11M4 13a8 8 0 0 0 13.9 4.9"/></svg>'
 search = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg>'
+orders = ROOT / 'orders'
+orders.mkdir(exist_ok=True)
 for locale, c in copy.items():
     e = escape
     options = ''.join(f'<option value="{key}"{" selected" if key == locale else ""}>{name}</option>' for key, name in LANGUAGES)
@@ -28,7 +30,12 @@ for locale, c in copy.items():
 <div class="table-wrap"><table><thead><tr><th scope="col">{e(c['order'])}</th><th scope="col">{e(c['product'])}</th><th scope="col">{e(c['status'])}</th><th scope="col">{e(c['time'])}</th></tr></thead><tbody id="orderRows"></tbody></table></div>
 <footer class="table-footer"><p id="showing" role="status" aria-live="polite"></p><div><button id="loadMore" type="button">{e(c['more'])}</button></div></footer></section></main>
 <script type="application/json" id="demoCopy">{data}</script><script src="./repeat-demo.js?v={digest}" defer></script></body></html>'''
-    (DEST / f'repeat-{locale.lower()}.html').write_text(page)
+    slug = locale.lower()
+    (DEST / f'repeat-{slug}.html').write_text(page)
+    clean = page.replace(f'href="./repeat-{slug}.html"', f'href="/orders/{slug}"')
+    clean = clean.replace('id="language"', 'id="language" data-route="orders"')
+    clean = clean.replace('./repeat-demo.', '/preview_demo/repeat-demo.')
+    (orders / f'{slug}.html').write_text(clean)
 
 video_copy = json.loads((DEST / 'video-copy.json').read_text())
 template = (DEST / 'video-en-us.html').read_text()

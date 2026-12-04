@@ -1,2 +1,5 @@
 https://auto-refresh.pages.dev/*
   X-Robots-Tag: noindex
+
+/orders/*
+  X-Robots-Tag: noindex, nofollow
