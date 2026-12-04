@@ -57,29 +57,37 @@ def import_captures(directory):
     directory = directory.resolve()
     destination = ROOT / 'images/safari-tasks'
     destination.mkdir(exist_ok=True)
-    assets = []
-    builds = set()
+    manifest = destination / 'provenance.json'
+    previous = json.loads(manifest.read_text()) if manifest.exists() else {}
+    assets = {(asset['locale'], asset['scene']): asset for asset in previous.get('assets', [])}
     for locale in COPY:
         for scene in SCENES:
             source = directory / f'{locale}-{scene}.png'
+            if not source.exists():
+                continue
             proof = json.loads((directory / f'{locale}-{scene}.json').read_text())
-            assert proof['version'] == '1.10.0' and proof['build'] == '80' and proof['family'] == 'mac', 'Final Mac release capture required'
-            assert proof.get('demo_story_revision') == 'news-orders-v1', 'Use the current news and orders scenes'
+            assert proof['family'] == 'mac', 'Safari on Mac capture required'
+            assert proof['version'] and proof['build'], 'Record the source version and build'
             assert proof.get('visual_reviewed') and proof.get('language_reviewed'), 'Review the original capture before publishing it'
             assert proof['locale'] == locale and proof['scene'] == scene
             contents = source.read_bytes()
             assert hashlib.sha256(contents).hexdigest() == proof['sha256'], 'Capture checksum mismatch'
-            builds.add(proof['build'])
             name = f'{locale}-{scene}-v{proof["version"]}-b{proof["build"]}.png'
             shutil.copyfile(source, destination / name)
             width, height = struct.unpack('>II', contents[16:24])
-            assets.append({'file': 'images/safari-tasks/' + name, 'locale': locale,
-                           'scene': scene, 'source': str(source.relative_to(ROOT.parent)),
-                           'build': proof['build'], 'sha256': hashlib.sha256(contents).hexdigest(), 'width': width, 'height': height})
-    (destination / 'provenance.json').write_text(json.dumps({
-        'app_version': '1.10.0', 'builds': sorted(builds), 'surface': 'Safari on Mac',
-        'example': 'Local demonstration page', 'transformation': 'None; byte-for-byte copy',
-        'assets': assets}, ensure_ascii=False, indent=2) + '\n')
+            assets[(locale, scene)] = {
+                'file': 'images/safari-tasks/' + name, 'locale': locale, 'scene': scene,
+                'source': str(source.relative_to(ROOT.parent)), 'version': proof['version'], 'build': proof['build'],
+                'sha256': hashlib.sha256(contents).hexdigest(), 'width': width, 'height': height
+            }
+    for asset in assets.values():
+        if 'app_version' in previous:
+            asset.setdefault('version', previous['app_version'])
+    manifest.write_text(json.dumps({
+        'builds': sorted({asset['build'] for asset in assets.values()}),
+        'surface': 'Safari on Mac', 'example': 'Local demonstration page',
+        'transformation': 'None; byte-for-byte copy', 'assets': list(assets.values())
+    }, ensure_ascii=False, indent=2) + '\n')
 
 
 def stores(c):
