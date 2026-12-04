@@ -12,7 +12,7 @@ Download links have localized accessible names and explicit App Store / Chrome W
 
 ## Design and content
 
-The shared design system is in `../website-design-system/` and the earlier editable design draft is in `../website-design/`. The system preserves the product blue, system typography, and original icon, and adds website semantic colors and layout rules. `style/foundations.css` is generated from that system; `style/site.css` owns the shared layout and `style/landing.css` defines the homepage composition. No frontend framework or build dependencies are needed.
+The shared design system is in `../website-design-system/` and the earlier editable design draft is in `../website-design/`. The system uses the icon’s amber-orange palette, system typography and original icon, with warm charcoal surfaces in dark appearance. `style/foundations.css` is generated from that system; `style/site.css` owns the shared layout and `style/landing.css` defines the homepage composition. No frontend framework or build dependencies are needed.
 
 Localized landing-page copy lives in `scripts/site-copy.json`. Step-by-step help, troubleshooting and page descriptions live in `scripts/help-copy.json`. To regenerate the 48 localized pages and four default pages:
 

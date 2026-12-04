@@ -49,7 +49,7 @@ h1,h2,h3,p,figure{margin:0}h1{font-size:clamp(40px,5.3vw,72px);font-weight:750;l
 /* The Safari and Chrome editions have separate feature availability. */
 .release-note { margin-block: 14px 20px; padding: 12px 16px; border-inline-start: 3px solid var(--web-action); background: var(--surface); border-radius: 0 8px 8px 0; font-size: .875rem; line-height: 1.6; color: var(--text); }
 [dir="rtl"] .release-note { border-radius: 8px 0 0 8px; }
-@media (prefers-color-scheme: dark) { .release-note { background: #172538; color: #e1eaf7; } }
+@media (prefers-color-scheme: dark) { .release-note { background: #2b201c; color: #f2e6db; } }
 .help-contents{display:grid;gap:4px;margin-top:32px;padding:24px;border:1px solid var(--border);border-radius:var(--radius-m);max-width:780px}
 .help-contents h2{font-size:20px;letter-spacing:0;margin-bottom:8px}.help-contents a{display:flex;align-items:center;min-height:44px;overflow-wrap:anywhere}
 .help-page{overflow-wrap:break-word}.help-page :is(p,li){hyphens:auto}.help-page .section{max-width:780px}.help-page .platform-guides{margin-top:24px}.help-page h2{overflow-wrap:anywhere}

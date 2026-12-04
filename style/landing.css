@@ -1,22 +1,37 @@
-/* The interactive sketch and the unaltered Safari captures share a blue palette,
-   but have distinct frames so visitors can tell the two experiences apart. */
 .landing {
-  --stage-glow: rgba(255, 255, 255, .32);
+  --stage-glow: rgba(249, 171, 51, .36);
+  --stage-base: var(--web-action);
   --stage-ring: #ffffff59;
   --demo-paper: #fff;
-  --demo-ink: #17243b;
-  --demo-chrome: #f2f4f9;
-  --demo-line: #dce1e9;
-  --demo-muted: #515d71;
-  --demo-control: #f6f8fc;
-  --demo-control-ink: #273b65;
-  --demo-control-border: #808b9a;
+  --demo-ink: #302725;
+  --demo-chrome: #f7f4f1;
+  --demo-line: #e5ddd6;
+  --demo-muted: #62554e;
+  --demo-control: #faf6f2;
+  --demo-control-ink: #483830;
+  --demo-control-border: #8a7f78;
   --demo-success: #32705b;
-  --night-link: #adcbff;
-  --night-active: #243761;
-  --night: #101d3b;
-  --night-line: #384665;
-  --night-quiet: #becae2;
+  --night-link: #ffb074;
+  --night-active: #382824;
+  --night: #211a1e;
+  --night-line: #4d3e3d;
+  --night-quiet: #d4c4bb;
+}
+@media (prefers-color-scheme: dark) {
+  .landing {
+    --stage-base: var(--night);
+    --stage-glow: rgba(245, 155, 86, .12);
+    --stage-ring: rgba(245, 155, 86, .08);
+    --demo-paper: var(--web-surface);
+    --demo-ink: var(--web-ink);
+    --demo-chrome: #2b2324;
+    --demo-line: var(--web-line);
+    --demo-muted: #cbbeb8;
+    --demo-control: var(--input-bg);
+    --demo-control-ink: var(--web-ink);
+    --demo-control-border: var(--control-border);
+    --demo-success: #9bc8af;
+  }
 }
 .opening {
   display: grid;
@@ -49,11 +64,11 @@
   align-content: center;
   padding: clamp(28px, 4.8vw, 70px) clamp(24px, 4.5vw, 64px);
   min-height: clamp(365px, 33vw, 465px);
-  background: radial-gradient(ellipse at 25% 10%, var(--stage-glow), transparent 70%), var(--web-action);
+  background: radial-gradient(ellipse at 25% 10%, var(--stage-glow), transparent 68%), var(--stage-base);
   color: var(--demo-ink);
   border-radius: var(--radius-section);
   overflow: hidden;
-  color-scheme: light;
+  color-scheme: light dark;
 }
 .demo-stage::before {
   content: "";
@@ -63,10 +78,10 @@
   background: repeating-radial-gradient(circle at 60% 54%, transparent 0 38px, var(--stage-ring) 39px, transparent 40px 65px);
 }
 .mini-browser {
-  border: 1px solid #ffffffc0;
+  border: 1px solid var(--demo-line);
   border-radius: 13px;
   background: var(--demo-paper);
-  box-shadow: 0 18px 42px #16266242;
+  box-shadow: 0 18px 42px #44231042;
   overflow: hidden;
 }
 .window-line {
@@ -110,7 +125,7 @@
   font-size: 13px;
   line-height: 1.35;
 }
-.order-list bdi { font: 11px/1.4 ui-monospace, monospace; color: #5c6880; }
+.order-list bdi { font: 11px/1.4 ui-monospace, monospace; color: var(--demo-muted); }
 .order-list strong { font-weight: 600; }
 .order-list li span { color: var(--demo-success); font-size: 11px; }
 .order-list li span::before { content: ""; display: inline-block; width: 6px; height: 6px; margin-inline-end: 5px; border-radius: 50%; background: #389577; }
@@ -123,11 +138,11 @@
   flex-wrap: wrap;
   margin: -5px -14px 0;
   padding: var(--space-3) var(--space-4);
-  border: 1px solid #435577;
+  border: 1px solid var(--night-line);
   border-radius: 12px;
   background: var(--night);
   color: #fff;
-  box-shadow: 0 9px 24px #1e285040;
+  box-shadow: 0 9px 24px #31221c40;
 }
 .demo-player[data-pending-init] { visibility: hidden; }
 .demo-player strong, .demo-player bdi { display: block; font-size: 13px; }
@@ -150,7 +165,7 @@
 .running .demo-player button i { clip-path: none; border-radius: 1px; }
 @media (prefers-reduced-motion: no-preference) {
   .arrived { animation: arrive .55s ease-out; }
-  @keyframes arrive { from { background: #d7e9ff; transform: translateY(-3px); } }
+  @keyframes arrive { from { background: var(--panel-soft); transform: translateY(-3px); } }
 }
 .showcase {
   display: grid;
@@ -187,7 +202,7 @@
 .mode-panel .ipad-capture img { height: auto; aspect-ratio: 4 / 3; object-fit: cover; object-position: top; }
 .mode-panel figcaption { margin-block: 9px 22px; color: var(--night-quiet); font-size: 12px; }
 .mode-panel h3 { font-size: 24px; }
-.mode-panel p { margin-top: 6px; color: #d5dfef; line-height: 1.55; }
+.mode-panel p { margin-top: 6px; color: #e8dcd5; line-height: 1.55; }
 .showcase .text-link { color: var(--night-link); }
 .showcase :focus-visible, .demo-player :focus-visible { outline-color: var(--night-link); }
 .landing .setup-section { padding: 0; background: none; }

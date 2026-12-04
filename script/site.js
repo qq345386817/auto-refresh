@@ -102,7 +102,7 @@ function enableDemo(stage) {
     render();
     list.firstElementChild?.classList.add('arrived');
     if (matchMedia('(prefers-reduced-motion: no-preference)').matches) {
-      refresh.animate([{ backgroundColor: '#b7d9ff', transform: 'scale(.92)' }, { transform: 'scale(1)' }], { duration: 250 });
+      refresh.animate([{ backgroundColor: '#ffd9b8', color: '#1f120a', transform: 'scale(.92)' }, { transform: 'scale(1)' }], { duration: 250 });
     }
   });
   filter.addEventListener('change', render);
