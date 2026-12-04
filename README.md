@@ -6,7 +6,7 @@ Static website for Auto Refresh & Clicker. The Apple app runs webpage tasks on i
 
 The homepage opens with a playable order-list example. Visitors can change the filter, refresh once, or start and stop repeated clicks every three seconds. The timer stops when the demo leaves view or the page is hidden. Order labels and products use the existing localized preview data.
 
-The landing pages offer three task guides. Where localized Safari captures are available, the mode selector shows the original image at full size. The Safari on Mac 1.10.0 (80) capture dimensions and SHA-256 values are in `images/safari-tasks/provenance.json`. Workflow images in `images/web-workflows-v2/` show the Mac app. The Hindi and Russian images come from the 2.0.1 macOS preview recordings.
+The landing pages offer three task guides. Each language has three screenshots of the Safari extension running on a localized demo page. The Hindi and Russian sets and the German auto-refresh screenshot were taken in an iPad simulator. The other task screenshots were taken in Safari on Mac. Select an image to open the original at full size. The build checks every screenshot against `images/safari-tasks/provenance.json`. The separate workflow images in `images/web-workflows-v2/` show the Mac app.
 
 Download links have localized accessible names and explicit App Store / Chrome Web Store destinations. Prices are left to the stores.
 
@@ -24,7 +24,7 @@ python3 scripts/check_seo.py
 From the parent app project, sync the design-system values and import original release captures when required:
 
 ```sh
-python3 auto-refresh/scripts/build_site.py --tokens website-design-system/tokens.json --import-captures release/1.10.0/captures80/mac
+python3 auto-refresh/scripts/build_site.py --tokens website-design-system/tokens.json --import-captures release/2.0.3/website-safari-ipad
 ```
 
 Ordinary builds reuse the selected images already present in the website. Old `images/popup-previews/` files remain for compatibility but are no longer used by the landing pages. The generator preserves canonical links, hreflang groups, original privacy-policy body content, and support contact information. Each help page has its own description and title, platform setup directions, three numbered task walkthroughs, troubleshooting and a support handoff. Homepage task links lead directly to the corresponding help sections. The instructions explain returning to the extension after selecting a target, waits after each click, full-page reloads, repeated icon clicks, applying changes and stopping. Do not describe a preview or removed feature in page metadata.

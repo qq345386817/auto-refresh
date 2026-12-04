@@ -412,7 +412,7 @@
   "de-DE": {
     "title": "Webseiten in der App und in Safari bedienen",
     "description": "Webseiten in der App und in Safari bedienen · Wie verwende ich die Schritte vom letzten Mal? Was passiert, wenn sich der Name einer Schaltfläche ändert?",
-    "intro": "Öffnen Sie auf der Startseite „Webseite in der App öffnen“ und rufen Sie Ihre Bestellliste über ein Lesezeichen oder den Verlauf auf. Für eine bereits in Safari geöffnete Seite können Sie die Erweiterung nutzen.",
+    "intro": "Öffne auf der Startseite „Webseite in der App öffnen“ und rufe deine Bestellliste über ein Lesezeichen oder den Verlauf auf. Für eine bereits in Safari geöffnete Seite kannst du die Erweiterung nutzen.",
     "toc": "Auf dieser Seite",
     "enable": "Safari · Chrome",
     "links": [
@@ -424,71 +424,71 @@
       {
         "intro": "Für Dashboards oder Statusseiten, die vollständig neu geladen werden sollen. Dieses Beispiel verwendet zehn Sekunden.",
         "steps": [
-          "Öffnen Sie die Webseite und die Erweiterung. Wählen Sie Automatische Aktualisierung.",
-          "Wählen Sie die Vorgabe für 10 Sekunden oder geben Sie ein anderes Intervall in ganzen Sekunden größer als null ein.",
-          "Starten Sie die Aufgabe. Prüfen Sie den Laufstatus und den abnehmenden Countdown. Nach Ablauf des Intervalls wird die Seite neu geladen.",
-          "Öffnen Sie die Erweiterung im selben Tab erneut, um die Aufgabe zu prüfen oder zu stoppen. Das Schließen des Erweiterungsfensters beendet die Aufgabe nicht."
+          "Öffne die Webseite und die Erweiterung. Wähle Automatische Aktualisierung.",
+          "Wähle die Vorgabe für 10 Sekunden oder gib ein anderes Intervall in ganzen Sekunden größer als null ein.",
+          "Starte die Aufgabe. Prüfe den Laufstatus und den abnehmenden Countdown. Nach Ablauf des Intervalls wird die Seite neu geladen.",
+          "Öffne die Erweiterung im selben Tab erneut, um die Aufgabe zu prüfen oder zu stoppen. Das Schließen des Erweiterungsfensters beendet die Aufgabe nicht."
         ],
-        "note": "Ein vollständiges Neuladen kann Filter oder ungespeicherte Einstellungen zurücksetzen. Hat die Seite eine eigene Aktualisierungsschaltfläche, versuchen Sie Wiederholt klicken."
+        "note": "Ein vollständiges Neuladen kann Filter oder ungespeicherte Einstellungen zurücksetzen. Hat die Seite eine eigene Aktualisierungsschaltfläche, versuch es mit dem Modus „Wiederholt klicken“."
       },
       {
         "intro": "Für Seiten, die vor einem Klick oder einer Folge von Klicks neu geladen werden müssen.",
         "steps": [
-          "Wählen Sie Aktualisieren und klicken. Wählen Sie im ersten Schritt eine Schaltfläche oder einen Link direkt auf der Seite aus oder geben Sie den Titel ein. Beide Wege bestimmen das Klickziel.",
-          "Öffnen Sie nach der Auswahl auf der Seite die Erweiterung erneut. Die Auswahl allein betätigt die Schaltfläche nicht. Legen Sie die Wartezeit nach diesem Klick fest, zum Beispiel 3 Sekunden.",
-          "Fügen Sie bei Bedarf weitere Schritte hinzu. Sie werden in nummerierter Reihenfolge ausgeführt. Jede Wartezeit folgt dem jeweiligen Klick; nach der letzten beginnt die nächste Aktualisierung. Legen Sie für jeden Schritt ein Klicklimit fest. Fehlt das Ziel, wird der Schritt nach der nächsten Aktualisierung erneut versucht.",
-          "Starten Sie die Aufgabe. Zuerst lädt die Seite neu, danach folgen die Klicks. Prüfen Sie das Ergebnis. Öffnen Sie die Erweiterung zum Stoppen erneut oder bearbeiten Sie die Schritte und übernehmen Sie die Änderungen."
+          "Wähle Aktualisieren und klicken. Wähle im ersten Schritt eine Schaltfläche oder einen Link direkt auf der Seite aus oder gib den Titel ein. Beide Wege bestimmen das Klickziel.",
+          "Öffne nach der Auswahl auf der Seite die Erweiterung erneut. Die Auswahl allein betätigt die Schaltfläche nicht. Lege die Wartezeit nach diesem Klick fest, zum Beispiel 3 Sekunden.",
+          "Füge bei Bedarf weitere Schritte hinzu. Die Schritte werden der Reihe nach ausgeführt. Jede Wartezeit folgt dem jeweiligen Klick; nach der letzten beginnt die nächste Aktualisierung. Lege für jeden Schritt ein Klicklimit fest. Fehlt das Ziel, wird der Schritt nach der nächsten Aktualisierung erneut versucht.",
+          "Starte die Aufgabe. Zuerst lädt die Seite neu, danach folgen die Klicks. Prüfe das Ergebnis. Öffne die Erweiterung zum Stoppen erneut oder bearbeite die Schritte und übernimm die Änderungen."
         ],
-        "note": "Lässt sich ein Ziel nach dem Neuladen nicht zuverlässig erkennen, geben Sie den Schaltflächentext ein oder wählen Sie eine Schaltfläche mit eindeutigem Namen. Dieser Modus lädt die gesamte Seite neu."
+        "note": "Lässt sich ein Ziel nach dem Neuladen nicht zuverlässig erkennen, gib den Schaltflächentext ein oder wähle eine Schaltfläche mit eindeutigem Namen. Dieser Modus lädt die gesamte Seite neu."
       },
       {
         "intro": "Für Listen mit eigenem Aktualisierungssymbol, deren Filter durch ein Neuladen der ganzen Seite zurückgesetzt würden.",
         "steps": [
-          "Stellen Sie die Filter auf der Webseite ein. Öffnen Sie die Erweiterung und wählen Sie Wiederholt klicken.",
-          "Geben Sie ein Klickintervall ein, zum Beispiel 5 Sekunden. Wählen Sie über die Schaltflächen- oder Linkauswahl das Aktualisierungssymbol der Liste aus. Sichtbarer Text ist dafür nicht erforderlich.",
-          "Öffnen Sie nach der Auswahl die Erweiterung erneut, wie im Hinweis auf der Seite beschrieben. Prüfen Sie das ausgewählte Ziel und starten Sie die Aufgabe.",
-          "Prüfen Sie, ob sich die Liste aktualisiert und die Filter wie erwartet funktionieren. In der erneut geöffneten Erweiterung sehen Sie den Countdown zum nächsten Klick, die Klickanzahl und die Stoppfunktion."
+          "Stelle die Filter auf der Webseite ein. Öffne die Erweiterung und wähle Wiederholt klicken.",
+          "Gib ein Klickintervall ein, zum Beispiel 5 Sekunden. Wähle über die Schaltflächen- oder Linkauswahl das Aktualisierungssymbol der Liste aus. Sichtbarer Text ist dafür nicht erforderlich.",
+          "Öffne nach der Auswahl die Erweiterung erneut, wie im Hinweis auf der Seite beschrieben. Prüfe das ausgewählte Ziel und starte die Aufgabe.",
+          "Prüfe, ob sich die Liste aktualisiert und die Filter wie erwartet funktionieren. In der erneut geöffneten Erweiterung siehst du den Countdown zum nächsten Klick, die Klickanzahl und die Stoppfunktion."
         ],
-        "note": "Dieser Modus fordert kein Neuladen an. Die Schaltfläche führt aber weiterhin ihre eigene Webseitenaktion aus und kann dadurch die Seite verändern. Nach einem Seitenwechsel oder einer Änderung des Ziels wählen Sie es vor dem Neustart erneut aus."
+        "note": "Dieser Modus fordert kein Neuladen an. Die Schaltfläche führt aber weiterhin ihre eigene Webseitenaktion aus und kann dadurch die Seite verändern. Nach einem Seitenwechsel oder einer Änderung des Ziels wähle es vor dem Neustart erneut aus."
       }
     ],
     "troubleshooting": "Wenn etwas nicht funktioniert",
     "issues": [
       [
         "Die Erweiterung fehlt in Safari auf dem Mac",
-        "Öffnen Sie die installierte Mac-App mindestens einmal und prüfen Sie Safari → Einstellungen → Erweiterungen. Erforderlich sind macOS 12 oder neuer und Safari 15.4 oder neuer. Fehlt sie auch nach einem Safari-Neustart, nennen Sie dem Support die Versionen und die Installationsquelle."
+        "Öffne die installierte Mac-App mindestens einmal und prüfe Safari → Einstellungen → Erweiterungen. Erforderlich sind macOS 12 oder neuer und Safari 15.4 oder neuer. Fehlt sie auch nach einem Safari-Neustart, nenne dem Support die Versionen und die Installationsquelle."
       ],
       [
         "Die Aufgabe startet nicht",
-        "Öffnen Sie eine normale http- oder https-Webseite und erlauben Sie der Erweiterung in Safari den Zugriff auf diese Website. Browsereinstellungen, neue Tabs und manche geschützten Seiten unterstützen keine Aufgaben. Beachten Sie die Fehlermeldung in der Erweiterung."
+        "Öffne eine normale http- oder https-Webseite und erlaube der Erweiterung in Safari den Zugriff auf diese Website. Browsereinstellungen, neue Tabs und manche geschützten Seiten unterstützen keine Aufgaben. Beachte die Fehlermeldung in der Erweiterung."
       ],
       [
         "Die Schaltfläche ist nicht verfügbar oder mehrere passen",
-        "Prüfen Sie, ob die Schaltfläche sichtbar und aktiviert ist. Wählen Sie dann die genaue Schaltfläche in der Erweiterung erneut aus. Nach Seitenänderungen kann ein gespeichertes Ziel ungültig sein. Ein Titel, der auf mehrere Schaltflächen passt, ist nicht eindeutig."
+        "Prüfe, ob die Schaltfläche sichtbar und aktiviert ist. Wähle dann die genaue Schaltfläche in der Erweiterung erneut aus. Nach Seitenänderungen kann ein gespeichertes Ziel ungültig sein. Ein Titel, der auf mehrere Schaltflächen passt, ist nicht eindeutig."
       ],
       [
         "Intervall oder Konfiguration werden abgelehnt",
-        "Verwenden Sie ganze Sekunden größer als null und füllen Sie alle Klickschritte aus. Übernehmen Sie Änderungen an einer laufenden Aufgabe und prüfen Sie anschließend die aktive Konfiguration in der Aufgabenübersicht."
+        "Verwende ganze Sekunden größer als null und fülle alle Klickschritte aus. Übernimm Änderungen an einer laufenden Aufgabe und prüfe anschließend die aktive Konfiguration in der Aufgabenübersicht."
       ],
       [
         "Die Aufgabe pausiert auf iPhone oder iPad",
-        "Lassen Sie Safari im Vordergrund und das Gerät entsperrt. iOS und iPadOS können Browseraufgaben im Hintergrund oder bei gesperrtem Gerät aussetzen. Ein dauerhafter Hintergrundbetrieb ist nicht garantiert."
+        "Lass Safari im Vordergrund und das Gerät entsperrt. iOS und iPadOS können Browseraufgaben im Hintergrund oder bei gesperrtem Gerät aussetzen. Ein dauerhafter Hintergrundbetrieb ist nicht garantiert."
       ]
     ],
-    "contactTitle": "Brauchen Sie weitere Hilfe?",
-    "contactBody": "Nennen Sie Gerät, System-, Browser- und App-Version, Aufgabenmodus und die vollständige Fehlermeldung. Bei internen oder privaten Websites genügt eine Beschreibung der Schaltfläche und des Verhaltens. Die Adresse oder vertrauliche Daten müssen Sie nicht teilen.",
+    "contactTitle": "Brauchst du weitere Hilfe?",
+    "contactBody": "Nenne Gerät, System-, Browser- und App-Version, Aufgabenmodus und die vollständige Fehlermeldung. Bei internen oder privaten Websites genügt eine Beschreibung der Schaltfläche und des Verhaltens. Die Adresse oder vertrauliche Daten musst du nicht teilen.",
     "contactLink": "Support kontaktieren",
-    "supportDescription": "Hilfe zu Einrichtung, Website-Berechtigungen, Käufen und Aufgabenfehlern in Auto Refresh & Clicker. Supportadresse und Angaben für Ihre Anfrage.",
-    "privacyDescription": "Wie die App Besuche auf Ihrem Gerät speichert, wie Sie den Verlauf pausieren oder löschen und wo die Browser-Erweiterung ihre Einstellungen speichert.",
+    "supportDescription": "Hilfe zu Einrichtung, Website-Berechtigungen, Käufen und Aufgabenfehlern in Auto Refresh & Clicker. Supportadresse und Angaben für deine Anfrage.",
+    "privacyDescription": "Wie die App Besuche auf deinem Gerät speichert, wie du den Verlauf pausierst oder löschst und wo die Browser-Erweiterung ihre Einstellungen speichert.",
     "workflowQuestion": "Wie verwende ich die Schritte vom letzten Mal?",
     "wildcardQuestion": "Was passiert, wenn sich der Name einer Schaltfläche ändert?",
-    "foreground": "Die App und Safari verwenden getrennte Website-Anmeldungen. Lassen Sie die App aktiv und das Webfenster sichtbar. Starten Sie den Ablauf nach einem App-Wechsel oder dem Minimieren des Fensters erneut. Die Safari-Erweiterung benötigt Website-Zugriff und Safari 15.4 oder neuer. Safari kann Tabs im Hintergrund anhalten.",
-    "wildcards": "Wählen Sie ein Symbol direkt aus oder geben Sie den Namen einer Schaltfläche oder eines Links ein. Aktivieren Sie Platzhalter und ersetzen Sie den veränderlichen Teil des Namens durch ein *. Für die Ausführung muss genau ein verfügbares Element passen.",
-    "mobileForeground": "Die App und Safari verwenden getrennte Website-Anmeldungen. Lassen Sie die App während eines Ablaufs im Vordergrund. Starten Sie den Ablauf nach einem App-Wechsel oder dem Sperren des Geräts erneut. Die Safari-Erweiterung benötigt Website-Zugriff. Safari kann Tabs im Hintergrund anhalten.",
+    "foreground": "Die App und Safari verwenden getrennte Website-Anmeldungen. Lass die App aktiv und das Webfenster sichtbar. Starte den Ablauf nach einem App-Wechsel oder dem Minimieren des Fensters erneut. Die Safari-Erweiterung benötigt Website-Zugriff und Safari 15.4 oder neuer. Safari kann Tabs im Hintergrund anhalten.",
+    "wildcards": "Wähle ein Symbol direkt aus oder gib den Namen einer Schaltfläche oder eines Links ein. Aktiviere Platzhalter und ersetze den veränderlichen Teil des Namens durch ein *. Für die Ausführung muss genau ein verfügbares Element passen.",
+    "mobileForeground": "Die App und Safari verwenden getrennte Website-Anmeldungen. Lass die App während eines Ablaufs im Vordergrund. Starte den Ablauf nach einem App-Wechsel oder dem Sperren des Geräts erneut. Die Safari-Erweiterung benötigt Website-Zugriff. Safari kann Tabs im Hintergrund anhalten.",
     "workflowSteps": [
-      "Wählen Sie „Webseite in der App öffnen“, öffnen Sie Ihre Seite und fügen Sie ein Lesezeichen hinzu.",
-      "Öffnen Sie „Diese Seite automatisieren“. Wählen Sie „Wiederholt klicken“ und das Aktualisieren-Symbol der Liste. Stellen Sie das Intervall ein, geben Sie dem Ablauf unter „Abläufe für diese Seite“ einen Namen und speichern Sie die Einstellungen.",
-      "Rufen Sie beim nächsten Mal dieselbe Adresse über das Lesezeichen auf, einschließlich Suchparametern und URL-Fragment. Wählen Sie „Ablauf laden“, prüfen Sie die Schritte und klicken Sie auf „Start“. Mit „Stoppen“ beenden Sie den Ablauf."
+      "Wähle „Webseite in der App öffnen“, öffne deine Seite und füge ein Lesezeichen hinzu.",
+      "Öffne „Diese Seite automatisieren“. Wähle „Wiederholt klicken“ und das Aktualisieren-Symbol der Liste. Stelle das Intervall ein, gib dem Ablauf unter „Abläufe für diese Seite“ einen Namen und speichere die Einstellungen.",
+      "Rufe beim nächsten Mal dieselbe Adresse über das Lesezeichen auf, einschließlich Suchparametern und URL-Fragment. Wähle „Ablauf laden“, prüfe die Schritte und klicke auf „Start“. Mit „Stoppen“ beendest du den Ablauf."
     ]
   },
   "fr-FR": {

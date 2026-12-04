@@ -1,9 +1,9 @@
 {
-  "app_version": "1.10.0",
   "builds": [
-    "80"
+    "80",
+    "92"
   ],
-  "surface": "Safari on Mac",
+  "surface": "Safari",
   "example": "Local demonstration page",
   "transformation": "None; byte-for-byte copy",
   "assets": [
@@ -15,7 +15,9 @@
       "build": "80",
       "sha256": "7bce6a2ac309f7ee23b599b7c4fc426e4030de0f804ab43a61c43b53dd6808c2",
       "width": 1280,
-      "height": 800
+      "height": 800,
+      "family": "mac",
+      "version": "1.10.0"
     },
     {
       "file": "images/safari-tasks/en-US-01-refresh-click-v1.10.0-b80.png",
@@ -25,7 +27,9 @@
       "build": "80",
       "sha256": "5a0a729fe12a4951b1200cedd27362a904d794735c5cee2e3ecdc5ea821d41d7",
       "width": 1280,
-      "height": 800
+      "height": 800,
+      "family": "mac",
+      "version": "1.10.0"
     },
     {
       "file": "images/safari-tasks/en-US-04-repeat-click-v1.10.0-b80.png",
@@ -35,7 +39,9 @@
       "build": "80",
       "sha256": "c3b5b28a20b98ef33181f3d05fab269319fcd27743b067b0f6e495ac7cfc7d31",
       "width": 1280,
-      "height": 800
+      "height": 800,
+      "family": "mac",
+      "version": "1.10.0"
     },
     {
       "file": "images/safari-tasks/zh-Hans-02-auto-refresh-v1.10.0-b80.png",
@@ -45,7 +51,9 @@
       "build": "80",
       "sha256": "984b2f31da194cf0928f0a08b432a4f41b7cd741b08c283f83609794f41d63b9",
       "width": 1280,
-      "height": 800
+      "height": 800,
+      "family": "mac",
+      "version": "1.10.0"
     },
     {
       "file": "images/safari-tasks/zh-Hans-01-refresh-click-v1.10.0-b80.png",
@@ -55,7 +63,9 @@
       "build": "80",
       "sha256": "b06f95f200c45d0e6a8e7d2e27962691c52bec0fc99b9708a135ce1160b22ed1",
       "width": 1280,
-      "height": 800
+      "height": 800,
+      "family": "mac",
+      "version": "1.10.0"
     },
     {
       "file": "images/safari-tasks/zh-Hans-04-repeat-click-v1.10.0-b80.png",
@@ -65,7 +75,9 @@
       "build": "80",
       "sha256": "050fbcb1b6d460574fb625ca4453d0f3ed602e591c197780829110d67ab28f9c",
       "width": 1280,
-      "height": 800
+      "height": 800,
+      "family": "mac",
+      "version": "1.10.0"
     },
     {
       "file": "images/safari-tasks/zh-Hant-02-auto-refresh-v1.10.0-b80.png",
@@ -75,7 +87,9 @@
       "build": "80",
       "sha256": "5cafaf12aaaa2dfc835769a4de2336b76d05c6dc793c41329622ba73822f84f5",
       "width": 1280,
-      "height": 800
+      "height": 800,
+      "family": "mac",
+      "version": "1.10.0"
     },
     {
       "file": "images/safari-tasks/zh-Hant-01-refresh-click-v1.10.0-b80.png",
@@ -85,7 +99,9 @@
       "build": "80",
       "sha256": "87fe71245e14d620f91d1a594dc22901c7517e78ae9c22bca56e54fb2894b850",
       "width": 1280,
-      "height": 800
+      "height": 800,
+      "family": "mac",
+      "version": "1.10.0"
     },
     {
       "file": "images/safari-tasks/zh-Hant-04-repeat-click-v1.10.0-b80.png",
@@ -95,7 +111,9 @@
       "build": "80",
       "sha256": "9dc6a90e2c84cf0c76ed150c7c99b0f18384fab68a556f83135164d0405afbfd",
       "width": 1280,
-      "height": 800
+      "height": 800,
+      "family": "mac",
+      "version": "1.10.0"
     },
     {
       "file": "images/safari-tasks/ja-02-auto-refresh-v1.10.0-b80.png",
@@ -105,7 +123,9 @@
       "build": "80",
       "sha256": "440409fbe9b117b7f660387044f53d8685ea0ff7951ea5d6950b63badfbffa62",
       "width": 1280,
-      "height": 800
+      "height": 800,
+      "family": "mac",
+      "version": "1.10.0"
     },
     {
       "file": "images/safari-tasks/ja-01-refresh-click-v1.10.0-b80.png",
@@ -115,7 +135,9 @@
       "build": "80",
       "sha256": "7e5f8a2585ad9757a5809c67f2200f5f4c57ef1285fe279ecb8cec06509b54c0",
       "width": 1280,
-      "height": 800
+      "height": 800,
+      "family": "mac",
+      "version": "1.10.0"
     },
     {
       "file": "images/safari-tasks/ja-04-repeat-click-v1.10.0-b80.png",
@@ -125,7 +147,9 @@
       "build": "80",
       "sha256": "7810a55c432ec3d8242a8ade853359781702f81e3c435bb3e6826ef254dfff5f",
       "width": 1280,
-      "height": 800
+      "height": 800,
+      "family": "mac",
+      "version": "1.10.0"
     },
     {
       "file": "images/safari-tasks/ko-02-auto-refresh-v1.10.0-b80.png",
@@ -135,7 +159,9 @@
       "build": "80",
       "sha256": "780d9b5e306ac9a74b7b3e75e9e23fb402a40ca7e6f06c6e3e76d71416268b09",
       "width": 1280,
-      "height": 800
+      "height": 800,
+      "family": "mac",
+      "version": "1.10.0"
     },
     {
       "file": "images/safari-tasks/ko-01-refresh-click-v1.10.0-b80.png",
@@ -145,7 +171,9 @@
       "build": "80",
       "sha256": "ded3494aa40ad6e8dcac98f17e7f9517d73ff4a0bcdb3cab6dd3d0ce665f5034",
       "width": 1280,
-      "height": 800
+      "height": 800,
+      "family": "mac",
+      "version": "1.10.0"
     },
     {
       "file": "images/safari-tasks/ko-04-repeat-click-v1.10.0-b80.png",
@@ -155,17 +183,23 @@
       "build": "80",
       "sha256": "183c60197acbdd52dc70112df04c2ef49a9cc0b1f2524a5fdceda48031783344",
       "width": 1280,
-      "height": 800
+      "height": 800,
+      "family": "mac",
+      "version": "1.10.0"
     },
     {
-      "file": "images/safari-tasks/de-DE-02-auto-refresh-v1.10.0-b80.png",
+      "file": "images/safari-tasks/de-DE-02-auto-refresh-v2.0.3-b92.png",
       "locale": "de-DE",
       "scene": "02-auto-refresh",
-      "source": "release/1.10.0/captures80/mac/de-DE-02-auto-refresh.png",
-      "build": "80",
-      "sha256": "1e5998fe5b3b69413a6ad31ba44e8f7433d7a7414a84ab0a74fea831a175f8b0",
-      "width": 1280,
-      "height": 800
+      "family": "ipad",
+      "source": "release/2.0.3/website-safari-ipad/de-DE-02-auto-refresh.png",
+      "version": "2.0.3",
+      "build": "92",
+      "sha256": "8379f922df62a7476f166d6417735442aa37020e66f2133c6da120d541f51ad2",
+      "width": 2048,
+      "height": 2732,
+      "device": "iPad Air 13-inch (M4)",
+      "runtime": "iPadOS 27.2 Simulator"
     },
     {
       "file": "images/safari-tasks/de-DE-01-refresh-click-v1.10.0-b80.png",
@@ -175,7 +209,9 @@
       "build": "80",
       "sha256": "3bde9a3a140daa1f520021b6e4735be8f0ee7cb8413dfd263186fef11098ee2b",
       "width": 1280,
-      "height": 800
+      "height": 800,
+      "family": "mac",
+      "version": "1.10.0"
     },
     {
       "file": "images/safari-tasks/de-DE-04-repeat-click-v1.10.0-b80.png",
@@ -185,7 +221,9 @@
       "build": "80",
       "sha256": "641b9a3e3173c42a3d911d83832859c1fe6a5b144c2a1fc9f7f9843476df2b23",
       "width": 1280,
-      "height": 800
+      "height": 800,
+      "family": "mac",
+      "version": "1.10.0"
     },
     {
       "file": "images/safari-tasks/fr-FR-02-auto-refresh-v1.10.0-b80.png",
@@ -195,7 +233,9 @@
       "build": "80",
       "sha256": "10c32bf32bf8e338b7600ea3a4929c217d434bb73f767dcebb4566caaee10d6d",
       "width": 1280,
-      "height": 800
+      "height": 800,
+      "family": "mac",
+      "version": "1.10.0"
     },
     {
       "file": "images/safari-tasks/fr-FR-01-refresh-click-v1.10.0-b80.png",
@@ -205,7 +245,9 @@
       "build": "80",
       "sha256": "cc590f3a0059396ef3380a7ec540ce1e2ad62bb554f5a79c8829bf364ea6039e",
       "width": 1280,
-      "height": 800
+      "height": 800,
+      "family": "mac",
+      "version": "1.10.0"
     },
     {
       "file": "images/safari-tasks/fr-FR-04-repeat-click-v1.10.0-b80.png",
@@ -215,7 +257,9 @@
       "build": "80",
       "sha256": "242a37fc71045a853e8ce701a4b33baa1994ccbb18c8f5fd692d822d4fc953ad",
       "width": 1280,
-      "height": 800
+      "height": 800,
+      "family": "mac",
+      "version": "1.10.0"
     },
     {
       "file": "images/safari-tasks/es-ES-02-auto-refresh-v1.10.0-b80.png",
@@ -225,7 +269,9 @@
       "build": "80",
       "sha256": "9a2d8ba0c78daca3b7e77ffefd9264d370edd4192b8dc23a6b90523870aad1db",
       "width": 1280,
-      "height": 800
+      "height": 800,
+      "family": "mac",
+      "version": "1.10.0"
     },
     {
       "file": "images/safari-tasks/es-ES-01-refresh-click-v1.10.0-b80.png",
@@ -235,7 +281,9 @@
       "build": "80",
       "sha256": "4858f0a7414a2a22ec83b51df39896fdae7439fb26a5b96b118f626779ff0234",
       "width": 1280,
-      "height": 800
+      "height": 800,
+      "family": "mac",
+      "version": "1.10.0"
     },
     {
       "file": "images/safari-tasks/es-ES-04-repeat-click-v1.10.0-b80.png",
@@ -245,7 +293,9 @@
       "build": "80",
       "sha256": "0f318b440c937edbecef699e1c959f00209294fb0170fa464ec1fe6ad7de3a5c",
       "width": 1280,
-      "height": 800
+      "height": 800,
+      "family": "mac",
+      "version": "1.10.0"
     },
     {
       "file": "images/safari-tasks/pt-PT-02-auto-refresh-v1.10.0-b80.png",
@@ -255,7 +305,9 @@
       "build": "80",
       "sha256": "788b4ead6d2265778ca1241422b235c42f2e93e55d2cda5cfdc18f28f2845539",
       "width": 1280,
-      "height": 800
+      "height": 800,
+      "family": "mac",
+      "version": "1.10.0"
     },
     {
       "file": "images/safari-tasks/pt-PT-01-refresh-click-v1.10.0-b80.png",
@@ -265,7 +317,9 @@
       "build": "80",
       "sha256": "67dffd518d04e80449a80fb37cc4bfa976d82de7e5638634f65a32ad5a717baa",
       "width": 1280,
-      "height": 800
+      "height": 800,
+      "family": "mac",
+      "version": "1.10.0"
     },
     {
       "file": "images/safari-tasks/pt-PT-04-repeat-click-v1.10.0-b80.png",
@@ -275,7 +329,9 @@
       "build": "80",
       "sha256": "35f0404b73bbd7c206dcd47aa0c34ead6a3ed17e209e69ae370a43f8d7bb2363",
       "width": 1280,
-      "height": 800
+      "height": 800,
+      "family": "mac",
+      "version": "1.10.0"
     },
     {
       "file": "images/safari-tasks/ar-SA-02-auto-refresh-v1.10.0-b80.png",
@@ -285,7 +341,9 @@
       "build": "80",
       "sha256": "8f169a2f0585af422642cc9898d50810f64ccc2f3807cedbf8a54d51ba466367",
       "width": 1280,
-      "height": 800
+      "height": 800,
+      "family": "mac",
+      "version": "1.10.0"
     },
     {
       "file": "images/safari-tasks/ar-SA-01-refresh-click-v1.10.0-b80.png",
@@ -295,7 +353,9 @@
       "build": "80",
       "sha256": "cf2fcd4d8c1298ca137496cd470301dca38ad5bd9a8e12dd3b2ad40da630c5eb",
       "width": 1280,
-      "height": 800
+      "height": 800,
+      "family": "mac",
+      "version": "1.10.0"
     },
     {
       "file": "images/safari-tasks/ar-SA-04-repeat-click-v1.10.0-b80.png",
@@ -305,7 +365,93 @@
       "build": "80",
       "sha256": "58266d03d9110ecfb005701919a6287a5d90bb2d45f59c44f3f850b64522c612",
       "width": 1280,
-      "height": 800
+      "height": 800,
+      "family": "mac",
+      "version": "1.10.0"
+    },
+    {
+      "file": "images/safari-tasks/hi-02-auto-refresh-v2.0.3-b92.png",
+      "locale": "hi",
+      "scene": "02-auto-refresh",
+      "family": "ipad",
+      "source": "release/2.0.3/website-safari-ipad/hi-02-auto-refresh.png",
+      "version": "2.0.3",
+      "build": "92",
+      "sha256": "01cdb8446321c197e726bf9ea554c264e363e575cbc29eacc7cb74caaa691364",
+      "width": 2048,
+      "height": 2732,
+      "device": "iPad Air 13-inch (M4)",
+      "runtime": "iPadOS 27.2 Simulator"
+    },
+    {
+      "file": "images/safari-tasks/hi-01-refresh-click-v2.0.3-b92.png",
+      "locale": "hi",
+      "scene": "01-refresh-click",
+      "family": "ipad",
+      "source": "release/2.0.3/website-safari-ipad/hi-01-refresh-click.png",
+      "version": "2.0.3",
+      "build": "92",
+      "sha256": "c550ae03990dc6c3eaefa42ba36b404fa030cd3e058f21f0c9d3ba26b3eb9dcb",
+      "width": 2048,
+      "height": 2732,
+      "device": "iPad Air 13-inch (M4)",
+      "runtime": "iPadOS 27.2 Simulator"
+    },
+    {
+      "file": "images/safari-tasks/hi-04-repeat-click-v2.0.3-b92.png",
+      "locale": "hi",
+      "scene": "04-repeat-click",
+      "family": "ipad",
+      "source": "release/2.0.3/website-safari-ipad/hi-04-repeat-click.png",
+      "version": "2.0.3",
+      "build": "92",
+      "sha256": "08cf8b970eb1952e1adac920ab7f56acaa7cdac74f714c5c9a17f49ffd4d3c81",
+      "width": 2048,
+      "height": 2732,
+      "device": "iPad Air 13-inch (M4)",
+      "runtime": "iPadOS 27.2 Simulator"
+    },
+    {
+      "file": "images/safari-tasks/ru-02-auto-refresh-v2.0.3-b92.png",
+      "locale": "ru",
+      "scene": "02-auto-refresh",
+      "family": "ipad",
+      "source": "release/2.0.3/website-safari-ipad/ru-02-auto-refresh.png",
+      "version": "2.0.3",
+      "build": "92",
+      "sha256": "a37a6dd0c5b58062c281d4ad8233a8bf7f5057d9fdbec404a96519ade4720e23",
+      "width": 2048,
+      "height": 2732,
+      "device": "iPad Air 13-inch (M4)",
+      "runtime": "iPadOS 27.2 Simulator"
+    },
+    {
+      "file": "images/safari-tasks/ru-01-refresh-click-v2.0.3-b92.png",
+      "locale": "ru",
+      "scene": "01-refresh-click",
+      "family": "ipad",
+      "source": "release/2.0.3/website-safari-ipad/ru-01-refresh-click.png",
+      "version": "2.0.3",
+      "build": "92",
+      "sha256": "ce165d7a3683dc4fe1f3971b45e4aeaeae7857831010a4c6bf6be7d777d1ecff",
+      "width": 2048,
+      "height": 2732,
+      "device": "iPad Air 13-inch (M4)",
+      "runtime": "iPadOS 27.2 Simulator"
+    },
+    {
+      "file": "images/safari-tasks/ru-04-repeat-click-v2.0.3-b92.png",
+      "locale": "ru",
+      "scene": "04-repeat-click",
+      "family": "ipad",
+      "source": "release/2.0.3/website-safari-ipad/ru-04-repeat-click.png",
+      "version": "2.0.3",
+      "build": "92",
+      "sha256": "30a56ffa5be30610bebe03478275f460ff0a43036d6613c39fa40daa40ca92e9",
+      "width": 2048,
+      "height": 2732,
+      "device": "iPad Air 13-inch (M4)",
+      "runtime": "iPadOS 27.2 Simulator"
     }
   ]
 }

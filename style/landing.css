@@ -1,8 +1,7 @@
 /* The interactive sketch and the unaltered Safari captures share a blue palette,
    but have distinct frames so visitors can tell the two experiences apart. */
 .landing {
-  --stage-blue: #536ff1;
-  --stage-glow: #859aff;
+  --stage-glow: rgba(255, 255, 255, .32);
   --stage-ring: #ffffff59;
   --demo-paper: #fff;
   --demo-ink: #17243b;
@@ -13,7 +12,6 @@
   --demo-control-ink: #273b65;
   --demo-control-border: #808b9a;
   --demo-success: #32705b;
-  --night-action: #315ed9;
   --night-link: #adcbff;
   --night-active: #243761;
   --night: #101d3b;
@@ -51,7 +49,7 @@
   align-content: center;
   padding: clamp(28px, 4.8vw, 70px) clamp(24px, 4.5vw, 64px);
   min-height: clamp(365px, 33vw, 465px);
-  background: radial-gradient(ellipse at 25% 10%, var(--stage-glow), transparent 70%), var(--stage-blue);
+  background: radial-gradient(ellipse at 25% 10%, var(--stage-glow), transparent 70%), var(--web-action);
   color: var(--demo-ink);
   border-radius: var(--radius-section);
   overflow: hidden;
@@ -141,14 +139,14 @@
   gap: 8px;
   min-height: 44px;
   padding: 8px 14px;
-  background: var(--night-action);
-  color: white;
+  background: var(--web-action);
+  color: var(--web-on-action);
   border: 1px solid var(--night-link);
   border-radius: 24px;
   font: 650 13px/1.3 var(--font-sans);
   cursor: pointer;
 }
-.demo-player button i { flex: none; width: 10px; height: 11px; background: white; clip-path: polygon(0 0, 100% 50%, 0 100%); }
+.demo-player button i { flex: none; width: 10px; height: 11px; background: currentColor; clip-path: polygon(0 0, 100% 50%, 0 100%); }
 .running .demo-player button i { clip-path: none; border-radius: 1px; }
 @media (prefers-reduced-motion: no-preference) {
   .arrived { animation: arrive .55s ease-out; }
@@ -184,9 +182,9 @@
 .mode-list a[aria-selected=true]::after { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--night-link); flex: none; }
 .mode-panel + .mode-panel { margin-top: 24px; }
 .mode-panel[role=tabpanel] { margin-top: 0; }
-.mode-panel-text { max-width: 58ch; }
 .mode-panel img { display: block; width: 100%; border-radius: 10px; }
 .mode-panel figure a { display: block; }
+.mode-panel .ipad-capture img { height: auto; aspect-ratio: 4 / 3; object-fit: cover; object-position: top; }
 .mode-panel figcaption { margin-block: 9px 22px; color: var(--night-quiet); font-size: 12px; }
 .mode-panel h3 { font-size: 24px; }
 .mode-panel p { margin-top: 6px; color: #d5dfef; line-height: 1.55; }

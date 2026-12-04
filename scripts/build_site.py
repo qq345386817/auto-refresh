@@ -68,26 +68,34 @@ def import_captures(directory):
             if not source.exists():
                 continue
             proof = json.loads((directory / f'{locale}-{scene}.json').read_text())
-            assert proof['family'] == 'mac', 'Safari on Mac capture required'
+            assert proof['family'] in ('mac', 'ipad'), 'Expected a Safari task capture'
+            assert proof['capture_surface'] == 'Safari', 'Safari extension window required'
             assert proof['version'] and proof['build'], 'Record the source version and build'
             assert proof.get('visual_reviewed') and proof.get('language_reviewed'), 'Review the original capture before publishing it'
             assert proof['locale'] == locale and proof['scene'] == scene
+            current = assets.get((locale, scene))
+            if current and int(current['build']) > int(proof['build']):
+                continue
             contents = source.read_bytes()
             assert hashlib.sha256(contents).hexdigest() == proof['sha256'], 'Capture checksum mismatch'
             name = f'{locale}-{scene}-v{proof["version"]}-b{proof["build"]}.png'
             shutil.copyfile(source, destination / name)
             width, height = struct.unpack('>II', contents[16:24])
             assets[(locale, scene)] = {
-                'file': 'images/safari-tasks/' + name, 'locale': locale, 'scene': scene,
+                'file': 'images/safari-tasks/' + name, 'locale': locale, 'scene': scene, 'family': proof['family'],
                 'source': str(source.relative_to(ROOT.parent)), 'version': proof['version'], 'build': proof['build'],
-                'sha256': hashlib.sha256(contents).hexdigest(), 'width': width, 'height': height
+                'sha256': proof['sha256'], 'width': width, 'height': height
             }
+            if proof['family'] == 'ipad':
+                assets[(locale, scene)]['device'] = proof['simulator']
+                assets[(locale, scene)]['runtime'] = proof['runtime']
     for asset in assets.values():
+        asset.setdefault('family', 'mac')
         if 'app_version' in previous:
             asset.setdefault('version', previous['app_version'])
     manifest.write_text(json.dumps({
         'builds': sorted({asset['build'] for asset in assets.values()}),
-        'surface': 'Safari on Mac', 'example': 'Local demonstration page',
+        'surface': 'Safari', 'example': 'Local demonstration page',
         'transformation': 'None; byte-for-byte copy', 'assets': list(assets.values())
     }, ensure_ascii=False, indent=2) + '\n')
 
@@ -171,15 +179,15 @@ def showcase(c, h, locale, prefix, assets, link_prefix=''):
     choices, panels = [], []
     for i, scene in enumerate(SCENES):
         label = e(c['tabs'][i])
-        localized = assets.get((locale, scene))
-        asset = localized or assets.get(('en-US', scene))
-        figure = ''
-        if asset:
-            file = prefix + asset['file']
-            figure = f'''<figure><a href="{file}" target="_blank" rel="noopener" aria-label="{e(c['openImage'])}"><img src="{file}" alt="{e(c['tabs'][i] + ' — ' + c['captureAlt'])}" width="{asset['width']}" height="{asset['height']}" loading="lazy" decoding="async"></a>
-          <figcaption>{e(c['caption'] if localized else c['fallbackCaption'])}</figcaption></figure>'''
+        asset = assets[(locale, scene)]
+        file = prefix + asset['file']
+        ipad = asset.get('family') == 'ipad'
+        caption = c['ipadCaption'] if ipad else c['caption']
+        frame = ' class="ipad-capture"' if ipad else ''
+        figure = f'''<figure{frame}><a href="{file}" target="_blank" rel="noopener" aria-label="{e(c['openImage'])}"><img src="{file}" alt="{e(c['tabs'][i] + ' — ' + c['captureAlt'])}" width="{asset['width']}" height="{asset['height']}" loading="lazy" decoding="async"></a>
+          <figcaption>{e(caption)}</figcaption></figure>'''
         choices.append(f'<a id="task-tab-{i}" href="#task-panel-{i}">{label}</a>')
-        panels.append(f'''<article id="task-panel-{i}" class="mode-panel{' mode-panel-text' if not figure else ''}">{figure}
+        panels.append(f'''<article id="task-panel-{i}" class="mode-panel">{figure}
           <h3>{label}</h3><p>{e(c['modes'][i])}</p><a class="text-link" href="{link_prefix}help#{GUIDE_IDS[i]}">{e(h['links'][i])}{ARROW}</a></article>''')
     return f'''<section id="tasks" class="showcase" data-viewer aria-labelledby="tasks-title">
         <div class="showcase-menu"><h2 id="tasks-title">{e(c['tasks'])}</h2>
@@ -389,6 +397,14 @@ def main():
     manifest = json.loads((ROOT / 'images/safari-tasks/provenance.json').read_text())
     assets = {(asset['locale'], asset['scene']): asset for asset in manifest['assets']}
     assert set(COPY) == set(HELP) == set(DEMO) == set(dict(LANGUAGES))
+    for locale in COPY:
+        for scene in SCENES:
+            asset = assets.get((locale, scene))
+            if not asset:
+                raise ValueError(f'Missing localized Safari screenshot: {locale}/{scene}')
+            path = ROOT / asset['file']
+            if hashlib.sha256(path.read_bytes()).hexdigest() != asset['sha256']:
+                raise ValueError(f'Screenshot checksum mismatch: {path}')
     for locale in COPY:
         for page in PAGES:
             build_page(ROOT / locale / f'{page}.html', locale, page, assets)

@@ -110,7 +110,6 @@
     },
     "primaryNav": "Main navigation",
     "footerNav": "Footer navigation",
-    "fallbackCaption": "Safari on Mac · English screenshot",
     "wildcardExample": "*Next*",
     "supportTitle": "Support",
     "privacyPolicyTitle": "Privacy Policy"
@@ -226,7 +225,6 @@
     },
     "primaryNav": "主导航",
     "footerNav": "页脚导航",
-    "fallbackCaption": "Mac 版 Safari · 英文截图",
     "wildcardExample": "*下一页*",
     "supportTitle": "支持",
     "privacyPolicyTitle": "隐私政策"
@@ -342,7 +340,6 @@
     },
     "primaryNav": "主導覽",
     "footerNav": "頁尾導覽",
-    "fallbackCaption": "Mac 版 Safari · 英文截圖",
     "wildcardExample": "*下一頁*",
     "supportTitle": "支援",
     "privacyPolicyTitle": "隱私權政策"
@@ -458,7 +455,6 @@
     },
     "primaryNav": "メインナビゲーション",
     "footerNav": "フッターナビゲーション",
-    "fallbackCaption": "Mac の Safari · 英語のスクリーンショット",
     "wildcardExample": "*次へ*",
     "supportTitle": "サポート",
     "privacyPolicyTitle": "プライバシーポリシー"
@@ -574,7 +570,6 @@
     },
     "primaryNav": "주 탐색",
     "footerNav": "바닥글 탐색",
-    "fallbackCaption": "Mac용 Safari · 영어 스크린샷",
     "wildcardExample": "*다음*",
     "supportTitle": "지원",
     "privacyPolicyTitle": "개인정보 처리방침"
@@ -584,22 +579,22 @@
     "platforms": [
       [
         "iPhone / iPad",
-        "Erfordert iOS / iPadOS 15.4 oder neuer. Öffnen Sie Einstellungen → Apps → Safari → Erweiterungen; auf älteren Systemen Einstellungen → Safari → Erweiterungen. Aktivieren Sie Auto Refresh & Clicker und erlauben Sie den Zugriff auf Ihre Websites."
+        "Erfordert iOS / iPadOS 15.4 oder neuer. Öffne Einstellungen → Apps → Safari → Erweiterungen; auf älteren Systemen Einstellungen → Safari → Erweiterungen. Aktiviere Auto Refresh & Clicker und erlaube den Zugriff auf deine Websites."
       ],
       [
         "Mac",
-        "Erfordert macOS 12 oder neuer und Safari 15.4 oder neuer. Öffnen Sie über die installierte App die Safari-Einstellungen und aktivieren Sie Auto Refresh & Clicker unter Erweiterungen. Öffnen Sie dann eine Webseite und das Erweiterungssymbol in der Safari-Symbolleiste."
+        "Erfordert macOS 12 oder neuer und Safari 15.4 oder neuer. Öffne über die installierte App die Safari-Einstellungen und aktiviere Auto Refresh & Clicker unter Erweiterungen. Öffne dann eine Webseite und das Erweiterungssymbol in der Safari-Symbolleiste."
       ],
       [
         "Chrome · Computer",
-        "Installieren Sie die Erweiterung aus dem Chrome Web Store. Heften Sie sie bei Bedarf im Erweiterungsmenü an und öffnen Sie sie auf Ihrer Zielseite."
+        "Installiere die Erweiterung aus dem Chrome Web Store. Hefte sie bei Bedarf im Erweiterungsmenü an und öffne sie auf deiner Zielseite."
       ]
     ],
     "hero": [
       "Seiten aktuell.",
-      "Zeit für Sie."
+      "Zeit für dich."
     ],
-    "intro": "Öffnen Sie Ihre Bestellliste über ein Lesezeichen. Laden Sie den gespeicherten Ablauf, um das Aktualisieren-Symbol regelmäßig anzuklicken. Das geht in der App und in Safari.",
+    "intro": "Öffne deine Bestellliste über ein Lesezeichen. Lade den gespeicherten Ablauf, um das Aktualisieren-Symbol regelmäßig anzuklicken. Das geht in der App und in Safari.",
     "promise": "Im Browser. Ohne Benutzerkonto.",
     "skip": "Zum Inhalt",
     "jump": "So funktioniert es",
@@ -607,15 +602,15 @@
     "store": "App für iPhone, iPad und Mac laden",
     "chrome": "Chrome-Erweiterung installieren",
     "tasks": "Safari-Aufgaben ansehen",
-    "tasksIntro": "Vom wechselnden Dashboard bis zur wiederholten Schaltfläche: Wählen Sie die passende Aufgabe für Ihre Seite.",
+    "tasksIntro": "Vom wechselnden Dashboard bis zur wiederholten Schaltfläche: Wähle die passende Aufgabe für deine Seite.",
     "tabs": [
       "Automatische Aktualisierung",
       "Aktualisieren und klicken",
       "Wiederholt klicken"
     ],
     "modes": [
-      "Wählen Sie ein voreingestelltes oder genaues Intervall für Dashboards, Bestände und Statusseiten.",
-      "Schaltfläche oder Link auf der Seite wählen oder den Titel eingeben. Nach jedem Neuladen folgen Ihre Klicks mit einer Wartezeit nach jedem Schritt. Legen Sie für jeden Schritt ein Klicklimit fest. Fehlt das Ziel, wird der Schritt nach der nächsten Aktualisierung erneut versucht.",
+      "Wähle ein voreingestelltes oder genaues Intervall für Dashboards, Bestände und Statusseiten.",
+      "Schaltfläche oder Link auf der Seite wählen oder den Titel eingeben. Nach jedem Neuladen folgen deine Klicks mit einer Wartezeit nach jedem Schritt. Lege für jeden Schritt ein Klicklimit fest. Fehlt das Ziel, wird der Schritt nach der nächsten Aktualisierung erneut versucht.",
       "Klicks wiederholen, ohne die Seite neu zu laden. Auch Symbolschaltflächen lassen sich auswählen. Intervall einstellen und die Liste aktualisieren lassen."
     ],
     "setup": "Safari-Erweiterung einrichten",
@@ -623,36 +618,36 @@
     "steps": [
       [
         "Erweiterung aktivieren",
-        "Öffnen Sie die installierte App. Aktivieren Sie die Erweiterung in den Safari-Einstellungen und erlauben Sie den Website-Zugriff."
+        "Öffne die installierte App. Aktiviere die Erweiterung in den Safari-Einstellungen und erlaube den Website-Zugriff."
       ],
       [
         "Aufgabe einstellen",
-        "Wählen Sie den Modus und stellen Sie das Intervall oder die Wartezeit je Schritt ein. Wählen Sie bei Bedarf einen Button oder Link auf der Seite aus oder geben Sie seinen Titel ein."
+        "Wähle den Modus und stelle das Intervall oder die Wartezeit je Schritt ein. Wähle bei Bedarf einen Button oder Link auf der Seite aus oder gib seinen Titel ein."
       ],
       [
         "Kontrolle behalten",
-        "Starten Sie und prüfen Sie Status und Countdown. Sie können jederzeit stoppen oder Änderungen anwenden."
+        "Starte und prüfe Status und Countdown. Du kannst jederzeit stoppen oder Änderungen anwenden."
       ]
     ],
     "privacyTitle": "Lesezeichen, gespeicherte Abläufe und lokaler Verlauf",
-    "privacyText": "Geben Sie Lesezeichen eigene Namen oder öffnen Sie besuchte Seiten über den Verlauf. Sie können die Aufzeichnung pausieren oder den Verlauf löschen. Lesezeichen und gespeicherte Abläufe bleiben erhalten.",
+    "privacyText": "Gib Lesezeichen eigene Namen oder öffne besuchte Seiten über den Verlauf. Du kannst die Aufzeichnung pausieren oder den Verlauf löschen. Lesezeichen und gespeicherte Abläufe bleiben erhalten.",
     "faqTitle": "Gut zu wissen.",
     "faq": [
       [
         "Wo kann ich eine Aufgabe ausführen?",
-        "Öffnen Sie die Webseite in der App auf dem iPhone, iPad oder Mac oder verwenden Sie die Erweiterung in einem Safari-Tab. Für Chrome auf dem Desktop gibt es eine eigene Erweiterung."
+        "Öffne die Webseite in der App auf dem iPhone, iPad oder Mac oder verwende die Erweiterung in einem Safari-Tab. Für Chrome auf dem Desktop gibt es eine eigene Erweiterung."
       ],
       [
         "Was passiert, wenn sich der Name einer Schaltfläche ändert?",
-        "Wählen Sie ein Symbol direkt aus oder geben Sie den Namen einer Schaltfläche oder eines Links ein. Aktivieren Sie Platzhalter und ersetzen Sie den veränderlichen Teil des Namens durch ein *. Für die Ausführung muss genau ein verfügbares Element passen."
+        "Wähle ein Symbol direkt aus oder gib den Namen einer Schaltfläche oder eines Links ein. Aktiviere Platzhalter und ersetze den veränderlichen Teil des Namens durch ein *. Für die Ausführung muss genau ein verfügbares Element passen."
       ],
       [
         "Warum fehlt die Erweiterung auf meinem Mac?",
-        "Öffnen Sie die installierte App einmal und prüfen Sie Safari-Einstellungen → Erweiterungen. Verwenden Sie Safari 15.4 oder neuer. Fehlt sie weiterhin, senden Sie dem Support die macOS-, Safari- und App-Version sowie die Installationsquelle."
+        "Öffne die installierte App einmal und prüfe Safari-Einstellungen → Erweiterungen. Verwende Safari 15.4 oder neuer. Fehlt sie weiterhin, sende dem Support die macOS-, Safari- und App-Version sowie die Installationsquelle."
       ],
       [
         "Kann ich laufende Aufgaben ändern?",
-        "In der aktuellen Safari-Version können Sie Einstellungen bearbeiten und Änderungen anwenden. Die Zusammenfassung zeigt die aktive Aufgabe. Mit Stoppen beenden Sie sie."
+        "In der aktuellen Safari-Version kannst du Einstellungen bearbeiten und Änderungen anwenden. Die Zusammenfassung zeigt die aktive Aufgabe. Mit „Stoppen“ beendest du sie."
       ]
     ],
     "cta": "Das nächste Neuladen? Automatisch.",
@@ -660,22 +655,22 @@
     "caption": "Safari auf dem Mac · Echte Aufnahmen einer lokalen Demoseite",
     "previewLabel": "Safari-Aufgaben ansehen",
     "captureAlt": "Safari-Erweiterung mit eingestellter Aufgabe, Ausführungsstatus, Countdown und Stopp-Schaltfläche",
-    "priceNote": "Aktuelle Preise und Kompatibilität finden Sie im jeweiligen Store.",
+    "priceNote": "Aktuelle Preise und Kompatibilität findest du im jeweiligen Store.",
     "demo": {
-      "heading": "Öffnen Sie Ihre Liste mit dem passenden Ablauf",
+      "heading": "Öffne deine Liste mit dem passenden Ablauf",
       "start": "Wiederholte Klicks testen",
       "stop": "Demo stoppen"
     },
     "pageTitle": "Webseiten automatisch aktualisieren und Klickabläufe speichern",
     "workflowTitle": "Einen gespeicherten Ablauf nutzen",
-    "workflowBody": "Speichern Sie für dieselbe vollständige URL mehrere Abläufe unter eigenen Namen. Laden Sie den gewünschten Ablauf, prüfen Sie die Schritte und starten Sie ihn. Die Abläufe bleiben in der App oder im Browser, in dem sie erstellt wurden.",
+    "workflowBody": "Speichere für dieselbe vollständige URL mehrere Abläufe unter eigenen Namen. Lade den gewünschten Ablauf, prüfe die Schritte und starte ihn. Die Abläufe bleiben in der App oder im Browser, in dem sie erstellt wurden.",
     "workflowActions": [
       "Lesezeichen",
       "Ablauf laden",
       "Start",
       "Stoppen"
     ],
-    "privacyHistory": "Wenn Sie eine Webseite in Auto Refresh & Clicker öffnen, speichert die App die vollständige Adresse, den Seitentitel und den Zeitpunkt des letzten Besuchs auf diesem Gerät. Die App speichert bis zu 500 zuletzt besuchte Seiten auf diesem Gerät. Deaktivieren Sie im Verlauf „Verlauf speichern“, um die Aufzeichnung weiterer Besuche zu pausieren. Sie können einzelne Einträge entfernen oder mit „Verlauf löschen“ alle Besuche löschen. Ihre Lesezeichen und gespeicherten Abläufe bleiben erhalten.",
+    "privacyHistory": "Wenn du eine Webseite in Auto Refresh & Clicker öffnest, speichert die App die vollständige Adresse, den Seitentitel und den Zeitpunkt des letzten Besuchs auf diesem Gerät. Die App speichert bis zu 500 zuletzt besuchte Seiten auf diesem Gerät. Deaktiviere im Verlauf „Verlauf speichern“, um die Aufzeichnung weiterer Besuche zu pausieren. Du kannst einzelne Einträge entfernen oder mit „Verlauf löschen“ alle Besuche löschen. Deine Lesezeichen und gespeicherten Abläufe bleiben erhalten.",
     "privacySections": [
       "Erweiterungseinstellungen",
       "Verlauf in der App",
@@ -690,10 +685,10 @@
     },
     "primaryNav": "Hauptnavigation",
     "footerNav": "Fußzeilennavigation",
-    "fallbackCaption": "Safari auf dem Mac · Englischer Screenshot",
     "wildcardExample": "*Weiter*",
     "supportTitle": "Support",
-    "privacyPolicyTitle": "Datenschutzerklärung"
+    "privacyPolicyTitle": "Datenschutzerklärung",
+    "ipadCaption": "Safari im iPad-Simulator · Lokale Demoseite auf Deutsch"
   },
   "fr-FR": {
     "openImage": "Ouvrir la capture en taille réelle",
@@ -806,7 +801,6 @@
     },
     "primaryNav": "Navigation principale",
     "footerNav": "Navigation de pied de page",
-    "fallbackCaption": "Safari sur Mac · Capture en anglais",
     "wildcardExample": "*Suivant*",
     "supportTitle": "Support",
     "privacyPolicyTitle": "Politique de confidentialité"
@@ -922,7 +916,6 @@
     },
     "primaryNav": "Navegación principal",
     "footerNav": "Navegación del pie de página",
-    "fallbackCaption": "Safari en Mac · Captura en inglés",
     "wildcardExample": "*Siguiente*",
     "supportTitle": "Soporte",
     "privacyPolicyTitle": "Política de privacidad"
@@ -1038,7 +1031,6 @@
     },
     "primaryNav": "Navegação principal",
     "footerNav": "Navegação do rodapé",
-    "fallbackCaption": "Safari no Mac · Captura em inglês",
     "wildcardExample": "*Seguinte*",
     "supportTitle": "Suporte",
     "privacyPolicyTitle": "Política de Privacidade"
@@ -1154,7 +1146,6 @@
     },
     "primaryNav": "التنقل الرئيسي",
     "footerNav": "التنقل في تذييل الصفحة",
-    "fallbackCaption": "سفاري على Mac · لقطة شاشة بالإنجليزية",
     "wildcardExample": "*التالي*",
     "supportTitle": "الدعم",
     "privacyPolicyTitle": "سياسة الخصوصية"
@@ -1239,7 +1230,7 @@
     "ctaText": "iPhone · iPad · Mac | Safari · Chrome",
     "caption": "ऐप की असली स्क्रीन",
     "previewLabel": "Safari के काम देखें",
-    "captureAlt": "चुना हुआ काम, स्थिति, बाकी समय और रोकने का बटन",
+    "captureAlt": "स्थानीय डेमो पेज पर Safari एक्सटेंशन में चुना गया काम और उसकी स्थिति",
     "priceNote": "कीमत और डिवाइस संगतता के लिए संबंधित स्टोर देखें।",
     "demo": {
       "heading": "अपनी सूची खोलें। सहेजे गए चरण चलाएँ।",
@@ -1270,10 +1261,10 @@
     },
     "primaryNav": "मुख्य नेविगेशन",
     "footerNav": "फ़ुटर नेविगेशन",
-    "fallbackCaption": "Mac पर Safari · अंग्रेज़ी स्क्रीनशॉट",
     "wildcardExample": "*अगला*",
     "supportTitle": "सहायता",
-    "privacyPolicyTitle": "निजता नीति"
+    "privacyPolicyTitle": "निजता नीति",
+    "ipadCaption": "iPad सिम्युलेटर पर Safari · हिन्दी में स्थानीय डेमो पेज"
   },
   "ru": {
     "openImage": "Открыть снимок в полном размере",
@@ -1355,7 +1346,7 @@
     "ctaText": "iPhone · iPad · Mac | Safari · Chrome",
     "caption": "Подлинный снимок приложения",
     "previewLabel": "Режимы Safari",
-    "captureAlt": "Настроенная задача, статус работы, отсчёт и кнопка остановки",
+    "captureAlt": "Выбранный режим и состояние задачи в расширении Safari на локальной демостранице",
     "priceNote": "Актуальные цены и совместимость указаны в магазинах.",
     "demo": {
       "heading": "Откройте список. Запустите сохранённые шаги.",
@@ -1386,9 +1377,9 @@
     },
     "primaryNav": "Основная навигация",
     "footerNav": "Навигация внизу страницы",
-    "fallbackCaption": "Safari на Mac · Снимок экрана на английском",
     "wildcardExample": "*Далее*",
     "supportTitle": "Поддержка",
-    "privacyPolicyTitle": "Политика конфиденциальности"
+    "privacyPolicyTitle": "Политика конфиденциальности",
+    "ipadCaption": "Safari в симуляторе iPad · Локальная демостраница на русском языке"
   }
 }
