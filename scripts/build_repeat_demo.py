@@ -2,6 +2,7 @@
 """Build localized, functional orders pages used by Safari preview recordings."""
 import hashlib
 import json
+import re
 from html import escape
 from pathlib import Path
 from build_site import LANGUAGES
@@ -41,7 +42,10 @@ for locale, c in video_copy.items():
     }.items():
         page = page.replace(original, value if original == '>More<' else escape(value))
     data = json.dumps(c, ensure_ascii=False).replace('<', '\\u003c')
-    page = page.replace('<script src="./video-demo.js?v=20260611-1">',
-                        f'<script type="application/json" id="videoLocaleCopy">{data}</script>\n  <script src="./video-demo.js?v={version}">')
+    page = re.sub(r'<script src="\./video-demo\.js\?v=[\w-]+">',
+                        f'<script type="application/json" id="videoLocaleCopy">{data}</script>\n  <script src="./video-demo.js?v={version}">', page)
     (DEST / f'video-{locale.lower()}.html').write_text(page)
+for page in DEST.glob('video-*.html'):
+    html = page.read_text()
+    page.write_text(re.sub(r'video-demo\.js\?v=[\w-]+', 'video-demo.js?v=' + version, html))
 print(f'Built {len(copy)} localized orders demos and {len(video_copy)} new news demos.')

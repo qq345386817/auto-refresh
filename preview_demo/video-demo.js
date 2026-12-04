@@ -827,6 +827,8 @@ function initialPageIndex() {
 }
 
 function updatePreviewPageUrl() {
+  // The inline demo replaces the articles in place, just like a filtered list.
+  if (window.location.hash === "#inline") return;
   try {
     const url = new URL(window.location.href);
     if (pageIndex > 0) {
