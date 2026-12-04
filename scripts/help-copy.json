@@ -26,7 +26,7 @@
         "steps": [
           "Choose Refresh & Click. For the first step, either select a button or link on the page, or enter its title. These are two ways to choose the same target.",
           "When selecting on the page, choose the target and then reopen the extension. Selection itself does not activate the button. Set the wait after this click, for example 3 seconds.",
-          "Add more steps if needed. They run in numbered order; each wait happens after that step’s click, including the last step before the next reload.",
+          "Add more steps if needed. They run in numbered order; each wait happens after that step’s click, including the last step before the next reload. Set a click limit for each step. If a target is missing, that step is retried after the next refresh.",
           "Choose Start. The page reloads first, then the click steps run. Check the result. Reopen the extension to Stop, or edit the steps and choose Apply changes."
         ],
         "note": "If a selected target cannot be identified reliably after reloading, enter its text or choose a button with a unique name. This mode reloads the whole page."
@@ -108,7 +108,7 @@
         "steps": [
           "选择“刷新并点击”。为第一个步骤选择目标：可以在网页上选择按钮或超链接，也可以输入标题，两种方式都可以。",
           "如果在网页上选择目标，选中后请重新打开扩展；选择本身不会触发按钮。设置“本次点击后等待”，例如 3 秒。",
-          "需要多次点击时继续添加步骤。任务按编号顺序执行，每段等待都发生在对应点击之后，最后一步的等待结束后才会进入下一轮刷新。",
+          "需要多次点击时继续添加步骤。任务按编号顺序执行，每段等待都发生在对应点击之后，最后一步的等待结束后才会进入下一轮刷新。 每一步都可设置点击上限。找不到目标时，该步骤会在下次刷新后重试。",
           "点击“开始”后，网页会先重新加载，再执行点击步骤。确认实际结果；重新打开扩展即可“停止”，修改步骤后点击“应用更改”。"
         ],
         "note": "如果提示刷新后无法可靠定位目标，可以输入按钮文字，或选择有唯一名称的按钮。这个模式会重载整个网页。"
@@ -190,7 +190,7 @@
         "steps": [
           "選擇「重新整理並點擊」。為第一個步驟選取目標：可以在網頁上選取按鈕或超連結，也可以輸入標題。",
           "如果在網頁上選取目標，選中後請重新開啟擴充功能；選取本身不會觸發按鈕。設定本次點擊後的等待時間，例如 3 秒。",
-          "需要多次點擊時繼續新增步驟。任務依編號順序執行，每段等待都在對應點擊之後；最後一步等待結束後，才會進入下一輪重新整理。",
+          "需要多次點擊時繼續新增步驟。任務依編號順序執行，每段等待都在對應點擊之後；最後一步等待結束後，才會進入下一輪重新整理。 每一步都可設定點擊上限。找不到目標時，該步驟會在下次重新整理後重試。",
           "點擊「開始」後，網頁會先重新載入，再執行點擊步驟。確認實際結果；重新開啟擴充功能即可停止，修改步驟後請套用變更。"
         ],
         "note": "若提示重新整理後無法可靠定位目標，可以輸入按鈕文字，或選取名稱唯一的按鈕。這個模式會重新載入整個網頁。"
@@ -272,7 +272,7 @@
         "steps": [
           "「更新してクリック」を選びます。最初のステップで、ページ上のボタンやリンクを選ぶか、タイトルを入力します。どちらの方法でも対象を指定できます。",
           "ページ上で選んだら、拡張機能を開き直します。選ぶだけではボタンは作動しません。クリック後の待機時間を、例えば3秒に設定します。",
-          "必要に応じてステップを追加します。番号順にクリックし、それぞれのクリック後に待機します。最後の待機が終わると、次の更新に進みます。",
+          "必要に応じてステップを追加します。番号順にクリックし、それぞれのクリック後に待機します。最後の待機が終わると、次の更新に進みます。 ステップごとにクリック回数の上限を設定できます。対象が見つからないステップは、次回の更新後に再試行します。",
           "開始すると、まずページが再読み込みされ、その後クリックが実行されます。結果を確認してください。停止や設定変更は拡張機能を開き直して行い、変更後は適用します。"
         ],
         "note": "再読み込み後に対象を確実に識別できないと表示されたら、ボタンの文字を入力するか、名前が一意のボタンを選んでください。このモードはページ全体を再読み込みします。"
@@ -354,7 +354,7 @@
         "steps": [
           "‘새로고침 & 클릭’을 선택하세요. 첫 단계에서 웹페이지의 버튼이나 링크를 직접 선택하거나 제목을 입력하세요. 두 방법 모두 같은 대상을 지정하는 방법입니다.",
           "웹페이지에서 대상을 선택했다면 확장 프로그램을 다시 여세요. 선택만으로 버튼이 실행되지는 않습니다. 클릭 후 대기 시간을 예를 들어 3초로 설정하세요.",
-          "필요하면 단계를 추가하세요. 번호 순서대로 클릭하고 각 클릭 후에 대기합니다. 마지막 단계의 대기가 끝나면 다음 새로고침으로 넘어갑니다.",
+          "필요하면 단계를 추가하세요. 번호 순서대로 클릭하고 각 클릭 후에 대기합니다. 마지막 단계의 대기가 끝나면 다음 새로고침으로 넘어갑니다. 단계마다 클릭 한도를 설정할 수 있습니다. 대상을 찾지 못하면 다음 새로고침 후 해당 단계를 다시 시도합니다.",
           "시작하면 먼저 페이지를 다시 불러온 뒤 클릭 단계를 실행합니다. 결과를 확인하세요. 확장 프로그램을 다시 열어 중지하거나, 단계를 수정한 뒤 변경 사항을 적용할 수 있습니다."
         ],
         "note": "새로고침 후 대상을 확실히 식별할 수 없다는 메시지가 나오면 버튼의 텍스트를 입력하거나 이름이 고유한 버튼을 선택하세요. 이 모드는 전체 페이지를 다시 불러옵니다."
@@ -412,7 +412,7 @@
   "de-DE": {
     "title": "Webseiten in der App und in Safari bedienen",
     "description": "Webseiten in der App und in Safari bedienen · Wie verwende ich die Schritte vom letzten Mal? Was passiert, wenn sich der Name einer Schaltfläche ändert?",
-    "intro": "Eine Bestellliste gehört zu deinem Alltag? Wähle auf der Startseite „Webseite in der App öffnen“ und rufe die Liste über ein Lesezeichen oder den Verlauf auf. Für eine bereits in Safari geöffnete Seite kannst du die Erweiterung nutzen.",
+    "intro": "Öffnen Sie auf der Startseite „Webseite in der App öffnen“ und rufen Sie Ihre Bestellliste über ein Lesezeichen oder den Verlauf auf. Für eine bereits in Safari geöffnete Seite können Sie die Erweiterung nutzen.",
     "toc": "Auf dieser Seite",
     "enable": "Safari · Chrome",
     "links": [
@@ -436,7 +436,7 @@
         "steps": [
           "Wählen Sie Aktualisieren und klicken. Wählen Sie im ersten Schritt eine Schaltfläche oder einen Link direkt auf der Seite aus oder geben Sie den Titel ein. Beide Wege bestimmen das Klickziel.",
           "Öffnen Sie nach der Auswahl auf der Seite die Erweiterung erneut. Die Auswahl allein betätigt die Schaltfläche nicht. Legen Sie die Wartezeit nach diesem Klick fest, zum Beispiel 3 Sekunden.",
-          "Fügen Sie bei Bedarf weitere Schritte hinzu. Sie werden in nummerierter Reihenfolge ausgeführt. Jede Wartezeit folgt dem jeweiligen Klick; nach der letzten beginnt die nächste Aktualisierung.",
+          "Fügen Sie bei Bedarf weitere Schritte hinzu. Sie werden in nummerierter Reihenfolge ausgeführt. Jede Wartezeit folgt dem jeweiligen Klick; nach der letzten beginnt die nächste Aktualisierung. Legen Sie für jeden Schritt ein Klicklimit fest. Fehlt das Ziel, wird der Schritt nach der nächsten Aktualisierung erneut versucht.",
           "Starten Sie die Aufgabe. Zuerst lädt die Seite neu, danach folgen die Klicks. Prüfen Sie das Ergebnis. Öffnen Sie die Erweiterung zum Stoppen erneut oder bearbeiten Sie die Schritte und übernehmen Sie die Änderungen."
         ],
         "note": "Lässt sich ein Ziel nach dem Neuladen nicht zuverlässig erkennen, geben Sie den Schaltflächentext ein oder wählen Sie eine Schaltfläche mit eindeutigem Namen. Dieser Modus lädt die gesamte Seite neu."
@@ -479,16 +479,16 @@
     "contactBody": "Nennen Sie Gerät, System-, Browser- und App-Version, Aufgabenmodus und die vollständige Fehlermeldung. Bei internen oder privaten Websites genügt eine Beschreibung der Schaltfläche und des Verhaltens. Die Adresse oder vertrauliche Daten müssen Sie nicht teilen.",
     "contactLink": "Support kontaktieren",
     "supportDescription": "Hilfe zu Einrichtung, Website-Berechtigungen, Käufen und Aufgabenfehlern in Auto Refresh & Clicker. Supportadresse und Angaben für Ihre Anfrage.",
-    "privacyDescription": "Wie die App Besuche auf deinem Gerät speichert, wie du den Verlauf pausierst oder löschst und wo die Browser-Erweiterung ihre Einstellungen speichert.",
+    "privacyDescription": "Wie die App Besuche auf Ihrem Gerät speichert, wie Sie den Verlauf pausieren oder löschen und wo die Browser-Erweiterung ihre Einstellungen speichert.",
     "workflowQuestion": "Wie verwende ich die Schritte vom letzten Mal?",
     "wildcardQuestion": "Was passiert, wenn sich der Name einer Schaltfläche ändert?",
-    "foreground": "Die Anmeldung auf Websites in der App ist von Safari getrennt. Lass die App aktiv und das Webfenster sichtbar. Nach einem App-Wechsel oder dem Minimieren des Fensters startest du den Ablauf erneut. Die Safari-Erweiterung benötigt Zugriff auf die Website. Safari kann Tabs im Hintergrund anhalten. Die Erweiterung setzt Safari 15.4 oder neuer voraus.",
-    "wildcards": "Wähle ein Symbol direkt aus oder gib den Namen einer Schaltfläche oder eines Links ein. Ändert sich ein Teil des Namens, aktiviere Platzhalter und setze dort ein * ein. Ist kein einzelnes bedienbares Element eindeutig zuzuordnen, hält der Ablauf an.",
-    "mobileForeground": "Die Anmeldung auf Websites in der App ist von Safari getrennt. Lass die App während eines Ablaufs im Vordergrund. Nach einem App-Wechsel oder dem Sperren des Geräts musst du den Ablauf erneut starten. Die Safari-Erweiterung benötigt Zugriff auf die Website. Safari kann Tabs im Hintergrund anhalten.",
+    "foreground": "Die App und Safari verwenden getrennte Website-Anmeldungen. Lassen Sie die App aktiv und das Webfenster sichtbar. Starten Sie den Ablauf nach einem App-Wechsel oder dem Minimieren des Fensters erneut. Die Safari-Erweiterung benötigt Website-Zugriff und Safari 15.4 oder neuer. Safari kann Tabs im Hintergrund anhalten.",
+    "wildcards": "Wählen Sie ein Symbol direkt aus oder geben Sie den Namen einer Schaltfläche oder eines Links ein. Aktivieren Sie Platzhalter und ersetzen Sie den veränderlichen Teil des Namens durch ein *. Für die Ausführung muss genau ein verfügbares Element passen.",
+    "mobileForeground": "Die App und Safari verwenden getrennte Website-Anmeldungen. Lassen Sie die App während eines Ablaufs im Vordergrund. Starten Sie den Ablauf nach einem App-Wechsel oder dem Sperren des Geräts erneut. Die Safari-Erweiterung benötigt Website-Zugriff. Safari kann Tabs im Hintergrund anhalten.",
     "workflowSteps": [
-      "Wähle „Webseite in der App öffnen“, öffne deine Seite und füge sie unter „Lesezeichen“ hinzu.",
-      "Öffne „Diese Seite automatisieren“. Wähle „Wiederholt klicken“, lege das Intervall fest und wähle das Aktualisieren-Symbol der Liste. Gib dem Ablauf unter „Abläufe für diese Seite“ einen Namen und wähle „Aktuelle Einstellungen speichern“.",
-      "Rufe beim nächsten Mal dieselbe Adresse über das Lesezeichen auf, einschließlich Suchparametern und URL-Fragment. Wähle „Ablauf laden“, prüfe die Schritte und klicke auf „Start“. Mit „Stoppen“ beendest du den Ablauf."
+      "Wählen Sie „Webseite in der App öffnen“, öffnen Sie Ihre Seite und fügen Sie ein Lesezeichen hinzu.",
+      "Öffnen Sie „Diese Seite automatisieren“. Wählen Sie „Wiederholt klicken“ und das Aktualisieren-Symbol der Liste. Stellen Sie das Intervall ein, geben Sie dem Ablauf unter „Abläufe für diese Seite“ einen Namen und speichern Sie die Einstellungen.",
+      "Rufen Sie beim nächsten Mal dieselbe Adresse über das Lesezeichen auf, einschließlich Suchparametern und URL-Fragment. Wählen Sie „Ablauf laden“, prüfen Sie die Schritte und klicken Sie auf „Start“. Mit „Stoppen“ beenden Sie den Ablauf."
     ]
   },
   "fr-FR": {
@@ -518,7 +518,7 @@
         "steps": [
           "Choisissez Actualiser et cliquer. À la première étape, sélectionnez un bouton ou un lien sur la page, ou saisissez son titre. Les deux méthodes servent à choisir la même cible.",
           "Après la sélection sur la page, rouvrez l’extension. La sélection seule n’active pas le bouton. Réglez l’attente après ce clic, par exemple 3 secondes.",
-          "Ajoutez d’autres étapes si nécessaire. Elles suivent l’ordre des numéros, avec une attente après chaque clic. La dernière attente précède le rechargement suivant.",
+          "Ajoutez d’autres étapes si nécessaire. Elles suivent l’ordre des numéros, avec une attente après chaque clic. La dernière attente précède le rechargement suivant. Fixez une limite de clics pour chaque étape. Si une cible manque, l’étape est retentée après l’actualisation suivante.",
           "Démarrez : la page se recharge d’abord, puis les clics sont exécutés. Vérifiez le résultat. Rouvrez l’extension pour arrêter, ou modifiez les étapes et appliquez les changements."
         ],
         "note": "Si une cible ne peut pas être identifiée de manière fiable après rechargement, saisissez son texte ou choisissez un bouton au nom unique. Ce mode recharge toute la page."
@@ -600,7 +600,7 @@
         "steps": [
           "Elige Refrescar y Clic. Para el primer paso, selecciona un botón o enlace en la página, o escribe su título. Ambas opciones sirven para elegir el mismo objetivo.",
           "Si lo seleccionas en la página, vuelve a abrir la extensión después. La selección no activa el botón. Ajusta la espera después del clic, por ejemplo a 3 segundos.",
-          "Añade más pasos si los necesitas. Se ejecutan en el orden de los números y cada espera va después de su clic. Tras la última espera comienza la siguiente recarga.",
+          "Añade más pasos si los necesitas. Se ejecutan en el orden de los números y cada espera va después de su clic. Tras la última espera comienza la siguiente recarga. Establece un límite de clics por paso. Si falta un objetivo, el paso se vuelve a intentar después de la siguiente actualización.",
           "Inicia la tarea: primero se recarga la página y después se ejecutan los clics. Comprueba el resultado. Reabre la extensión para detenerla o edita los pasos y aplica los cambios."
         ],
         "note": "Si un objetivo no se puede identificar de forma fiable tras recargar, escribe el texto del botón o elige uno con un nombre único. Este modo recarga la página completa."
@@ -682,7 +682,7 @@
         "steps": [
           "Escolha Atualizar e Clicar. No primeiro passo, selecione um botão ou uma ligação na página ou introduza o título. As duas opções permitem escolher o mesmo alvo.",
           "Depois de selecionar na página, volte a abrir a extensão. A seleção por si só não ativa o botão. Defina a espera após o clique, por exemplo 3 segundos.",
-          "Adicione mais passos, se necessário. São executados pela ordem dos números, com uma espera após cada clique. A última espera antecede a atualização seguinte.",
+          "Adicione mais passos, se necessário. São executados pela ordem dos números, com uma espera após cada clique. A última espera antecede a atualização seguinte. Defina um limite de cliques por passo. Se não encontrar um alvo, o passo é repetido após a próxima atualização.",
           "Inicie a tarefa: a página é recarregada primeiro e os cliques são executados depois. Verifique o resultado. Volte a abrir a extensão para parar ou edite os passos e aplique as alterações."
         ],
         "note": "Se não for possível identificar o alvo com segurança após recarregar, introduza o texto do botão ou escolha um botão com nome único. Este modo recarrega a página inteira."
@@ -764,7 +764,7 @@
         "steps": [
           "اختر «تحديث وانقر». في الخطوة الأولى، اختر زراً أو رابطاً من الصفحة، أو أدخل عنوانه. الطريقتان تحددان الهدف نفسه.",
           "بعد اختيار الهدف من الصفحة، أعد فتح الإضافة. الاختيار وحده لا يفعّل الزر. اضبط مدة الانتظار بعد النقرة، مثلاً 3 ثوانٍ.",
-          "أضف خطوات أخرى عند الحاجة. تُنفّذ حسب ترتيب الأرقام، ويأتي الانتظار بعد نقرة كل خطوة. بعد انتهاء الانتظار الأخير تبدأ إعادة التحميل التالية.",
+          "أضف خطوات أخرى عند الحاجة. تُنفّذ حسب ترتيب الأرقام، ويأتي الانتظار بعد نقرة كل خطوة. بعد انتهاء الانتظار الأخير تبدأ إعادة التحميل التالية. عيّن حدًا للنقرات في كل خطوة. إن تعذّر العثور على الهدف، تُعاد محاولة الخطوة بعد التحديث التالي.",
           "ابدأ المهمة: تُعاد تحميل الصفحة أولاً ثم تُنفّذ خطوات النقر. تحقق من النتيجة. أعد فتح الإضافة للإيقاف، أو عدّل الخطوات وطبّق التغييرات."
         ],
         "note": "إذا تعذّر تحديد الهدف بثبات بعد إعادة التحميل، فأدخل نص الزر أو اختر زراً باسم فريد. يعيد هذا الوضع تحميل الصفحة كاملة."
@@ -815,8 +815,8 @@
     "mobileForeground": "تسجيل الدخول إلى المواقع داخل التطبيق مستقل عن سفاري. أبقِ التطبيق في الواجهة أثناء المهمة. إذا انتقلت إلى تطبيق آخر أو قفلت الجهاز، فارجع وابدأ المهمة من جديد. تحتاج إضافة سفاري إلى إذن للوصول إلى الموقع. قد يوقف سفاري نشاط علامات التبويب في الخلفية مؤقتًا.",
     "workflowSteps": [
       "اختر «فتح موقع داخل التطبيق»، وافتح الصفحة التي تستخدمها ثم أضفها إلى «المفضلة».",
-      "افتح «أتمتة هذه الصفحة»، واختر «تكرار النقر فقط» وحدّد الفاصل الزمني واختر زر التحديث في القائمة. اكتب اسمًا للتسلسل ضمن «تسلسلات المهام لهذه الصفحة» ثم اختر «حفظ الإعدادات الحالية».",
-      "في المرة التالية افتح العنوان نفسه من المفضلة، بما في ذلك معاملات الاستعلام والجزء الذي يلي علامة #. اختر «تحميل التسلسل»، وراجع الخطوات ثم اضغط على «بدء». عند الانتهاء اضغط على «إيقاف»."
+      "افتح «أتمتة هذه الصفحة»، واختر «تكرار النقر فقط» وحدّد الفاصل الزمني واختر زر التحديث في القائمة. اكتب اسمًا للتسلسل ضمن «مسارات العمل لهذه الصفحة» ثم اختر «حفظ الإعدادات الحالية».",
+      "في المرة التالية افتح العنوان نفسه من المفضلة، بما في ذلك معاملات الاستعلام والجزء الذي يلي علامة #. اختر «تحميل سير العمل»، وراجع الخطوات ثم اضغط على «بدء». عند الانتهاء اضغط على «إيقاف»."
     ]
   },
   "hi": {
@@ -846,7 +846,7 @@
         "steps": [
           "«रीफ़्रेश करें और क्लिक करें» चुनें। पहले चरण के लिए कोई बटन या लिंक चुनें या उसका शीर्षक डालें।",
           "पेज पर लक्ष्य चुनने के बाद एक्सटेंशन फिर खोलें। सिर्फ़ चुनने से बटन सक्रिय नहीं होता। क्लिक के बाद का इंतज़ार तय करें, जैसे 3 सेकंड।",
-          "ज़रूरत हो तो और चरण जोड़ें और हर चरण की क्लिक संख्या तय करें। चरण क्रम से चलेंगे।",
+          "ज़रूरत हो तो और चरण जोड़ें और हर चरण की क्लिक संख्या तय करें। चरण क्रम से चलेंगे। हर चरण के लिए क्लिक की सीमा तय करें। लक्ष्य न मिले, तो अगले रीफ़्रेश के बाद उसी चरण को फिर आज़माया जाता है।",
           "«शुरू करें» चुनें। पेज पहले रीफ़्रेश होगा और फिर क्लिक होंगे। काम रोकने या बदलाव लागू करने के लिए एक्सटेंशन फिर खोलें।"
         ],
         "note": "बटन कुछ समय के लिए न दिखे, तो काम अगले रीफ़्रेश के बाद उसी चरण से जारी रहता है। अगर बटन की पहचान बार-बार बदलती है, तो उसका नाम या उपयुक्त वाइल्डकार्ड इस्तेमाल करें।"
@@ -928,7 +928,7 @@
         "steps": [
           "Выберите «Обновить и нажать». Для первого шага укажите кнопку или ссылку на странице либо введите её заголовок.",
           "Выбрав цель на странице, снова откройте расширение. Сам выбор не нажимает кнопку. Укажите паузу после клика, например 3 секунды.",
-          "При необходимости добавьте шаги и задайте число кликов для каждого. Шаги выполняются по порядку.",
+          "При необходимости добавьте шаги и задайте число кликов для каждого. Шаги выполняются по порядку. Установите лимит нажатий для каждого шага. Если цель не найдена, шаг повторится после следующего обновления.",
           "Нажмите «Запустить». Сначала страница обновится, затем выполнятся клики. Снова откройте расширение, чтобы остановить задачу или применить изменения."
         ],
         "note": "Если кнопки пока нет, задача продолжит с того же шага после следующего обновления. Если кнопка постоянно меняется, используйте её имя или подходящий шаблон."

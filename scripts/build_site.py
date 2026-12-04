@@ -8,7 +8,7 @@ import re
 import shutil
 import struct
 import subprocess
-from html import escape, unescape
+from html import escape
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -20,6 +20,8 @@ GUIDE_IDS = ('auto-refresh', 'refresh-click', 'repeat-click')
 APP_STORE = 'https://apps.apple.com/app/id6502815806'
 CHROME_STORE = 'https://chromewebstore.google.com/detail/auto-refresh-clicker/npnkajomnfmgoakdnjcafbnmcgfkgghc'
 ORIGIN = 'https://auto-rc.luopeike.com'
+SOFTWARE_VERSION = '2.0.3'
+SUPPORT_EMAIL = 'cameoshell09@gmail.com'
 PAGES = ('index', 'help', 'support', 'privacy-policy')
 ARROW = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"></path></svg>'
 LANGUAGES = (
@@ -105,22 +107,23 @@ def faq(c, opened=False):
     return f'<section class="section faq-section" id="faq" aria-labelledby="faq-title"><h2 id="faq-title">{e(c["faqTitle"])}</h2><div class="faq-list">{items}</div></section>'
 
 
-def workflow_image(locale, scene, alt, prefix):
+def workflow_image(c, locale, scene, alt, prefix):
     file = f"{prefix}images/web-workflows-v2/{locale}-{scene}.jpg"
     width, height = (1440, 900) if scene == 'overview' else (1100, 750)
-    return (f'<a href="{file}" class="workflow-image"><img src="{file}" width="{width}" height="{height}" '
-            f'alt="{e(alt)}" loading="lazy" decoding="async"></a>')
+    return (f'<a href="{file}" class="workflow-image" target="_blank" rel="noopener">'
+            f'<img src="{file}" width="{width}" height="{height}" alt="{e(alt)}" loading="lazy" decoding="async">'
+            f'<span>{e(c["openImage"])}</span></a>')
 
 
 def workflow_section(c, locale, prefix, link_prefix=''):
     steps = ' · '.join(c['workflowActions'])
     return (f'<section class="section workflow-feature" id="workflows"><div><h2>{e(c["workflowTitle"])}</h2>'
             f'<p>{e(c["workflowBody"])}</p><a class="text-link" href="{link_prefix}help#workflows">{e(c["guide"])}{ARROW}</a></div>'
-            f'{workflow_image(locale, "overview", steps, prefix)}</section>')
+            f'{workflow_image(c, locale, "overview", c["workflowTitle"] + " — " + steps, prefix)}</section>')
 
 
 def help_page(c, h, locale, prefix, link_prefix=''):
-    sections = [('workflows', c['workflowTitle']), ('enable', h['enable'])] + list(zip(GUIDE_IDS, c['tabs'])) + [
+    sections = [('workflows', h['workflowQuestion']), ('enable', h['enable'])] + list(zip(GUIDE_IDS, c['tabs'])) + [
         ('troubleshooting', h['troubleshooting']), ('contact', h['contactTitle'])]
     contents = ''.join(f'<a href="#{anchor}">{e(label)}</a>' for anchor, label in sections)
     platforms = ''.join(f'<article><h3>{e(title)}</h3><p>{e(body)}</p></article>' for title, body in c['platforms'])
@@ -134,8 +137,8 @@ def help_page(c, h, locale, prefix, link_prefix=''):
             f'<nav class="help-contents" aria-label="{e(h["toc"])}"><h2>{e(h["toc"])}</h2>{contents}</nav>'
             f'<section class="section tutorial" id="workflows"><h2>{e(h["workflowQuestion"])}</h2>'
             f'<ol class="tutorial-steps">{"".join(f"<li>{e(step)}</li>" for step in h["workflowSteps"])}</ol>'
-            f'{workflow_image(locale, "load", c["workflowActions"][1] + " · Mac", prefix)}'
-            f'<h3>{e(h["wildcardQuestion"])}</h3><p>{e(h["wildcards"])} <bdi><code>*_AVS_*</code></bdi></p>'
+            f'{workflow_image(c, locale, "load", h["workflowQuestion"] + " — " + c["workflowActions"][1] + " · Mac", prefix)}'
+            f'<h3>{e(h["wildcardQuestion"])}</h3><p>{e(h["wildcards"])} <bdi><code>{e(c["wildcardExample"])}</code></bdi></p>'
             f'<aside class="platform-note"><h3>iPhone · iPad</h3><p>{e(h["mobileForeground"])}</p>'
             f'<h3>Mac</h3><p>{e(h["foreground"])}</p></aside></section>'
             f'<section class="section" id="enable" aria-labelledby="enable-title"><h2 id="enable-title">{e(h["enable"])}</h2><div class="platform-guides">{platforms}</div></section>'
@@ -157,10 +160,10 @@ def order_demo(c, locale):
         <div class="orders"><h2>{e(d['title'])}</h2>
           <div class="order-tools"><select aria-label="{e(d['status'])}" disabled><option value="pending">{e(d['pending'])}</option><option value="all">{e(d['all'])}</option></select>
           <button type="button" class="refresh-orders" aria-label="{e(d['refresh'])}" disabled>↻</button></div>
-          <ul class="order-list">{initial}</ul></div>
+          <ul class="order-list" aria-live="polite">{initial}</ul></div>
       </div>
-      <div class="demo-player" hidden><div><strong>{e(c['tabs'][2])}</strong><span><bdi>00:03</bdi></span></div>
-        <button type="button" data-play data-start="{e(c['demo']['start'])}" data-stop="{e(c['demo']['stop'])}"><i aria-hidden="true"></i><span>{e(c['demo']['start'])}</span></button></div>
+      <div class="demo-player" data-pending-init><div><strong>{e(c['tabs'][2])}</strong><span><bdi>00:03</bdi></span></div>
+        <button type="button" data-play aria-pressed="false" disabled data-start="{e(c['demo']['start'])}" data-stop="{e(c['demo']['stop'])}"><i aria-hidden="true"></i><span>{e(c['demo']['start'])}</span></button></div>
     </section>'''
 
 
@@ -168,23 +171,24 @@ def showcase(c, h, locale, prefix, assets, link_prefix=''):
     choices, panels = [], []
     for i, scene in enumerate(SCENES):
         label = e(c['tabs'][i])
-        asset = assets.get((locale, scene))
+        localized = assets.get((locale, scene))
+        asset = localized or assets.get(('en-US', scene))
         figure = ''
         if asset:
             file = prefix + asset['file']
             figure = f'''<figure><a href="{file}" target="_blank" rel="noopener" aria-label="{e(c['openImage'])}"><img src="{file}" alt="{e(c['tabs'][i] + ' — ' + c['captureAlt'])}" width="{asset['width']}" height="{asset['height']}" loading="lazy" decoding="async"></a>
-          <figcaption>{e(c['caption'])}</figcaption></figure>'''
+          <figcaption>{e(c['caption'] if localized else c['fallbackCaption'])}</figcaption></figure>'''
         choices.append(f'<a id="task-tab-{i}" href="#task-panel-{i}">{label}</a>')
-        panels.append(f'''<article id="task-panel-{i}" class="mode-panel">{figure}
+        panels.append(f'''<article id="task-panel-{i}" class="mode-panel{' mode-panel-text' if not figure else ''}">{figure}
           <h3>{label}</h3><p>{e(c['modes'][i])}</p><a class="text-link" href="{link_prefix}help#{GUIDE_IDS[i]}">{e(h['links'][i])}{ARROW}</a></article>''')
     return f'''<section id="tasks" class="showcase" data-viewer aria-labelledby="tasks-title">
         <div class="showcase-menu"><h2 id="tasks-title">{e(c['tasks'])}</h2>
-        <nav class="mode-list" aria-label="{e(c['previewLabel'])}">{''.join(choices)}</nav></div>
+        <div class="mode-list" aria-label="{e(c['previewLabel'])}">{''.join(choices)}</div></div>
         <div class="showcase-media">{''.join(panels)}</div></section>'''
 
 
 def footer(c, links, home_href='./'):
-    return f'<footer class="site-footer"><a class="footer-brand" href="{home_href}">Auto Refresh &amp; Clicker</a><nav aria-label="{e(c["guide"])}">{links}</nav></footer>'
+    return f'<footer class="site-footer"><a class="footer-brand" href="{home_href}">Auto Refresh &amp; Clicker</a><nav aria-label="{e(c["footerNav"])}">{links}</nav></footer>'
 
 
 def page_path(locale, page):
@@ -233,9 +237,32 @@ def language_switch(locale, page, label):
             f'<nav class="language-options" aria-label="{e(label)}">{links}</nav></details>')
 
 
+def theme_colors():
+    return ('<meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff">\n  '
+            '<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0f141c">')
+
+
+def script_tag(prefix):
+    version = hashlib.sha256((ROOT / 'script/site.js').read_bytes()).hexdigest()[:12]
+    return f'<script src="{prefix}script/site.js?v={version}" defer></script>'
+
+
+def page_header(c, locale, page, prefix, link_prefix, home_href, labels):
+    links = ''.join(
+        f'<a href="{link_prefix}{target}"' + (' aria-current="page"' if target == page else '') +
+        f'>{e(labels[target])}</a>'
+        for target in ('help', 'support', 'privacy-policy')
+    )
+    header = (f'<header class="topbar"><a class="brand" href="{home_href}">'
+              f'<img src="{prefix}images/app-icon.png" alt="" width="36" height="36"><span>Auto Refresh &amp; Clicker</span></a>'
+              f'<nav class="nav" aria-label="{e(c["primaryNav"])}">{links}</nav>'
+              f'{language_switch(locale, page, labels["languages"])}</header>')
+    return header, links
+
+
 def build_not_found():
-    links = ''.join(f'<a href="/{code}/" lang="{code}" hreflang="{code}" dir="auto">{e(name)}</a>'
-                    for code, name in LANGUAGES)
+    c = COPY['en-US']
+    header, links = page_header(c, 'en-US', 'index', '/', '/en-US/', '/en-US/', c['nav'])
     styles = ''.join(
         f'<link rel="stylesheet" href="/style/{name}?v={hashlib.sha256((ROOT / "style" / name).read_bytes()).hexdigest()[:12]}">'
         for name in ('foundations.css', 'site.css')
@@ -243,14 +270,43 @@ def build_not_found():
     document = f'''<!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Page not found — Auto Refresh &amp; Clicker</title><meta name="robots" content="noindex, follow">
-<meta name="theme-color" content="#ffffff">{styles}<link rel="icon" href="/favicon/favicon.ico"></head>
-<body><div class="page"><div class="container narrow"><header class="topbar">
-<a class="brand" href="/en-US/"><img src="/images/app-icon.png" alt="" width="38" height="38"><span>Auto Refresh &amp; Clicker</span></a>
-</header><main class="content-page"><p class="eyebrow">404</p><h1>Page not found</h1>
-<p>This link may be out of date. Choose your language to return to the homepage.</p>
-<nav class="not-found-languages" aria-label="Languages">{links}</nav></main></div></div></body></html>
+{theme_colors()}{styles}<link rel="icon" href="/favicon/favicon.ico"></head>
+<body><a class="skip-link" href="#main-content">{e(c['skip'])}</a><div class="page"><div class="container narrow">{header}
+<main id="main-content" class="content-page"><h1>Page not found</h1>
+<p>Check the address or return to the homepage.</p><p><a href="/en-US/">Auto Refresh &amp; Clicker</a></p>
+</main>{footer(c, links, '/en-US/')}</div></div>{script_tag('/')}</body></html>
 '''
     (ROOT / '404.html').write_text(document)
+
+
+def support_page(c, h, document, link_prefix):
+    section = re.search(r'<section class="section support-list">(.*?)</section>', document, flags=re.S)[1]
+    purchase = re.findall(r'<article>.*?</article>', section, flags=re.S)[1]
+    workflow_steps = ''.join(f'<li>{e(step)}</li>' for step in h['workflowSteps'])
+    return (f'<main id="main-content" class="content-page"><h1>{e(c["supportTitle"])}</h1>'
+            f'<p class="lead small">{e(h["supportDescription"])}</p>{stores(c)}'
+            f'<p><a class="text-link" href="mailto:{SUPPORT_EMAIL}">{SUPPORT_EMAIL}</a></p>'
+            f'<section class="section support-list">'
+            f'<article><h2>{e(c["workflowTitle"])}</h2><ol>{workflow_steps}</ol>'
+            f'<a class="text-link" href="{link_prefix}help#workflows">{e(c["guide"])}{ARROW}</a></article>{purchase}'
+            f'<article><h2>{e(h["wildcardQuestion"])}</h2><p>{e(h["wildcards"])} <bdi><code>{e(c["wildcardExample"])}</code></bdi></p></article>'
+            f'<article><h2>{e(h["contactTitle"])}</h2><p>{e(h["contactBody"])}</p>'
+            f'<a class="text-link" href="{link_prefix}help#troubleshooting">{e(h["troubleshooting"])}{ARROW}</a></article>'
+            f'</section></main>')
+
+
+def privacy_page(c, document):
+    main = re.search(r'<main\b[\s\S]*?</main>', document)[0]
+    paragraphs = re.findall(r'<p(?: [^>]*)?>.*?</p>', main, flags=re.S)
+    assert len(paragraphs) >= 6, 'Expected the existing localized policy paragraphs'
+    paragraphs[3] = f'<p>{e(c["privacyHistory"])}</p>'
+    headings = c['privacySections']
+    contact = f'<p><a href="mailto:{SUPPORT_EMAIL}">{SUPPORT_EMAIL}</a></p>'
+    sections = (paragraphs[2], paragraphs[3], ''.join(paragraphs[4:-1]), contact)
+    return (f'<main id="main-content" class="content-page privacy-page"><h1>{e(c["privacyPolicyTitle"])}</h1>'
+            f'{paragraphs[0]}{paragraphs[1]}' +
+            ''.join(f'<section><h2>{e(title)}</h2>{paragraph}</section>' for title, paragraph in zip(headings, sections)) +
+            '</main>')
 
 
 def build_page(path, locale, page, assets):
@@ -269,51 +325,24 @@ def build_page(path, locale, page, assets):
     prefix = '' if is_root else '../'
     link_prefix = f'{locale}/' if is_root else ''
     home_href = f'{locale}/' if is_root else './'
-    header = re.search(r'<header\b[\s\S]*?</header>', document).group()
-    header = re.sub(r'aria-label="Primary"', f'aria-label="{e(c["guide"])}"', header)
-    if is_root:
-        header = re.sub(r'(<a class="brand" href=")[^"]*(")', rf'\g<1>{home_href}\2', header)
-        for target in ('help', 'support', 'privacy-policy'):
-            header = re.sub(rf'<a href="{target}"(\s+aria-current="page")?>', f'<a href="{link_prefix}{target}">', header)
-    switch_pattern = r'<(?:label|details)\b[^>]*class="language-switch"[^>]*>[\s\S]*?</(?:label|details)>'
-    switch = re.search(switch_pattern, header)
-    assert switch, f'Missing language navigation: {path}'
-    label = unescape(re.search(r'<(?:select|nav)\b[^>]*aria-label="([^"]+)"', switch.group()).group(1))
-    header = re.sub(switch_pattern, lambda _: language_switch(locale, page, label), header)
-    if page != 'index':
-        header = header.replace(f'<a href="{link_prefix}{page}">', f'<a href="{link_prefix}{page}" aria-current="page">')
-    links = re.search(r'<nav\b[^>]*>([\s\S]*?)</nav>', header).group(1)
-    privacy_label = unescape(re.search(r'href="(?:en-US/)?privacy-policy"[^>]*>(.*?)</a>', header).group(1))
+    header, links = page_header(c, locale, page, prefix, link_prefix, home_href, c['nav'])
+    privacy_label = c['nav']['privacy-policy']
     if page == 'index':
         headline = e(c['demo']['heading']).replace('，', '，<wbr>') if locale in ('zh-Hans', 'zh-Hant') else e(c['demo']['heading'])
-        main = f'''<main id="main-content" class="landing"><section class="opening" aria-labelledby="hero-title"><div class="opening-copy"><h1 id="hero-title">{headline}</h1><p class="lead">{e(c['intro'])}</p></div>{order_demo(c, locale)}<div class="opening-actions">{stores(c)}<p class="hero-note">{e(c['ctaText'])}</p><a class="text-link" href="#workflows">{e(c['jump'])}{ARROW}</a></div></section>
+        main = f'''<main id="main-content" class="landing"><section class="opening" aria-labelledby="hero-title"><div class="opening-copy"><h1 id="hero-title">{headline}</h1><p class="lead">{e(c['intro'])}</p></div><div class="opening-actions">{stores(c)}<p class="hero-note">{e(c['ctaText'])}</p><a class="text-link" href="#workflows">{e(c['jump'])}{ARROW}</a></div>{order_demo(c, locale)}</section>
           {workflow_section(c, locale, prefix, link_prefix)}{showcase(c, h, locale, prefix, assets, link_prefix)}{setup(c, link_prefix=link_prefix)}<section class="section privacy-section"><h2>{e(c['privacyTitle'])}</h2><div><p>{e(c['privacyText'])}</p><a class="text-link" href="{link_prefix}privacy-policy">{e(privacy_label)}{ARROW}</a></div></section>{faq(c)}<section class="section closing"><div><h2>{e(c['cta'])}</h2></div><div>{stores(c)}<p class="capture-caption">{e(c['priceNote'])}</p></div></section></main>'''
     elif page == 'help':
         main = help_page(c, h, locale, prefix, link_prefix)
+    elif page == 'support':
+        main = support_page(c, h, document, link_prefix)
     else:
-        main = re.search(r'<main\b[\s\S]*?</main>', document).group()
-        if 'id="main-content"' not in main:
-            main = re.sub(r'<main\b', '<main id="main-content"', main, count=1)
-        if page == 'support':
-            # Keep the existing contact links and purchase guidance. Replace the
-            # old supplemental cards, some of which described the removed mode.
-            pattern = r'<section class="section support-list">([\s\S]*?)</section>'
-            section = re.search(pattern, main)
-            articles = re.findall(r'<article>[\s\S]*?</article>', section[1])[:4]
-            articles[0] = f'<article><h2>{e(c["workflowTitle"])}</h2><p>{e(h["workflowSteps"][-1])}</p><a class="text-link" href="{link_prefix}help#workflows">{e(c["guide"])}{ARROW}</a></article>'
-            articles[2] = f'<article><h2>{e(h["wildcardQuestion"])}</h2><p>{e(h["wildcards"])}</p></article>'
-            if is_root:
-                articles[3] = articles[3].replace('href="help"', f'href="{link_prefix}help"')
-            main = re.sub(r'<p class="lead small">.*?</p>', lambda _: f'<p class="lead small">{e(h["supportDescription"])}</p>', main, count=1)
-            articles.append(f'<article><h2>{e(h["contactTitle"])}</h2><p>{e(h["contactBody"])}</p><a class="text-link" href="{link_prefix}help#troubleshooting">{e(h["troubleshooting"])}{ARROW}</a></article>')
-            main = re.sub(pattern, lambda _: '<section class="section support-list">' + ''.join(articles) + '</section>', main)
-    body = f'<body><a class="skip-link" href="#main-content">{e(c["skip"])}</a><div class="page"><div class="container{" narrow" if page != "index" else ""}">{header}{main}{footer(c, links, home_href)}</div></div>'
-    if page == 'index':
-        version = hashlib.sha256((ROOT / 'script/site.js').read_bytes()).hexdigest()[:12]
-        body += f'<script src="{prefix}script/site.js?v={version}" defer></script>'
-    body += '</body>'
+        main = privacy_page(c, document)
+    body = (f'<body><a class="skip-link" href="#main-content">{e(c["skip"])}</a>'
+            f'<div class="page"><div class="container{" narrow" if page != "index" else ""}">{header}{main}'
+            f'{footer(c, links, home_href)}</div></div>{script_tag(prefix)}</body>')
     document = re.sub(r'<body>[\s\S]*?</body>', lambda _: body, document)
-    document = re.sub(r'<meta name="theme-color"[^>]*>', '<meta name="theme-color" content="#ffffff">', document)
+    document = re.sub(r'^[ \t]*<meta name="theme-color"[^>]*>\n?', '', document, flags=re.M)
+    document = document.replace('<meta charset="UTF-8">', f'<meta charset="UTF-8">\n  {theme_colors()}')
     if 'foundations.css' not in document:
         document = document.replace(f'<link rel="stylesheet" href="{prefix}style/site.css">', f'<link rel="stylesheet" href="{prefix}style/foundations.css">\n  <link rel="stylesheet" href="{prefix}style/site.css">')
     if page == 'index' and 'landing.css' not in document:
@@ -326,17 +355,18 @@ def build_page(path, locale, page, assets):
                     'support': h['supportDescription'], 'privacy-policy': h['privacyDescription']}
     for attribute in ('name="description"', 'property="og:description"'):
         document = re.sub(f'<meta {attribute} content="[^"]*">', lambda _: f'<meta {attribute} content="{e(descriptions[page])}">', document)
-    if page in ('index', 'help'):
-        title = e((c['pageTitle'] if page == 'index' else h['title']) + ' · Auto Refresh & Clicker')
-        document = re.sub(r'<title>[\s\S]*?</title>', lambda _: f'<title>{title}</title>', document)
-        document = re.sub(r'<meta property="og:title" content="[^"]*">', lambda _: f'<meta property="og:title" content="{title}">', document)
+    page_title = {'index': c['pageTitle'], 'help': h['title'],
+                  'support': c['supportTitle'], 'privacy-policy': c['privacyPolicyTitle']}[page]
+    title = e(page_title + ' · Auto Refresh & Clicker')
+    document = re.sub(r'<title>[\s\S]*?</title>', lambda _: f'<title>{title}</title>', document)
+    document = re.sub(r'<meta property="og:title" content="[^"]*">', lambda _: f'<meta property="og:title" content="{title}">', document)
     if page == 'index':
         url = f'https://auto-rc.luopeike.com/{locale}/'
         image = f'https://auto-rc.luopeike.com/images/web-workflows-v2/{locale}-overview.jpg'
         schema = {'@context': 'https://schema.org', '@type': 'SoftwareApplication',
                   '@id': 'https://auto-rc.luopeike.com/#app', 'name': 'Auto Refresh & Clicker',
                   'applicationCategory': 'UtilitiesApplication', 'operatingSystem': ['iOS', 'iPadOS', 'macOS'],
-                  'softwareVersion': '2.0.0', 'url': url, 'downloadUrl': APP_STORE,
+                  'softwareVersion': SOFTWARE_VERSION, 'url': url, 'downloadUrl': APP_STORE,
                   'description': c['intro'], 'screenshot': image, 'inLanguage': locale,
                   'featureList': [c['workflowTitle'], *c['tabs']]}
         document = re.sub(r'<meta property="og:image" content="[^"]*">', f'<meta property="og:image" content="{image}">', document)

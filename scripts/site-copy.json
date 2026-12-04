@@ -35,7 +35,7 @@
     ],
     "modes": [
       "Pick a preset or enter a precise interval to keep dashboards, inventory, and status pages current.",
-      "Choose a button or link on the page, or enter its title. After each refresh, follow your click steps with a wait after each one.",
+      "Choose a button or link on the page, or enter its title. After each refresh, follow your click steps with a wait after each one. Set a click limit for each step. If a target is missing, that step is retried after the next refresh.",
       "Repeat clicks without reloading the page. Pick even an icon button, set the interval and keep your list moving."
     ],
     "setup": "Set up the Safari extension",
@@ -77,7 +77,7 @@
     ],
     "cta": "Make the next refresh automatic.",
     "ctaText": "iPhone · iPad · Mac | Safari · Chrome",
-    "caption": "Safari on Mac 1.10.0 · Actual captures on a local demonstration page",
+    "caption": "Safari on Mac · Actual captures on a local demonstration page",
     "previewLabel": "Explore the Safari tasks",
     "captureAlt": "Safari extension with a configured task, running state, countdown, and Stop control",
     "priceNote": "See each store for current pricing and compatibility.",
@@ -94,7 +94,26 @@
       "Load workflow",
       "Start",
       "Stop"
-    ]
+    ],
+    "privacyHistory": "When you open a website inside Auto Refresh & Clicker, the app saves its full address, page title and last visit time on this device. The app keeps up to 500 recent pages on this device. In History, turn off “Record visits” to pause recording. You can delete a single entry or choose “Clear history” to remove all visits. Your bookmarks and saved workflows are kept.",
+    "privacySections": [
+      "Extension settings",
+      "In-app history",
+      "Analytics and support",
+      "Contact"
+    ],
+    "nav": {
+      "help": "Help",
+      "support": "Support",
+      "privacy-policy": "Privacy",
+      "languages": "Language"
+    },
+    "primaryNav": "Main navigation",
+    "footerNav": "Footer navigation",
+    "fallbackCaption": "Safari on Mac · English screenshot",
+    "wildcardExample": "*Next*",
+    "supportTitle": "Support",
+    "privacyPolicyTitle": "Privacy Policy"
   },
   "zh-Hans": {
     "openImage": "查看完整尺寸截图",
@@ -132,7 +151,7 @@
     ],
     "modes": [
       "选择常用时间或输入精确间隔，让看板、库存和状态页面保持更新。",
-      "直接选择网页上的按钮或超链接，也能输入标题。每次刷新后，按你的顺序点击，并在每步之后等待。",
+      "直接选择网页上的按钮或超链接，也能输入标题。每次刷新后，按你的顺序点击，并在每步之后等待。 每一步都可设置点击上限。找不到目标时，该步骤会在下次刷新后重试。",
       "只点击，不重载网页。图标按钮也能直接选中，设好间隔，让列表自己更新。"
     ],
     "setup": "设置 Safari 扩展",
@@ -174,7 +193,7 @@
     ],
     "cta": "让下一次刷新，自动完成。",
     "ctaText": "iPhone · iPad · Mac | Safari · Chrome",
-    "caption": "Mac 上的 Safari 1.10.0 · 在本地演示网页中实际拍摄",
+    "caption": "Mac 上的 Safari · 在本地演示网页中实际拍摄",
     "previewLabel": "查看 Safari 的三种任务",
     "captureAlt": "Safari 扩展已配置任务，显示运行状态、倒计时和停止按钮",
     "priceNote": "当前价格与兼容性以各商店页面为准。",
@@ -191,7 +210,26 @@
       "载入流程",
       "开始",
       "停止"
-    ]
+    ],
+    "privacyHistory": "在 App 内打开网页时，Auto Refresh & Clicker 会在本机保存完整网址、网页标题和最近访问时间。App 在本机保留最近访问的最多 500 个网页。在「历史记录」中关闭「记录浏览历史」，即可暂停记录后续访问。你可以删除单条记录，也可以选择「清空历史记录」删除全部访问记录。收藏和已保存的工作流会保留。",
+    "privacySections": [
+      "扩展设置",
+      "App 内浏览历史",
+      "分析与支持",
+      "联系"
+    ],
+    "nav": {
+      "help": "帮助",
+      "support": "支持",
+      "privacy-policy": "隐私",
+      "languages": "语言"
+    },
+    "primaryNav": "主导航",
+    "footerNav": "页脚导航",
+    "fallbackCaption": "Mac 版 Safari · 英文截图",
+    "wildcardExample": "*下一页*",
+    "supportTitle": "支持",
+    "privacyPolicyTitle": "隐私政策"
   },
   "zh-Hant": {
     "openImage": "查看完整尺寸截圖",
@@ -229,7 +267,7 @@
     ],
     "modes": [
       "選擇常用時間或輸入精確間隔，讓看板、庫存與狀態頁面保持更新。",
-      "直接選取網頁上的按鈕或超連結，也能輸入標題。每次重新整理後，依你的順序點擊，並在每步之後等待。",
+      "直接選取網頁上的按鈕或超連結，也能輸入標題。每次重新整理後，依你的順序點擊，並在每步之後等待。 每一步都可設定點擊上限。找不到目標時，該步驟會在下次重新整理後重試。",
       "只點擊，不重新載入網頁。圖示按鈕也能直接選取，設好間隔，讓清單自己更新。"
     ],
     "setup": "設定 Safari 延伸功能",
@@ -271,7 +309,7 @@
     ],
     "cta": "讓下一次重新整理，自動完成。",
     "ctaText": "iPhone · iPad · Mac | Safari · Chrome",
-    "caption": "Mac 上的 Safari 1.10.0 · 在本機示範網頁中實際拍攝",
+    "caption": "Mac 上的 Safari · 在本機示範網頁中實際拍攝",
     "previewLabel": "查看 Safari 的三種任務",
     "captureAlt": "Safari 擴充功能已設定任務，顯示執行狀態、倒數計時與停止按鈕",
     "priceNote": "目前價格與相容性以各商店頁面為準。",
@@ -288,7 +326,26 @@
       "載入流程",
       "開始",
       "停止"
-    ]
+    ],
+    "privacyHistory": "在 App 內開啟網頁時，Auto Refresh & Clicker 會在這部裝置上儲存完整網址、網頁標題及最近造訪時間。App 在這部裝置上保留最近造訪的最多 500 個網頁。在「瀏覽記錄」中關閉「記錄瀏覽活動」，即可暫停記錄之後的造訪。你可以刪除單筆記錄，也可以選擇「清除瀏覽記錄」刪除全部造訪記錄。書籤和已儲存的工作流程會保留。",
+    "privacySections": [
+      "擴充功能設定",
+      "App 內瀏覽記錄",
+      "分析與支援",
+      "聯絡"
+    ],
+    "nav": {
+      "help": "說明",
+      "support": "支援",
+      "privacy-policy": "隱私",
+      "languages": "語言"
+    },
+    "primaryNav": "主導覽",
+    "footerNav": "頁尾導覽",
+    "fallbackCaption": "Mac 版 Safari · 英文截圖",
+    "wildcardExample": "*下一頁*",
+    "supportTitle": "支援",
+    "privacyPolicyTitle": "隱私權政策"
   },
   "ja": {
     "openImage": "元のサイズで表示",
@@ -326,7 +383,7 @@
     ],
     "modes": [
       "プリセットまたは正確な間隔を指定して、在庫やステータスページを更新します。",
-      "ページ上でボタンやリンクを選ぶか、タイトルを入力。更新後は設定した順番と待機時間でクリックします。",
+      "ページ上でボタンやリンクを選ぶか、タイトルを入力。更新後は設定した順番と待機時間でクリックします。 ステップごとにクリック回数の上限を設定できます。対象が見つからないステップは、次回の更新後に再試行します。",
       "ページを再読み込みせず、クリックだけ繰り返し。アイコンも選べます。間隔を決めてリストを更新しましょう。"
     ],
     "setup": "Safariの拡張機能を設定する",
@@ -368,7 +425,7 @@
     ],
     "cta": "次の更新は、自動で。",
     "ctaText": "iPhone · iPad · Mac | Safari · Chrome",
-    "caption": "Mac 版 Safari 1.10.0 · ローカルデモページでの実際の画面",
+    "caption": "Mac 版 Safari · ローカルデモページでの実際の画面",
     "previewLabel": "Safari のタスクを見る",
     "captureAlt": "タスク設定、実行状態、カウントダウン、停止ボタンを表示した Safari 拡張機能",
     "priceNote": "最新の価格と互換性は各ストアでご確認ください。",
@@ -385,7 +442,26 @@
       "手順を読み込む",
       "開始",
       "停止"
-    ]
+    ],
+    "privacyHistory": "Auto Refresh & Clicker のアプリ内でウェブページを開くと、ページの完全な URL、タイトル、最後に開いた日時がこのデバイスに保存されます。アプリは最近開いたページをこのデバイスに最大500件保存します。「履歴」で「閲覧履歴を記録」をオフにすると、それ以降の記録を一時停止できます。履歴は個別に削除することも、「履歴を消去」ですべて削除することもできます。ブックマークと保存済みの手順は残ります。",
+    "privacySections": [
+      "機能拡張の設定",
+      "アプリ内の履歴",
+      "分析とサポート",
+      "お問い合わせ"
+    ],
+    "nav": {
+      "help": "ヘルプ",
+      "support": "サポート",
+      "privacy-policy": "プライバシー",
+      "languages": "言語"
+    },
+    "primaryNav": "メインナビゲーション",
+    "footerNav": "フッターナビゲーション",
+    "fallbackCaption": "Mac の Safari · 英語のスクリーンショット",
+    "wildcardExample": "*次へ*",
+    "supportTitle": "サポート",
+    "privacyPolicyTitle": "プライバシーポリシー"
   },
   "ko": {
     "openImage": "원본 크기로 보기",
@@ -423,7 +499,7 @@
     ],
     "modes": [
       "기본 시간이나 정확한 간격을 지정해 대시보드, 재고, 상태 페이지를 최신으로 유지하세요.",
-      "페이지에서 버튼이나 링크를 선택하거나 제목을 입력하세요. 새로고침 후 정한 순서와 대기 시간대로 클릭합니다.",
+      "페이지에서 버튼이나 링크를 선택하거나 제목을 입력하세요. 새로고침 후 정한 순서와 대기 시간대로 클릭합니다. 단계마다 클릭 한도를 설정할 수 있습니다. 대상을 찾지 못하면 다음 새로고침 후 해당 단계를 다시 시도합니다.",
       "페이지를 다시 불러오지 않고 클릭만 반복하세요. 아이콘 버튼도 고를 수 있어 목록을 업데이트하기 편합니다."
     ],
     "setup": "Safari 확장 프로그램 설정",
@@ -465,7 +541,7 @@
     ],
     "cta": "다음 새로고침은 자동으로.",
     "ctaText": "iPhone · iPad · Mac | Safari · Chrome",
-    "caption": "Mac의 Safari 1.10.0 · 로컬 데모 페이지의 실제 화면",
+    "caption": "Mac의 Safari · 로컬 데모 페이지의 실제 화면",
     "previewLabel": "Safari 작업 살펴보기",
     "captureAlt": "작업 설정, 실행 상태, 카운트다운, 중지 버튼이 표시된 Safari 확장 프로그램",
     "priceNote": "현재 가격과 호환성은 각 스토어에서 확인하세요.",
@@ -482,7 +558,26 @@
       "작업 순서 불러오기",
       "시작",
       "중지"
-    ]
+    ],
+    "privacyHistory": "Auto Refresh & Clicker 앱 안에서 웹페이지를 열면 전체 주소, 페이지 제목, 마지막 방문 시간이 이 기기에 저장됩니다. 앱은 이 기기에 최근 방문한 페이지를 최대 500개 저장합니다. ‘방문 기록’에서 ‘방문 기록 저장’을 끄면 이후 방문은 기록되지 않습니다. 항목을 하나씩 삭제하거나 ‘방문 기록 지우기’로 모두 삭제할 수 있습니다. 북마크와 저장한 작업 순서는 그대로 유지됩니다.",
+    "privacySections": [
+      "확장 프로그램 설정",
+      "앱 내 방문 기록",
+      "분석 및 지원",
+      "문의"
+    ],
+    "nav": {
+      "help": "도움말",
+      "support": "지원",
+      "privacy-policy": "개인정보",
+      "languages": "언어"
+    },
+    "primaryNav": "주 탐색",
+    "footerNav": "바닥글 탐색",
+    "fallbackCaption": "Mac용 Safari · 영어 스크린샷",
+    "wildcardExample": "*다음*",
+    "supportTitle": "지원",
+    "privacyPolicyTitle": "개인정보 처리방침"
   },
   "de-DE": {
     "openImage": "Aufnahme in voller Größe öffnen",
@@ -504,7 +599,7 @@
       "Seiten aktuell.",
       "Zeit für Sie."
     ],
-    "intro": "Öffne die Bestellliste per Lesezeichen. Lade den gespeicherten Ablauf, um das Aktualisieren-Symbol in festen Abständen anzuklicken. Das geht in der App und in Safari.",
+    "intro": "Öffnen Sie Ihre Bestellliste über ein Lesezeichen. Laden Sie den gespeicherten Ablauf, um das Aktualisieren-Symbol regelmäßig anzuklicken. Das geht in der App und in Safari.",
     "promise": "Im Browser. Ohne Benutzerkonto.",
     "skip": "Zum Inhalt",
     "jump": "So funktioniert es",
@@ -520,7 +615,7 @@
     ],
     "modes": [
       "Wählen Sie ein voreingestelltes oder genaues Intervall für Dashboards, Bestände und Statusseiten.",
-      "Schaltfläche oder Link auf der Seite wählen oder den Titel eingeben. Nach jedem Neuladen folgen Ihre Klicks mit einer Wartezeit nach jedem Schritt.",
+      "Schaltfläche oder Link auf der Seite wählen oder den Titel eingeben. Nach jedem Neuladen folgen Ihre Klicks mit einer Wartezeit nach jedem Schritt. Legen Sie für jeden Schritt ein Klicklimit fest. Fehlt das Ziel, wird der Schritt nach der nächsten Aktualisierung erneut versucht.",
       "Klicks wiederholen, ohne die Seite neu zu laden. Auch Symbolschaltflächen lassen sich auswählen. Intervall einstellen und die Liste aktualisieren lassen."
     ],
     "setup": "Safari-Erweiterung einrichten",
@@ -540,16 +635,16 @@
       ]
     ],
     "privacyTitle": "Lesezeichen, gespeicherte Abläufe und lokaler Verlauf",
-    "privacyText": "Gib Lesezeichen eigene Namen oder öffne besuchte Seiten über den Verlauf. Besuche bleiben auf diesem Gerät gespeichert, bis du sie löschst. Du kannst die Aufzeichnung pausieren oder den Verlauf löschen. Lesezeichen und gespeicherte Abläufe bleiben erhalten.",
+    "privacyText": "Geben Sie Lesezeichen eigene Namen oder öffnen Sie besuchte Seiten über den Verlauf. Sie können die Aufzeichnung pausieren oder den Verlauf löschen. Lesezeichen und gespeicherte Abläufe bleiben erhalten.",
     "faqTitle": "Gut zu wissen.",
     "faq": [
       [
         "Wo kann ich eine Aufgabe ausführen?",
-        "Öffne die Webseite in der App auf dem iPhone, iPad oder Mac oder verwende die Erweiterung in einem Safari-Tab. Für Chrome auf dem Desktop gibt es eine eigene Erweiterung."
+        "Öffnen Sie die Webseite in der App auf dem iPhone, iPad oder Mac oder verwenden Sie die Erweiterung in einem Safari-Tab. Für Chrome auf dem Desktop gibt es eine eigene Erweiterung."
       ],
       [
         "Was passiert, wenn sich der Name einer Schaltfläche ändert?",
-        "Wähle ein Symbol direkt aus oder gib den Namen einer Schaltfläche oder eines Links ein. Ändert sich ein Teil des Namens, aktiviere Platzhalter und setze dort ein * ein. Ist kein einzelnes bedienbares Element eindeutig zuzuordnen, hält der Ablauf an."
+        "Wählen Sie ein Symbol direkt aus oder geben Sie den Namen einer Schaltfläche oder eines Links ein. Aktivieren Sie Platzhalter und ersetzen Sie den veränderlichen Teil des Namens durch ein *. Für die Ausführung muss genau ein verfügbares Element passen."
       ],
       [
         "Warum fehlt die Erweiterung auf meinem Mac?",
@@ -562,24 +657,43 @@
     ],
     "cta": "Das nächste Neuladen? Automatisch.",
     "ctaText": "iPhone · iPad · Mac | Safari · Chrome",
-    "caption": "Safari auf dem Mac 1.10.0 · Echte Aufnahmen einer lokalen Demoseite",
+    "caption": "Safari auf dem Mac · Echte Aufnahmen einer lokalen Demoseite",
     "previewLabel": "Safari-Aufgaben ansehen",
     "captureAlt": "Safari-Erweiterung mit eingestellter Aufgabe, Ausführungsstatus, Countdown und Stopp-Schaltfläche",
     "priceNote": "Aktuelle Preise und Kompatibilität finden Sie im jeweiligen Store.",
     "demo": {
-      "heading": "Öffne deine Liste mit dem passenden Ablauf",
+      "heading": "Öffnen Sie Ihre Liste mit dem passenden Ablauf",
       "start": "Wiederholte Klicks testen",
       "stop": "Demo stoppen"
     },
     "pageTitle": "Webseiten automatisch aktualisieren und Klickabläufe speichern",
     "workflowTitle": "Einen gespeicherten Ablauf nutzen",
-    "workflowBody": "Speichere für dieselbe vollständige URL mehrere Abläufe unter eigenen Namen. Wenn du zurückkehrst, lade den gewünschten Ablauf, prüfe die Schritte und starte ihn. Die Abläufe bleiben in der App oder im Browser, in dem du sie angelegt hast.",
+    "workflowBody": "Speichern Sie für dieselbe vollständige URL mehrere Abläufe unter eigenen Namen. Laden Sie den gewünschten Ablauf, prüfen Sie die Schritte und starten Sie ihn. Die Abläufe bleiben in der App oder im Browser, in dem sie erstellt wurden.",
     "workflowActions": [
       "Lesezeichen",
       "Ablauf laden",
       "Start",
       "Stoppen"
-    ]
+    ],
+    "privacyHistory": "Wenn Sie eine Webseite in Auto Refresh & Clicker öffnen, speichert die App die vollständige Adresse, den Seitentitel und den Zeitpunkt des letzten Besuchs auf diesem Gerät. Die App speichert bis zu 500 zuletzt besuchte Seiten auf diesem Gerät. Deaktivieren Sie im Verlauf „Verlauf speichern“, um die Aufzeichnung weiterer Besuche zu pausieren. Sie können einzelne Einträge entfernen oder mit „Verlauf löschen“ alle Besuche löschen. Ihre Lesezeichen und gespeicherten Abläufe bleiben erhalten.",
+    "privacySections": [
+      "Erweiterungseinstellungen",
+      "Verlauf in der App",
+      "Analyse und Support",
+      "Kontakt"
+    ],
+    "nav": {
+      "help": "Hilfe",
+      "support": "Support",
+      "privacy-policy": "Datenschutz",
+      "languages": "Sprache"
+    },
+    "primaryNav": "Hauptnavigation",
+    "footerNav": "Fußzeilennavigation",
+    "fallbackCaption": "Safari auf dem Mac · Englischer Screenshot",
+    "wildcardExample": "*Weiter*",
+    "supportTitle": "Support",
+    "privacyPolicyTitle": "Datenschutzerklärung"
   },
   "fr-FR": {
     "openImage": "Ouvrir la capture en taille réelle",
@@ -617,7 +731,7 @@
     ],
     "modes": [
       "Choisissez un intervalle prédéfini ou précis pour garder vos tableaux de bord, stocks et suivis à jour.",
-      "Sélectionnez un bouton ou un lien, ou saisissez son titre. Après l’actualisation, les clics suivent votre ordre, avec une attente après chaque étape.",
+      "Sélectionnez un bouton ou un lien, ou saisissez son titre. Après l’actualisation, les clics suivent votre ordre, avec une attente après chaque étape. Fixez une limite de clics pour chaque étape. Si une cible manque, l’étape est retentée après l’actualisation suivante.",
       "Répétez les clics sans recharger la page. Même une icône se sélectionne : choisissez le rythme et laissez la liste s’actualiser."
     ],
     "setup": "Configurer l’extension Safari",
@@ -659,7 +773,7 @@
     ],
     "cta": "La prochaine actualisation sera automatique.",
     "ctaText": "iPhone · iPad · Mac | Safari · Chrome",
-    "caption": "Safari sur Mac 1.10.0 · Captures réelles sur une page de démonstration locale",
+    "caption": "Safari sur Mac · Captures réelles sur une page de démonstration locale",
     "previewLabel": "Découvrir les tâches Safari",
     "captureAlt": "Extension Safari avec une tâche configurée, son état, un compte à rebours et un bouton d’arrêt",
     "priceNote": "Consultez chaque boutique pour les prix et la compatibilité.",
@@ -676,7 +790,26 @@
       "Charger le scénario",
       "Démarrer",
       "Arrêter"
-    ]
+    ],
+    "privacyHistory": "Lorsque vous ouvrez une page dans Auto Refresh & Clicker, l’app conserve sur cet appareil son adresse complète, son titre et la date et l’heure de votre dernière visite. L’app conserve jusqu’à 500 pages récemment visitées sur cet appareil. Dans « Historique », désactivez « Enregistrer les visites » pour suspendre l’enregistrement des prochaines visites. Vous pouvez supprimer une seule entrée ou choisir « Effacer l’historique » pour les supprimer toutes. Vos favoris et vos scénarios enregistrés sont conservés.",
+    "privacySections": [
+      "Réglages de l’extension",
+      "Historique dans l’app",
+      "Analyse et assistance",
+      "Contact"
+    ],
+    "nav": {
+      "help": "Aide",
+      "support": "Support",
+      "privacy-policy": "Confidentialité",
+      "languages": "Langue"
+    },
+    "primaryNav": "Navigation principale",
+    "footerNav": "Navigation de pied de page",
+    "fallbackCaption": "Safari sur Mac · Capture en anglais",
+    "wildcardExample": "*Suivant*",
+    "supportTitle": "Support",
+    "privacyPolicyTitle": "Politique de confidentialité"
   },
   "es-ES": {
     "openImage": "Abrir captura a tamaño completo",
@@ -714,7 +847,7 @@
     ],
     "modes": [
       "Elige un intervalo predefinido o preciso para mantener al día paneles, inventarios y páginas de estado.",
-      "Elige un botón o enlace en la página, o escribe su título. Tras actualizar, los clics siguen tu orden, con una espera después de cada paso.",
+      "Elige un botón o enlace en la página, o escribe su título. Tras actualizar, los clics siguen tu orden, con una espera después de cada paso. Establece un límite de clics por paso. Si falta un objetivo, el paso se vuelve a intentar después de la siguiente actualización.",
       "Repite clics sin recargar la página. Selecciona incluso un icono, ajusta el intervalo y deja que la lista se actualice."
     ],
     "setup": "Configurar la extensión de Safari",
@@ -756,7 +889,7 @@
     ],
     "cta": "Haz automática la próxima actualización.",
     "ctaText": "iPhone · iPad · Mac | Safari · Chrome",
-    "caption": "Safari en Mac 1.10.0 · Capturas reales en una página de demostración local",
+    "caption": "Safari en Mac · Capturas reales en una página de demostración local",
     "previewLabel": "Explorar las tareas de Safari",
     "captureAlt": "Extensión de Safari con tarea configurada, estado de ejecución, cuenta atrás y botón para detener",
     "priceNote": "Consulta el precio y la compatibilidad en cada tienda.",
@@ -773,7 +906,26 @@
       "Cargar flujo",
       "Iniciar",
       "Detener"
-    ]
+    ],
+    "privacyHistory": "Al abrir una página dentro de Auto Refresh & Clicker, la app guarda en este dispositivo la dirección completa, el título y la fecha y hora de la última visita. La app guarda hasta 500 páginas visitadas recientemente en este dispositivo. En «Historial», desactiva «Registrar visitas» para dejar de registrar las visitas siguientes. Puedes eliminar una sola entrada o elegir «Borrar historial» para eliminarlas todas. Tus favoritos y flujos guardados se conservan.",
+    "privacySections": [
+      "Ajustes de la extensión",
+      "Historial en la app",
+      "Análisis y soporte",
+      "Contacto"
+    ],
+    "nav": {
+      "help": "Ayuda",
+      "support": "Soporte",
+      "privacy-policy": "Privacidad",
+      "languages": "Idioma"
+    },
+    "primaryNav": "Navegación principal",
+    "footerNav": "Navegación del pie de página",
+    "fallbackCaption": "Safari en Mac · Captura en inglés",
+    "wildcardExample": "*Siguiente*",
+    "supportTitle": "Soporte",
+    "privacyPolicyTitle": "Política de privacidad"
   },
   "pt-PT": {
     "openImage": "Abrir captura no tamanho original",
@@ -811,7 +963,7 @@
     ],
     "modes": [
       "Escolha um intervalo predefinido ou preciso para manter painéis, inventários e páginas de estado atualizados.",
-      "Escolha um botão ou uma ligação na página, ou escreva o título. Após atualizar, os cliques seguem a sua ordem, com uma espera depois de cada passo.",
+      "Escolha um botão ou uma ligação na página, ou escreva o título. Após atualizar, os cliques seguem a sua ordem, com uma espera depois de cada passo. Defina um limite de cliques por passo. Se não encontrar um alvo, o passo é repetido após a próxima atualização.",
       "Repita cliques sem recarregar a página. Selecione até um ícone, defina o intervalo e deixe a lista atualizar-se."
     ],
     "setup": "Configurar a extensão do Safari",
@@ -853,7 +1005,7 @@
     ],
     "cta": "Torne automática a próxima atualização.",
     "ctaText": "iPhone · iPad · Mac | Safari · Chrome",
-    "caption": "Safari no Mac 1.10.0 · Capturas reais numa página de demonstração local",
+    "caption": "Safari no Mac · Capturas reais numa página de demonstração local",
     "previewLabel": "Explorar as tarefas do Safari",
     "captureAlt": "Extensão Safari com tarefa configurada, estado, contagem decrescente e botão de paragem",
     "priceNote": "Consulte os preços e a compatibilidade em cada loja.",
@@ -870,7 +1022,26 @@
       "Carregar fluxo",
       "Iniciar",
       "Parar"
-    ]
+    ],
+    "privacyHistory": "Quando abre uma página na app Auto Refresh & Clicker, o endereço completo, o título e a data e hora da última visita ficam guardados neste dispositivo. A app guarda neste dispositivo até 500 páginas visitadas recentemente. Em «Histórico», desative «Registar visitas» para interromper o registo das visitas seguintes. Pode apagar uma entrada ou escolher «Limpar histórico» para apagar todas as visitas. Os favoritos e os fluxos guardados são mantidos.",
+    "privacySections": [
+      "Definições da extensão",
+      "Histórico na app",
+      "Análise e apoio",
+      "Contacto"
+    ],
+    "nav": {
+      "help": "Ajuda",
+      "support": "Suporte",
+      "privacy-policy": "Privacidade",
+      "languages": "Idioma"
+    },
+    "primaryNav": "Navegação principal",
+    "footerNav": "Navegação do rodapé",
+    "fallbackCaption": "Safari no Mac · Captura em inglês",
+    "wildcardExample": "*Seguinte*",
+    "supportTitle": "Suporte",
+    "privacyPolicyTitle": "Política de Privacidade"
   },
   "ar-SA": {
     "openImage": "افتح اللقطة بالحجم الكامل",
@@ -892,7 +1063,7 @@
       "صفحات محدّثة.",
       "ووقت لك."
     ],
-    "intro": "افتح قائمة الطلبات من المفضلة، وحمّل الخطوات المحفوظة للنقر على زر التحديث في القائمة على فترات منتظمة. يمكنك تنفيذ ذلك داخل التطبيق أو باستخدام إضافة سفاري.",
+    "intro": "افتح قائمة الطلبات من المفضلة، وحمّل خطوات سير العمل المحفوظة للنقر على زر التحديث في القائمة على فترات منتظمة. يمكنك تنفيذ ذلك داخل التطبيق أو باستخدام إضافة سفاري.",
     "promise": "داخل متصفحك. دون إنشاء حساب.",
     "skip": "انتقل إلى المحتوى",
     "jump": "شاهد طريقة العمل",
@@ -908,7 +1079,7 @@
     ],
     "modes": [
       "اختر مدة جاهزة أو فاصلاً دقيقًا لتحديث لوحات المعلومات والمخزون وصفحات الحالة.",
-      "اختر زرًا أو رابطًا من الصفحة، أو اكتب عنوانه. بعد كل تحديث، تُنفّذ النقرات بترتيبك مع انتظار بعد كل خطوة.",
+      "اختر زرًا أو رابطًا من الصفحة، أو اكتب عنوانه. بعد كل تحديث، تُنفّذ النقرات بترتيبك مع انتظار بعد كل خطوة. عيّن حدًا للنقرات في كل خطوة. إن تعذّر العثور على الهدف، تُعاد محاولة الخطوة بعد التحديث التالي.",
       "كرّر النقرات دون إعادة تحميل الصفحة. اختر حتى زر الرمز، وحدد الفاصل الزمني لتتجدد قائمتك تلقائيًا."
     ],
     "setup": "إعداد إضافة سفاري",
@@ -927,8 +1098,8 @@
         "ابدأ وتحقق من حالة التشغيل والعد التنازلي. يمكنك الإيقاف أو تطبيق التغييرات في أي وقت."
       ]
     ],
-    "privacyTitle": "المفضلة والتسلسلات المحفوظة وسجل الزيارات المحلي",
-    "privacyText": "سمِّ صفحاتك المفضلة أو أعد فتح صفحة من سجل الزيارات. يبقى السجل على هذا الجهاز حتى تحذفه. يمكنك إيقاف تسجيل الزيارات مؤقتًا أو مسح السجل مع الاحتفاظ بالمفضلة والتسلسلات المحفوظة.",
+    "privacyTitle": "المفضلة ومسارات العمل المحفوظة وسجل الزيارات المحلي",
+    "privacyText": "سمِّ صفحاتك المفضلة أو أعد فتح صفحة من سجل الزيارات. يبقى السجل على هذا الجهاز حتى تحذفه. يمكنك إيقاف تسجيل الزيارات مؤقتًا أو مسح السجل مع الاحتفاظ بالمفضلة ومسارات العمل المحفوظة.",
     "faqTitle": "إجابات مفيدة.",
     "faq": [
       [
@@ -950,24 +1121,43 @@
     ],
     "cta": "اجعل التحديث القادم تلقائيًا.",
     "ctaText": "iPhone · iPad · Mac | Safari · Chrome",
-    "caption": "Safari على Mac 1.10.0 · لقطات فعلية على صفحة عرض محلية",
+    "caption": "Safari على Mac · لقطات فعلية على صفحة عرض محلية",
     "previewLabel": "استكشف مهام Safari",
     "captureAlt": "إضافة Safari تعرض مهمة مُعدّة وحالة التشغيل والعد التنازلي وزر الإيقاف",
     "priceNote": "راجع كل متجر لمعرفة الأسعار والتوافق الحاليين.",
     "demo": {
-      "heading": "افتح قائمتك وشغّل الخطوات المحفوظة",
+      "heading": "افتح قائمتك وشغّل سير العمل المحفوظ",
       "start": "جرّب النقر المتكرر",
       "stop": "أوقف العرض"
     },
     "pageTitle": "تحديث صفحات الويب تلقائيًا وحفظ تسلسل النقرات",
-    "workflowTitle": "استخدام تسلسل محفوظ",
-    "workflowBody": "يمكنك حفظ عدة تسلسلات بأسماء مختلفة لعنوان الويب الكامل نفسه. عند العودة إليه، حمّل التسلسل المطلوب وراجع خطواته ثم ابدأ تشغيله. تُحفظ التسلسلات في التطبيق أو المتصفح الذي أعددتها فيه.",
+    "workflowTitle": "استخدام سير عمل محفوظ",
+    "workflowBody": "يمكنك حفظ عدة مسارات عمل بأسماء مختلفة لعنوان الويب الكامل نفسه. عند العودة إليه، حمّل سير العمل المطلوب وراجع خطواته ثم ابدأ تشغيله. تُحفظ سير العملات في التطبيق أو المتصفح الذي أعددتها فيه.",
     "workflowActions": [
       "المفضلة",
-      "تحميل التسلسل",
+      "تحميل سير العمل",
       "بدء",
       "إيقاف"
-    ]
+    ],
+    "privacyHistory": "عندما تفتح صفحة ويب داخل تطبيق Auto Refresh & Clicker، يحفظ التطبيق عنوانها الكامل واسم الصفحة ووقت آخر زيارة على هذا الجهاز. يحتفظ التطبيق بما يصل إلى 500 صفحة زُرت مؤخرًا على هذا الجهاز. لإيقاف تسجيل الزيارات اللاحقة مؤقتًا، افتح «السجل» وأوقف «تسجيل الزيارات». يمكنك حذف زيارة واحدة أو اختيار «مسح السجل» لحذف جميع الزيارات. تبقى صفحاتك المفضلة ومسارات العمل المحفوظة على الجهاز.",
+    "privacySections": [
+      "إعدادات الإضافة",
+      "السجل داخل التطبيق",
+      "التحليلات والدعم",
+      "التواصل"
+    ],
+    "nav": {
+      "help": "المساعدة",
+      "support": "الدعم",
+      "privacy-policy": "الخصوصية",
+      "languages": "اللغة"
+    },
+    "primaryNav": "التنقل الرئيسي",
+    "footerNav": "التنقل في تذييل الصفحة",
+    "fallbackCaption": "سفاري على Mac · لقطة شاشة بالإنجليزية",
+    "wildcardExample": "*التالي*",
+    "supportTitle": "الدعم",
+    "privacyPolicyTitle": "سياسة الخصوصية"
   },
   "hi": {
     "openImage": "पूरी तस्वीर खोलें",
@@ -1005,7 +1195,7 @@
     ],
     "modes": [
       "डैशबोर्ड, स्टॉक और स्टेटस पेज अपडेट रखने के लिए पहले से तय समय चुनें या अपना अंतराल डालें।",
-      "पेज पर बटन या लिंक चुनें या उसका नाम डालें। रीफ़्रेश के बाद चरण क्रम से चलते हैं। लक्ष्य अभी न मिले तो काम अगले रीफ़्रेश पर फिर कोशिश करता है।",
+      "पेज पर बटन या लिंक चुनें या उसका नाम डालें। रीफ़्रेश के बाद चरण क्रम से चलते हैं। हर चरण के लिए क्लिक की सीमा तय करें। लक्ष्य न मिले, तो अगले रीफ़्रेश के बाद उसी चरण को फिर आज़माया जाता है।",
       "पूरा पेज दोबारा लोड किए बिना बार-बार क्लिक करें। आइकन वाला बटन भी चुन सकते हैं।"
     ],
     "setup": "Safari एक्सटेंशन सेट करें",
@@ -1064,7 +1254,26 @@
       "प्रक्रिया लोड करें",
       "शुरू करें",
       "रोकें"
-    ]
+    ],
+    "privacyHistory": "ऐप में वेबसाइट खोलने पर उसका पूरा पता, पेज का शीर्षक और आखिरी बार देखने का समय इसी डिवाइस पर सहेजा जाता है। ऐप इस डिवाइस पर हाल में देखे गए अधिकतम 500 पेज रखता है। इतिहास में «देखे गए पेज दर्ज करें» बंद करके रिकॉर्डिंग रोकें। कोई एक एंट्री या «इतिहास मिटाएँ» से सभी एंट्री मिटा सकते हैं। बुकमार्क और सहेजी प्रक्रियाएँ बनी रहती हैं।",
+    "privacySections": [
+      "एक्सटेंशन की सेटिंग",
+      "ऐप में देखा गया इतिहास",
+      "विश्लेषण और सहायता",
+      "संपर्क"
+    ],
+    "nav": {
+      "help": "मदद",
+      "support": "सहायता",
+      "privacy-policy": "निजता",
+      "languages": "भाषा"
+    },
+    "primaryNav": "मुख्य नेविगेशन",
+    "footerNav": "फ़ुटर नेविगेशन",
+    "fallbackCaption": "Mac पर Safari · अंग्रेज़ी स्क्रीनशॉट",
+    "wildcardExample": "*अगला*",
+    "supportTitle": "सहायता",
+    "privacyPolicyTitle": "निजता नीति"
   },
   "ru": {
     "openImage": "Открыть снимок в полном размере",
@@ -1102,7 +1311,7 @@
     ],
     "modes": [
       "Выберите готовый или точный интервал, чтобы обновлять панели, запасы и страницы статуса.",
-      "Выберите кнопку или ссылку либо введите её заголовок. После обновления шаги выполняются по порядку. Если кнопки пока нет, задача повторит этот шаг после следующей загрузки.",
+      "Выберите кнопку или ссылку либо введите её заголовок. После обновления шаги выполняются по порядку. Установите лимит нажатий для каждого шага. Если цель не найдена, шаг повторится после следующего обновления.",
       "Нажимайте кнопку повторно без перезагрузки страницы. Подойдёт даже кнопка, на которой только значок."
     ],
     "setup": "Настройка расширения Safari",
@@ -1161,6 +1370,25 @@
       "Загрузить сценарий",
       "Запустить",
       "Остановить"
-    ]
+    ],
+    "privacyHistory": "Когда вы открываете сайт в приложении, на устройстве сохраняются полный адрес, заголовок страницы и время последнего посещения. Приложение хранит на устройстве до 500 недавно посещённых страниц. Чтобы приостановить запись, выключите «Записывать посещения» в истории. Можно удалить одну запись или выбрать «Очистить историю». Закладки и сохранённые сценарии останутся.",
+    "privacySections": [
+      "Настройки расширения",
+      "История в приложении",
+      "Аналитика и поддержка",
+      "Контакты"
+    ],
+    "nav": {
+      "help": "Справка",
+      "support": "Поддержка",
+      "privacy-policy": "Конфиденциальность",
+      "languages": "Язык"
+    },
+    "primaryNav": "Основная навигация",
+    "footerNav": "Навигация внизу страницы",
+    "fallbackCaption": "Safari на Mac · Снимок экрана на английском",
+    "wildcardExample": "*Далее*",
+    "supportTitle": "Поддержка",
+    "privacyPolicyTitle": "Политика конфиденциальности"
   }
 }
