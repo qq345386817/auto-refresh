@@ -20,7 +20,7 @@ GUIDE_IDS = ('auto-refresh', 'refresh-click', 'repeat-click')
 APP_STORE = 'https://apps.apple.com/app/id6502815806'
 CHROME_STORE = 'https://chromewebstore.google.com/detail/auto-refresh-clicker/npnkajomnfmgoakdnjcafbnmcgfkgghc'
 ORIGIN = 'https://auto-rc.luopeike.com'
-SOFTWARE_VERSION = '2.0.4'
+SOFTWARE_VERSION = '2.0.5'
 SUPPORT_EMAIL = 'cameoshell09@gmail.com'
 PAGES = ('index', 'help', 'support', 'privacy-policy')
 ARROW = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"></path></svg>'
