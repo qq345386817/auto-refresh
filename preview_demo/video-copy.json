@@ -5,7 +5,14 @@
     "title": "आज की ख़बरें",
     "mark": "आ",
     "sectionsLabel": "विषय",
-    "sections": ["मुख्य", "लॉन्च", "डिज़ाइन", "एआई", "बाज़ार", "टूल"],
+    "sections": [
+      "मुख्य",
+      "लॉन्च",
+      "डिज़ाइन",
+      "एआई",
+      "बाज़ार",
+      "टूल"
+    ],
     "kicker": "ताज़ा जानकारी",
     "latest": "नई ख़बरें",
     "more": "और देखें",
@@ -42,7 +49,14 @@
     "title": "Новости дня",
     "mark": "Н",
     "sectionsLabel": "Разделы",
-    "sections": ["Главное", "Запуски", "Дизайн", "ИИ", "Рынки", "Инструменты"],
+    "sections": [
+      "Главное",
+      "Запуски",
+      "Дизайн",
+      "ИИ",
+      "Рынки",
+      "Инструменты"
+    ],
     "kicker": "В прямом эфире",
     "latest": "Последние новости",
     "more": "Ещё",
@@ -71,6 +85,94 @@
       "Детали дизайна, которые ускорили небольшое приложение",
       "Разработчики проверяют более простой способ оплаты",
       "Уроки с презентации новых продуктов"
+    ]
+  },
+  "nl-NL": {
+    "lang": "nl-NL",
+    "dir": "ltr",
+    "title": "Dagoverzicht",
+    "mark": "D",
+    "sectionsLabel": "Rubrieken",
+    "sections": [
+      "Voorpagina",
+      "Lanceringen",
+      "Ontwerp",
+      "AI",
+      "Markten",
+      "Tools"
+    ],
+    "kicker": "Live overzicht",
+    "latest": "Laatste berichten",
+    "more": "Meer",
+    "done": "Alle berichten geladen",
+    "toast": "Meer berichten geladen",
+    "comments": "reacties",
+    "points": "punten",
+    "page": "Pagina {n} van 8",
+    "now": "Zojuist bijgewerkt",
+    "updated": "{n} sec geleden bijgewerkt",
+    "summary": "Geselecteerde updates over nieuwe releases, kleine teams en handige tools.",
+    "headlines": [
+      "Kleine teams bouwen sneller nieuwe mobiele apps.",
+      "Nieuwe diensten openen voor iedereen na de wachtlijst.",
+      "Nieuwe ontwikkelaarsgids toont praktische voorbeelden.",
+      "Compacte tool maakt release-notities overzichtelijker.",
+      "Ontwerpteam test lichtere opmaak voor trage pagina’s.",
+      "Kleine winkels krijgen een duidelijker besteloverzicht.",
+      "Vroege tests voor de lancering wijzen nieuwe verbeteringen aan.",
+      "Lezers delen hun favoriete productiviteitstools."
+    ],
+    "stories": [
+      "Compacte editor voor release-notities",
+      "Klein team verzorgt nachtelijke updates",
+      "Live dashboard voor de wachtlijst",
+      "Ontwerpwijzigingen die kleine apps versnellen",
+      "Test voor een eenvoudiger bestelproces",
+      "Lessen uit een interactieve productdemo"
+    ]
+  },
+  "tr": {
+    "lang": "tr",
+    "dir": "ltr",
+    "title": "Günün Özeti",
+    "mark": "G",
+    "sectionsLabel": "Bölümler",
+    "sections": [
+      "Öne Çıkanlar",
+      "Lansmanlar",
+      "Tasarım",
+      "Yapay Zekâ",
+      "Piyasalar",
+      "Araçlar"
+    ],
+    "kicker": "Canlı akış",
+    "latest": "Son haberler",
+    "more": "Daha fazla",
+    "done": "Tüm haberler yüklendi",
+    "toast": "Daha fazla haber yüklendi",
+    "comments": "yorum",
+    "points": "puan",
+    "page": "8 sayfadan {n}. sayfa",
+    "now": "Az önce güncellendi",
+    "updated": "{n} sn önce güncellendi",
+    "summary": "Yeni sürümler, bağımsız projeler ve günlük verimlilik araçlarından seçkiler.",
+    "headlines": [
+      "Küçük ekipler mobil uygulamaları daha hızlı yayınlıyor.",
+      "Bekleme listesindeki yeni servisler herkese açılıyor.",
+      "Yeni geliştirici kılavuzu gerçek kullanım örnekleri sunuyor.",
+      "Hafif bir araç sürüm notlarını okumayı kolaylaştırıyor.",
+      "Tasarım ekibi yavaş sayfalar için sade bir düzen denedi.",
+      "Küçük işletmeler için daha net sipariş görünümü sunuldu.",
+      "Yayın öncesi testler yeni iyileştirme fırsatları ortaya çıkardı.",
+      "Okuyucular en çok kullandıkları yeni araçları paylaştı."
+    ],
+    "stories": [
+      "Sürüm notları için yalın düzenleyici",
+      "Gece yayınlarını yöneten küçük ekip",
+      "Bekleme listesi için canlı pano",
+      "Küçük uygulamaları hızlandıran tasarım dokunuşları",
+      "Satın alma akışını sadeleştiren test",
+      "Ürün demosundan çıkarılan dersler"
     ]
   }
 }

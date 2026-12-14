@@ -1381,5 +1381,237 @@
     "supportTitle": "Поддержка",
     "privacyPolicyTitle": "Политика конфиденциальности",
     "ipadCaption": "Safari в симуляторе iPad · Локальная демостраница на русском языке"
+  },
+  "nl-NL": {
+    "openImage": "Volledige schermafbeelding openen",
+    "platforms": [
+      [
+        "iPhone / iPad",
+        "Vereist iOS / iPadOS 15.4 of nieuwer. Open in Instellingen Apps → Safari → Extensies. Op oudere systemen gebruik je Instellingen → Safari → Extensies. Schakel Auto Refresh & Clicker in en sta toegang toe tot de sites die je gebruikt."
+      ],
+      [
+        "Mac",
+        "Vereist macOS 12 of nieuwer en Safari 15.4 of nieuwer. Open de geïnstalleerde app, kies Safari-instellingen openen en schakel Auto Refresh & Clicker in onder Extensies. Open daarna een webpagina en klik op het extensiesymbool in de Safari-knoppenbalk."
+      ],
+      [
+        "Chrome · Desktop",
+        "Installeer vanuit de Chrome Web Store. Open het menu Extensies in Chrome, zet de extensie desgewenst vast en open deze op de webpagina die je wilt gebruiken."
+      ]
+    ],
+    "hero": [
+      "Houd pagina’s actueel.",
+      "Bespaar je tijd."
+    ],
+    "intro": "Open een bestellijst via bladwijzers, laad je bewaarde stappen en klik op een timer op de vernieuwknop. Gebruik de app of de Safari-extensie.",
+    "promise": "In je eigen browser. Geen account nodig.",
+    "skip": "Ga naar inhoud",
+    "jump": "Bekijk hoe het werkt",
+    "guide": "Lees de handleiding",
+    "store": "Download de app voor iPhone, iPad en Mac",
+    "chrome": "Download de Chrome-extensie",
+    "tasks": "Ontdek de Safari-taken",
+    "tasksIntro": "Van een veranderend dashboard tot een knop waarop je herhaaldelijk klikt: kies de taak die bij je pagina past.",
+    "tabs": [
+      "Automatisch vernieuwen",
+      "Vernieuwen en klikken",
+      "Alleen herhaald klikken"
+    ],
+    "modes": [
+      "Kies een voorinstelling of voer een exact interval in om dashboards, voorraad- en statuspagina’s actueel te houden.",
+      "Kies een knop of link op de pagina, of voer de titel in. Voer na elke vernieuwing je klikstappen uit met een wachttijd na elke stap. Stel per stap een kliklimiet in. Ontbreekt een doel nog, dan wordt die stap na de volgende vernieuwing opnieuw geprobeerd.",
+      "Klik herhaaldelijk zonder de hele pagina opnieuw te laden. Selecteer zelfs een pictogramknop, stel het interval in en houd je lijst in beweging."
+    ],
+    "setup": "De Safari-extensie instellen",
+    "setupIntro": "iPhone / iPad · Mac",
+    "steps": [
+      [
+        "Extensie inschakelen",
+        "Installeer en open de app, schakel de extensie in bij Safari-instellingen en sta toegang toe voor je website."
+      ],
+      [
+        "Kies je taak",
+        "Kies een modus en stel het interval of de wachttijd na elke stap in. Voor klikken kies je een knop of link op de pagina of voer je de titel in."
+      ],
+      [
+        "Houd controle",
+        "Start en controleer Actief en de aftelling. Stop op elk moment, of kies Wijzigingen toepassen om de taak bij te werken."
+      ]
+    ],
+    "privacyTitle": "Bladwijzers, bewaarde stappen en lokale geschiedenis",
+    "privacyText": "Geef in de app een bladwijzer een naam of open een recente pagina opnieuw. De geschiedenis blijft op dit apparaat totdat je die wist. Je kunt het vastleggen pauzeren of bezoeken wissen terwijl bladwijzers en workflows bewaard blijven.",
+    "faqTitle": "Goed om te weten.",
+    "faq": [
+      [
+        "Waar kan ik een webtaak uitvoeren?",
+        "Werk op webpagina’s in de iPhone-, iPad- of Mac-app, of op een Safari-tabblad met de extensie. Voor Chrome op desktop is er een aparte extensie."
+      ],
+      [
+        "Wat als de naam van de knop verandert?",
+        "Selecteer een pictogram rechtstreeks op de pagina, of voer de naam van een knop of link in. Verandert een deel van de naam? Schakel jokertekens in en gebruik * voor dat deel. De taak stopt als er niet één beschikbaar doel kan worden vastgesteld."
+      ],
+      [
+        "Waarom ontbreekt de extensie op mijn Mac?",
+        "Open de geïnstalleerde app minstens één keer en controleer Safari-instellingen → Extensies. Gebruik Safari 15.4 of nieuwer. Ontbreekt de extensie nog steeds? Neem contact op met support en vermeld je macOS-, Safari- en app-versie en waar je de app hebt geïnstalleerd."
+      ],
+      [
+        "Kan ik een taak aanpassen terwijl deze loopt?",
+        "In de huidige Safari-versie pas je de instellingen aan en kies je Wijzigingen toepassen. Het overzicht toont de actieve taak. Kies Stop om te beëindigen."
+      ]
+    ],
+    "cta": "Laat de volgende vernieuwing automatisch gaan.",
+    "ctaText": "iPhone · iPad · Mac | Safari · Chrome",
+    "caption": "Safari op Mac · Echte opnamen op een lokale demopagina",
+    "ipadCaption": "Safari in de iPad-simulator · Lokale demopagina in het Nederlands",
+    "previewLabel": "Ontdek de Safari-taken",
+    "captureAlt": "Safari-extensie met een ingestelde taak, status Actief, aftelling en Stop-knop",
+    "priceNote": "Bekijk elke store voor actuele prijzen en compatibiliteit.",
+    "demo": {
+      "heading": "Open je lijst. Draai je bewaarde stappen.",
+      "start": "Probeer herhaald klikken",
+      "stop": "Demo stoppen"
+    },
+    "pageTitle": "Automatisch vernieuwen en klikworkflows voor webpagina’s",
+    "workflowTitle": "Een bewaarde workflow gebruiken",
+    "workflowBody": "Geef meerdere workflows een naam en bewaar ze voor dezelfde volledige URL. Wanneer je terugkeert naar dat adres, laad je de gewenste stappen, controleer je ze en kies je Start. Workflows blijven opgeslagen in de app of browser waarin je ze hebt aangemaakt.",
+    "workflowActions": [
+      "Bladwijzers",
+      "Workflow laden",
+      "Start",
+      "Stop"
+    ],
+    "privacyHistory": "Wanneer je een website opent in Auto Refresh & Clicker, bewaart de app het volledige adres, de paginatitel en het tijdstip van je laatste bezoek op dit apparaat. De app bewaart tot 500 recente pagina’s op dit apparaat. Schakel in Geschiedenis ‘Bezoeken vastleggen’ uit om het vastleggen te pauzeren. Je kunt één item verwijderen of ‘Geschiedenis wissen’ kiezen om alle bezoeken te wissen. Je bladwijzers en bewaarde workflows blijven behouden.",
+    "privacySections": [
+      "Extensie-instellingen",
+      "Geschiedenis in de app",
+      "Analyse en support",
+      "Contact"
+    ],
+    "nav": {
+      "help": "Help",
+      "support": "Support",
+      "privacy-policy": "Privacy",
+      "languages": "Taal"
+    },
+    "primaryNav": "Hoofdnavigatie",
+    "footerNav": "Voettekstnavigatie",
+    "wildcardExample": "*Volgende*",
+    "supportTitle": "Support",
+    "privacyPolicyTitle": "Privacybeleid"
+  },
+  "tr": {
+    "openImage": "Tam boyutlu yakalamayı aç",
+    "platforms": [
+      [
+        "iPhone / iPad",
+        "iOS / iPadOS 15.4 veya üzeri gerekir. Ayarlar’da Uygulamalar → Safari → Genişletmeler bölümünü açın. Eski sürümlerde Ayarlar → Safari → Genişletmeler yolunu kullanın. Auto Refresh & Clicker’ı etkinleştirin ve kullandığınız sitelere erişime izin verin."
+      ],
+      [
+        "Mac",
+        "macOS 12 veya üzeri ve Safari 15.4 veya üzeri gerekir. Yüklü uygulamayı açın, Safari Ayarlarını Aç’ı seçin ve Genişletmeler altında Auto Refresh & Clicker’ı etkinleştirin. Ardından bir web sayfası açıp Safari araç çubuğundaki genişletme simgesini seçin."
+      ],
+      [
+        "Chrome · Masaüstü",
+        "Chrome Web Mağazası’ndan yükleyin. Chrome’daki Uzantılar menüsünü açın, isterseniz uzantıyı sabitleyin ve kullanmak istediğiniz web sayfasında açın."
+      ]
+    ],
+    "hero": [
+      "Sayfaları güncel tutun.",
+      "Zamanınız size kalsın."
+    ],
+    "intro": "Yer işaretlerinden sipariş listenizi açın, kayıtlı adımları yükleyin ve listenin yenileme düğmesine zamanlayıcıyla tıklayın. Uygulamada veya Safari’de kullanın.",
+    "promise": "Tarayıcınızın içinde. Hesap gerekmez.",
+    "skip": "İçeriğe geç",
+    "jump": "Nasıl çalıştığını görün",
+    "guide": "Kurulum kılavuzunu okuyun",
+    "store": "iPhone, iPad ve Mac uygulamasını edinin",
+    "chrome": "Chrome uzantısını edinin",
+    "tasks": "Safari görevlerini keşfedin",
+    "tasksIntro": "Değişen bir panodan art arda tıkladığınız bir düğmeye kadar sayfanıza uygun görevi seçin.",
+    "tabs": [
+      "Otomatik Yenileme",
+      "Yenile ve Tıkla",
+      "Yalnızca tekrar tıkla"
+    ],
+    "modes": [
+      "Panoları, stok ve durum sayfalarını güncel tutmak için bir hazır ayar seçin veya tam bir aralık girin.",
+      "Sayfadan bir düğme ya da bağlantı seçin veya başlığını yazın. Her yenilemeden sonra tıklama adımlarınızı her adımda belirlediğiniz bekleme süresiyle izleyin. Her adım için tıklama sınırı koyun. Hedef henüz yoksa o adım bir sonraki yenilemede tekrar denenir.",
+      "Sayfayı yeniden yüklemeden tekrar tekrar tıklayın. Yalnızca simgeden oluşan bir düğmeyi bile seçin, aralığı belirleyin ve listenizi güncel tutun."
+    ],
+    "setup": "Safari genişletmesini kurun",
+    "setupIntro": "iPhone / iPad · Mac",
+    "steps": [
+      [
+        "Genişletmeyi etkinleştirin",
+        "Uygulamayı yükleyip açın, ardından Safari Ayarları’nda genişletmeyi etkinleştirin ve web sitenize erişime izin verin."
+      ],
+      [
+        "Görevinizi seçin",
+        "Bir mod seçin ve aralığı veya her adımdan sonraki bekleme süresini ayarlayın. Tıklama için sayfadan bir düğme ya da bağlantı seçin veya başlığını girin."
+      ],
+      [
+        "Kontrol sizde olsun",
+        "Başlat’a basın; Çalışıyor durumunu ve geri sayımı izleyin. İstediğiniz zaman Durdur’u seçin veya değişiklikleri uygulayarak görevi güncelleyin."
+      ]
+    ],
+    "privacyTitle": "Yer işaretleri, kayıtlı adımlar ve yerel geçmiş",
+    "privacyText": "Uygulamada yer işaretlerinize ad verin veya son ziyaret ettiğiniz bir sayfayı yeniden açın. Geçmiş siz silene kadar yalnızca bu aygıtta kalır. Ziyaret kaydını duraklatabilir veya geçmişi temizlerken yer işaretleri ve iş akışlarınızı koruyabilirsiniz.",
+    "faqTitle": "Bilmeniz gereken birkaç nokta.",
+    "faq": [
+      [
+        "Bir web sayfası görevini nerede çalıştırabilirim?",
+        "iPhone, iPad veya Mac uygulamasının içinde ya da genişletmeyle Safari sekmesinde çalıştırabilirsiniz. Masaüstü Chrome için ayrı bir uzantı bulunur."
+      ],
+      [
+        "Düğme adı değişirse ne olur?",
+        "Sayfadan doğrudan bir simge seçin ya da bir düğme veya bağlantının adını girin. Adın bir kısmı değişiyorsa joker karakter eşleştirmeyi açın ve o kısım için * kullanın. Görev tek bir kullanılabilir eşleşme belirleyemezse durur."
+      ],
+      [
+        "Genişletme Mac’imde neden görünmüyor?",
+        "Yüklü uygulamayı en az bir kez açın, ardından Safari Ayarları → Genişletmeler bölümünü kontrol edin. Safari 15.4 veya üzerini kullanın. Hâlâ görünmüyorsa macOS, Safari ve uygulama sürümleriniz ile kurulum kaynağınızla birlikte destek ekibine yazın."
+      ],
+      [
+        "Çalışan bir görevi değiştirebilir miyim?",
+        "Güncel Safari sürümünde ayarları düzenleyip Değişiklikleri uygula’yı seçin. Özet alanı etkin görevi gösterir. Sonlandırmak için Durdur’u seçin."
+      ]
+    ],
+    "cta": "Bir sonraki yenilemeyi otomatikleştirin.",
+    "ctaText": "iPhone · iPad · Mac | Safari · Chrome",
+    "caption": "Mac’te Safari · Yerel demo sayfasında gerçek yakalamalar",
+    "ipadCaption": "iPad simülatöründe Safari · Türkçe yerel demo sayfası",
+    "previewLabel": "Safari görevlerini keşfedin",
+    "captureAlt": "Yapılandırılmış görev, Çalışıyor durumu, geri sayım ve Durdur denetimiyle Safari genişletmesi",
+    "priceNote": "Güncel fiyat ve uyumluluk için ilgili mağazaya bakın.",
+    "demo": {
+      "heading": "Listenizi açın. Kayıtlı adımlarınızı çalıştırın.",
+      "start": "Tekrar tıklamayı dene",
+      "stop": "Demoyu durdur"
+    },
+    "pageTitle": "Web sayfası otomatik yenileme ve tıklama iş akışları",
+    "workflowTitle": "Kayıtlı bir iş akışı kullanın",
+    "workflowBody": "Aynı tam URL için birden fazla iş akışına ad verip kaydedin. O adrese döndüğünüzde gereken adımları yükleyin, kontrol edin ve Başlat’a basın. İş akışları, kaydettiğiniz uygulama veya tarayıcıda saklanır.",
+    "workflowActions": [
+      "Yer İşaretleri",
+      "İş akışını yükle",
+      "Başlat",
+      "Durdur"
+    ],
+    "privacyHistory": "Auto Refresh & Clicker içinde bir web sitesi açtığınızda uygulama tam adresi, sayfa başlığını ve son ziyaret zamanını bu aygıta kaydeder. Uygulama bu aygıtta en fazla 500 son sayfayı saklar. Kaydı duraklatmak için Geçmiş bölümünde “Ziyaretleri kaydet” seçeneğini kapatın. Tek bir kaydı silebilir veya tüm ziyaretleri kaldırmak için “Geçmişi temizle”yi seçebilirsiniz. Yer işaretleriniz ve kayıtlı iş akışlarınız korunur.",
+    "privacySections": [
+      "Genişletme ayarları",
+      "Uygulama içi geçmiş",
+      "Analitik ve destek",
+      "İletişim"
+    ],
+    "nav": {
+      "help": "Yardım",
+      "support": "Destek",
+      "privacy-policy": "Gizlilik",
+      "languages": "Dil"
+    },
+    "primaryNav": "Ana gezinme",
+    "footerNav": "Alt bilgi gezinmesi",
+    "wildcardExample": "*Sonraki*",
+    "supportTitle": "Destek",
+    "privacyPolicyTitle": "Gizlilik Politikası"
   }
 }

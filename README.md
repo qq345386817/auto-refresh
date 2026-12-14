@@ -6,7 +6,7 @@ Static website for Auto Refresh & Clicker. The Apple app runs webpage tasks on i
 
 The homepage opens with a playable order-list example. Visitors can change the filter, refresh once, or start and stop repeated clicks every three seconds. The timer stops when the demo leaves view or the page is hidden. Order labels and products use the existing localized preview data.
 
-The landing pages offer three task guides. Each language has three screenshots of the Safari extension running on a localized demo page. The Hindi and Russian sets and the German auto-refresh screenshot were taken in an iPad simulator. The other task screenshots were taken in Safari on Mac. Select an image to open the original at full size. The build checks every screenshot against `images/safari-tasks/provenance.json`. The separate workflow images in `images/web-workflows-v2/` show the Mac app.
+The landing pages offer three task guides. Each language has three screenshots of the Safari extension running on a localized demo page. The Hindi, Russian, Dutch, and Turkish sets and the German auto-refresh screenshot were taken in an iPad simulator. The other task screenshots were taken in Safari on Mac. Select an image to open the original at full size. The build checks every screenshot against `images/safari-tasks/provenance.json`. The separate workflow images in `images/web-workflows-v2/` show the Mac app.
 
 Download links have localized accessible names and explicit App Store / Chrome Web Store destinations. Prices are left to the stores.
 
@@ -14,7 +14,7 @@ Download links have localized accessible names and explicit App Store / Chrome W
 
 The shared design system is in `../website-design-system/` and the earlier editable design draft is in `../website-design/`. The system uses the icon’s amber-orange palette, system typography and original icon, with warm charcoal surfaces in dark appearance. `style/foundations.css` is generated from that system; `style/site.css` owns the shared layout and `style/landing.css` defines the homepage composition. No frontend framework or build dependencies are needed.
 
-Localized landing-page copy lives in `scripts/site-copy.json`. Step-by-step help, troubleshooting and page descriptions live in `scripts/help-copy.json`. To regenerate the 48 localized pages and four default pages:
+Localized landing-page copy lives in `scripts/site-copy.json`. Step-by-step help, troubleshooting and page descriptions live in `scripts/help-copy.json`. To regenerate the 56 localized pages and four default pages:
 
 ```sh
 python3 scripts/build_site.py
@@ -48,18 +48,20 @@ The vertical mode selector supports click, Up, Down, Home and End. Without JavaS
 | العربية | https://auto-rc.luopeike.com/ar-SA/ | https://auto-rc.luopeike.com/ar-SA/help | https://auto-rc.luopeike.com/ar-SA/support | https://auto-rc.luopeike.com/ar-SA/privacy-policy |
 | हिन्दी | https://auto-rc.luopeike.com/hi/ | https://auto-rc.luopeike.com/hi/help | https://auto-rc.luopeike.com/hi/support | https://auto-rc.luopeike.com/hi/privacy-policy |
 | Русский | https://auto-rc.luopeike.com/ru/ | https://auto-rc.luopeike.com/ru/help | https://auto-rc.luopeike.com/ru/support | https://auto-rc.luopeike.com/ru/privacy-policy |
+| Nederlands | https://auto-rc.luopeike.com/nl-NL/ | https://auto-rc.luopeike.com/nl-NL/help | https://auto-rc.luopeike.com/nl-NL/support | https://auto-rc.luopeike.com/nl-NL/privacy-policy |
+| Türkçe | https://auto-rc.luopeike.com/tr/ | https://auto-rc.luopeike.com/tr/help | https://auto-rc.luopeike.com/tr/support | https://auto-rc.luopeike.com/tr/privacy-policy |
 
 Sitemap: https://auto-rc.luopeike.com/sitemap.xml
 
-The twelve localized URL sets are the canonical search pages. The four unprefixed
+The fourteen localized URL sets are the canonical search pages. The four unprefixed
 English pages remain available as fallbacks and point to their `/en-US/`
-counterparts as canonical URLs. The sitemap lists only the 48 localized pages.
+counterparts as canonical URLs. The sitemap lists only the 56 localized pages.
 `hreflang="x-default"` also points to the English pages. Run
 `python3 scripts/check_seo.py` before deploying SEO changes.
 
 Language menus use native HTML disclosure controls with ordinary links to the
-equivalent page in all twelve languages. They work without JavaScript, preserve the
-current page when switching languages, and connect all 48 canonical pages through
+equivalent page in all fourteen languages. They work without JavaScript, preserve the
+current page when switching languages, and connect all 56 canonical pages through
 HTML navigation. The SEO check verifies those links and their current-language
 indicators in addition to canonical and hreflang metadata.
 

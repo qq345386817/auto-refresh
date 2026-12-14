@@ -982,5 +982,169 @@
       "Откройте «Автоматизация страницы». Выберите «Только повторные клики», задайте интервал и укажите кнопку обновления списка. В разделе «Сценарии для этой страницы» задайте имя и нажмите «Сохранить текущие настройки».",
       "В следующий раз откройте тот же адрес из закладок целиком, с параметрами и фрагментом. Нажмите «Загрузить сценарий», проверьте шаги и нажмите «Запустить». По окончании нажмите «Остановить»."
     ]
+  },
+  "nl-NL": {
+    "title": "Webpaginataken in de app en Safari",
+    "description": "Webpaginataken in de app en Safari · Hoe voer ik de stappen van gisteren opnieuw uit? Wat als de naam van de knop verandert?",
+    "intro": "Open een pagina die je elke dag gebruikt, zoals een gefilterde bestellijst. Kies ‘Open een website in de app’ op het startscherm, of gebruik de extensie op een pagina die al openstaat in Safari.",
+    "toc": "Op deze pagina",
+    "enable": "Safari · Chrome",
+    "links": [
+      "Automatisch vernieuwen instellen",
+      "Vernieuwen en klikken instellen",
+      "Herhaald klikken instellen"
+    ],
+    "guides": [
+      {
+        "intro": "Voor een dashboard of statuspagina die volledig moet worden herladen. Hier is een eenvoudige instelling van 10 seconden.",
+        "steps": [
+          "Open de webpagina, open de extensie en kies Automatisch vernieuwen.",
+          "Kies de voorinstelling van 10 seconden of voer een ander interval in hele seconden groter dan nul in.",
+          "Kies Start. Controleer of de status Actief toont en de aftelling afloopt. De pagina laadt opnieuw zodra het interval afloopt.",
+          "Open de extensie opnieuw op hetzelfde tabblad om de taak te controleren of Stop te kiezen. Het sluiten van het extensievenster stopt de taak niet."
+        ],
+        "note": "Volledig herladen kan paginafilters of niet-opgeslagen instellingen resetten. Heeft de pagina een eigen vernieuwknop, probeer dan Alleen herhaald klikken."
+      },
+      {
+        "intro": "Gebruik dit wanneer een pagina eerst opnieuw moet laden voordat je op een knop klikt of een reeks links volgt.",
+        "steps": [
+          "Kies Vernieuwen en klikken. Selecteer voor de eerste stap een knop of link op de pagina, of voer de titel in. Dit zijn twee manieren om hetzelfde doel te kiezen.",
+          "Kies bij het selecteren op de pagina het doel en open daarna de extensie opnieuw. Selecteren zelf activeert de knop niet. Stel de wachttijd na deze klik in, bijvoorbeeld 3 seconden.",
+          "Voeg indien nodig meer stappen toe. Ze worden op genummerde volgorde uitgevoerd en elke wachttijd volgt na de klik van die stap. Stel een kliklimiet in voor eerdere stappen zodat de volgende stap kan starten, of gebruik 0 seconden wachttijd bij een stap met één klik om meerdere doelen direct achter elkaar aan te klikken. Schakel ‘Opnieuw laden en stappen herhalen’ in om na de laatste stap te wachten, de pagina opnieuw te laden en doorlopend te herhalen. Ontbreekt een doel nog, dan wordt die stap na de volgende vernieuwing opnieuw geprobeerd.",
+          "Kies Start. De pagina laadt eerst opnieuw en daarna worden de klikstappen uitgevoerd. Controleer het resultaat. Open de extensie opnieuw om te stoppen, of wijzig de stappen en kies Wijzigingen toepassen."
+        ],
+        "note": "Als een geselecteerd doel na het herladen niet betrouwbaar kan worden herkend, voer dan de tekst in of kies een knop met een unieke naam. Deze modus laadt de hele pagina opnieuw."
+      },
+      {
+        "intro": "Voor een lijst met een eigen vernieuwpictogram, waarbij het herladen van de hele pagina je filters zou resetten.",
+        "steps": [
+          "Stel de gewenste filters op de webpagina in, open daarna de extensie en kies Alleen herhaald klikken.",
+          "Voer een klikinterval in, bijvoorbeeld 5 seconden. Kies Knop of link selecteren en selecteer het vernieuwpictogram van de lijst, ook als het geen zichtbare tekst heeft.",
+          "Open na het selecteren de extensie opnieuw zoals de melding op de pagina aangeeft. Bevestig het geselecteerde doel en kies Start.",
+          "Bekijk hoe de lijst wordt bijgewerkt en controleer of de filters behouden blijven. Open de extensie opnieuw om de aftelling en het aantal klikken te bekijken, of kies Stop."
+        ],
+        "note": "Deze modus vraagt geen volledige paginavernieuwing aan. De knop voert nog steeds de eigen actie van de website uit, wat de pagina kan wijzigen. Als je wegnavigeert of het doel verandert, kies het opnieuw voordat je herstart."
+      }
+    ],
+    "troubleshooting": "Als iets niet werkt",
+    "issues": [
+      [
+        "De extensie ontbreekt in Safari op Mac",
+        "Open de geïnstalleerde Mac-app minstens één keer en controleer daarna Safari-instellingen → Extensies. Je hebt macOS 12 of nieuwer en Safari 15.4 of nieuwer nodig. Ontbreekt de extensie nog steeds na het herstarten van Safari, neem dan contact op met support met je versienummers en installatiebron."
+      ],
+      [
+        "De taak wil niet starten",
+        "Open een gewone http- of https-webpagina en geef de extensie toegang tot die website in de Safari-instellingen. Browserinstellingen, nieuwe tabbladen en sommige beveiligde pagina’s kunnen geen taken uitvoeren. Lees de melding in de extensie voordat je het opnieuw probeert."
+      ],
+      [
+        "De geselecteerde knop is niet beschikbaar of meerdere knoppen komen overeen",
+        "Controleer of de knop zichtbaar en actief is. Open de extensie en selecteer de exacte knop opnieuw. Als de pagina is gewijzigd, geldt het bewaarde doel mogelijk niet meer. Een titel die bij meerdere knoppen past, is niet specifiek genoeg."
+      ],
+      [
+        "Het interval of de configuratie wordt geweigerd",
+        "Gebruik positieve hele seconden en vul elke klikstap volledig in. Kies na het aanpassen van een actieve taak voor Wijzigingen toepassen en controleer het taakoverzicht om de actieve instelling te bevestigen."
+      ],
+      [
+        "De taak pauzeert op iPhone of iPad",
+        "Houd Safari op de voorgrond en het apparaat ontgrendeld. iOS en iPadOS kunnen browsertaken op de achtergrond of bij een vergrendeld scherm pauzeren. Doorlopend draaien op de achtergrond is niet gegarandeerd."
+      ]
+    ],
+    "contactTitle": "Nog steeds hulp nodig?",
+    "contactBody": "Vermeld je apparaat, systeem- en browserversie, app-versie, taakmodus en de exacte foutmelding. Voor een interne of besloten website beschrijf je de knop en wat er gebeurt; je hoeft geen adres of vertrouwelijke gegevens te delen.",
+    "contactLink": "Contact opnemen met support",
+    "supportDescription": "Krijg hulp bij het instellen van Auto Refresh & Clicker, websitemachtigingen, aankopen en taakfouten. Vind het support-e-mailadres en wat je kunt meesturen.",
+    "privacyDescription": "Lees hoe de app bezoeken op dit apparaat bewaart, hoe je de geschiedenis pauzeert of wist en waar de extensie instellingen opslaat.",
+    "workflowQuestion": "Hoe voer ik de stappen van gisteren opnieuw uit?",
+    "wildcardQuestion": "Wat als de naam van de knop verandert?",
+    "foreground": "De app gebruikt een aparte website-aanmelding los van Safari. Houd de app actief en het webvenster zichtbaar. Als je van app wisselt of het venster minimaliseert, keer je terug en start je de taak opnieuw. De Safari-extensie heeft toegang tot de website nodig. Safari kan tabbladen op de achtergrond pauzeren. De extensie vereist Safari 15.4 of nieuwer.",
+    "wildcards": "Selecteer een pictogram rechtstreeks op de pagina, of voer de naam van een knop of link in. Verandert een deel van de naam? Schakel jokertekens in en gebruik * voor dat deel. De taak stopt als er niet één beschikbaar doel kan worden vastgesteld.",
+    "mobileForeground": "De app gebruikt een aparte website-aanmelding los van Safari. Taken in de app draaien op de voorgrond. Als je van app wisselt of het apparaat vergrendelt, keer je terug en start je de taak opnieuw. De Safari-extensie heeft toegang tot de website nodig. Safari kan tabbladen op de achtergrond pauzeren.",
+    "workflowSteps": [
+      "Kies ‘Open een website in de app’. Open je pagina en voeg die toe aan Bladwijzers.",
+      "Open ‘Deze pagina automatiseren’. Kies ‘Alleen herhaald klikken’, stel het interval in en selecteer de vernieuwknop van de lijst. Geef onder ‘Workflows voor deze pagina’ de workflow een naam en kies ‘Huidige instellingen bewaren’.",
+      "Open de volgende keer hetzelfde gebladwijzerde adres, inclusief query en fragment. Kies ‘Workflow laden’, controleer de stappen en kies ‘Start’. Kies ‘Stop’ zodra je klaar bent."
+    ]
+  },
+  "tr": {
+    "title": "Uygulamada ve Safari’de web sayfası görevleri",
+    "description": "Uygulamada ve Safari’de web sayfası görevleri · Dünkü adımları yeniden nasıl çalıştırırım? Düğme adı değişirse ne olur?",
+    "intro": "Her gün kullandığınız filtrelenmiş sipariş listesi gibi bir sayfayı açın. Ana ekrandan “Uygulamada web sitesi aç” seçeneğini seçin veya Safari’de zaten açık olan bir sayfada genişletmeyi kullanın.",
+    "toc": "Bu sayfada",
+    "enable": "Safari · Chrome",
+    "links": [
+      "Otomatik yenilemeyi ayarlayın",
+      "Yenile ve tıkla kurulumu",
+      "Tekrar tıklamayı ayarlayın"
+    ],
+    "guides": [
+      {
+        "intro": "Tamamen yeniden yüklenmesi gereken bir pano veya durum sayfası için basit bir 10 saniyelik kurulum.",
+        "steps": [
+          "Web sayfasını açın, genişletmeyi açın ve Otomatik Yenileme’yi seçin.",
+          "10 saniyelik hazır ayarı seçin veya sıfırdan büyük tam saniye cinsinden başka bir aralık girin.",
+          "Başlat’ı seçin. Durumun Çalışıyor gösterdiğini ve geri sayımın azaldığını kontrol edin. Süre dolduğunda sayfa yeniden yüklenir.",
+          "Görevi kontrol etmek veya Durdur’u seçmek için aynı sekmede genişletmeyi yeniden açın. Genişletme penceresini kapatmak görevi durdurmaz."
+        ],
+        "note": "Tam sayfa yenileme, sayfadaki filtreleri veya kaydedilmemiş ayarları sıfırlayabilir. Sayfanın kendi yenileme düğmesi varsa bunun yerine Yalnızca tekrar tıkla modunu deneyin."
+      },
+      {
+        "intro": "Bir düğmeye tıklamadan veya bağlantıları sırayla izlemeden önce sayfanın yeniden yüklenmesi gerektiğinde kullanın.",
+        "steps": [
+          "Yenile ve Tıkla’yı seçin. İlk adım için sayfadan bir düğme ya da bağlantı seçin veya başlığını yazın. İkisi de aynı hedefi belirlemenin farklı yollarıdır.",
+          "Sayfadan seçerken hedefe tıklayın ve ardından genişletmeyi yeniden açın. Seçim işlemi düğmeyi etkinleştirmez. Bu tıklamadan sonraki bekleme süresini (örneğin 3 saniye) ayarlayın.",
+          "Gerekirse başka adımlar ekleyin. Adımlar numaralı sırayla çalışır ve her bekleme süresi o adımın tıklamasından sonra uygulanır. Sonraki adımın çalışması için önceki adımlara bir tıklama sınırı girin veya birden fazla hedefe arka arkaya tıklamak için tek tıklamalı adımda 0 saniye bekleme kullanın. Son adımdan sonra bekleyip sayfayı yeniden yükleyerek sürekli tekrar etmek için “Yeniden yükle ve adımları tekrarla” seçeneğini açın. Hedef henüz görünmüyorsa o adım bir sonraki yenilemede yeniden denenir.",
+          "Başlat’ı seçin. Önce sayfa yeniden yüklenir, ardından tıklama adımları çalışır. Sonucu kontrol edin. Durdurmak veya adımları düzenleyip Değişiklikleri uygula demek için genişletmeyi yeniden açın."
+        ],
+        "note": "Seçilen hedef yeniden yüklemeden sonra güvenilir biçimde tanınamıyorsa metnini yazın veya benzersiz adlı bir düğme seçin. Bu mod tüm sayfayı yeniden yükler."
+      },
+      {
+        "intro": "Tüm sayfayı yenilemenin filtrelerinizi sıfırlayacağı, kendi yenileme simgesine sahip listeler için.",
+        "steps": [
+          "Web sayfasında istediğiniz filtreleri uygulayın, ardından genişletmeyi açıp Yalnızca tekrar tıkla’yı seçin.",
+          "Örneğin 5 saniye gibi bir tıklama aralığı girin. Düğme veya bağlantı seç’e basın ve görünür metni olmasa bile listenin yenileme simgesini seçin.",
+          "Seçimden sonra sayfadaki bildirimin önerdiği gibi genişletmeyi yeniden açın. Seçili hedefi onaylayıp Başlat’a basın.",
+          "Listenin güncellenmesini izleyin ve filtrelerin beklendiği gibi korunduğunu doğrulayın. Sonraki tıklama geri sayımını ve tıklama sayısını görmek veya Durdur demek için genişletmeyi yeniden açın."
+        ],
+        "note": "Bu mod tam sayfa yenileme istemez. Düğme yine de web sitesinin kendi eylemini gerçekleştirir ve sayfayı değiştirebilir. Başka sayfaya giderseniz veya hedef değişirse yeniden başlatmadan önce hedefi tekrar seçin."
+      }
+    ],
+    "troubleshooting": "Bir şey çalışmıyorsa",
+    "issues": [
+      [
+        "Genişletme Mac’te Safari’de görünmüyor",
+        "Yüklü Mac uygulamasını en az bir kez açın, ardından Safari Ayarları → Genişletmeler bölümünü kontrol edin. macOS 12 veya üzeri ve Safari 15.4 veya üzeri gerekir. Safari’yi yeniden başlattıktan sonra hâlâ görünmüyorsa sürüm bilgileriniz ve kurulum kaynağınızla birlikte desteğe yazın."
+      ],
+      [
+        "Görev başlamıyor",
+        "Normal bir http veya https web sayfası açın ve Safari ayarlarında genişletmeye bu web sitesi için erişim izni verin. Tarayıcı ayarları, yeni sekme sayfaları ve bazı korumalı sayfalar görev çalıştıramaz. Tekrar denemeden önce genişletmedeki mesajı okuyun."
+      ],
+      [
+        "Seçili düğme kullanılamıyor veya birden fazla düğme eşleşiyor",
+        "Düğmenin görünür ve etkin olduğundan emin olun. Genişletmeyi açıp tam düğmeyi yeniden seçin. Sayfa değiştiyse kayıtlı hedef artık geçerli olmayabilir. Birden fazla düğmeyle eşleşen bir başlık yeterince belirgin değildir."
+      ],
+      [
+        "Aralık veya yapılandırma reddediliyor",
+        "Pozitif tam saniye değerleri kullanın ve her tıklama adımını eksiksiz doldurun. Çalışan bir görevi düzenledikten sonra Değişiklikleri uygula’yı seçin ve etkin yapılandırmayı görev özetinden doğrulayın."
+      ],
+      [
+        "Görev iPhone veya iPad’de duraklatılıyor",
+        "Safari’yi ön planda ve aygıtın kilidini açık tutun. iOS ve iPadOS, arka plandaki veya ekran kilitliyken çalışan tarayıcı görevlerini askıya alabilir. Kesintisiz arka plan çalışması garanti edilmez."
+      ]
+    ],
+    "contactTitle": "Hâlâ yardıma mı ihtiyacınız var?",
+    "contactBody": "Aygıtınızı, sistem ve tarayıcı sürümlerinizi, uygulama sürümünü, görev modunu ve tam hata mesajını ekleyin. Kurum içi veya özel bir web sitesi için düğmeyi ve ne olduğunu tarif etmeniz yeterlidir; adresini veya gizli verileri paylaşmanız gerekmez.",
+    "contactLink": "Destek ile iletişime geçin",
+    "supportDescription": "Auto Refresh & Clicker kurulumu, web sitesi izinleri, satın alımlar ve görev hataları hakkında yardım alın. Destek e-postasını ve mesajınıza neleri eklemeniz gerektiğini görün.",
+    "privacyDescription": "Uygulamanın ziyaretleri bu aygıtta nasıl sakladığını, geçmişi nasıl duraklatıp sileceğinizi ve genişletmenin ayarlarını nerede tuttuğunu öğrenin.",
+    "workflowQuestion": "Dünkü adımları yeniden nasıl çalıştırırım?",
+    "wildcardQuestion": "Düğme adı değişirse ne olur?",
+    "foreground": "Uygulama, Safari’den bağımsız bir web sitesi oturumu kullanır. Uygulamayı etkin ve web penceresini görünür tutun. Başka bir uygulamaya geçer veya pencereyi simge durumuna küçültürseniz geri dönüp görevi yeniden başlatın. Safari genişletmesi için web sitesine erişim izni gerekir. Safari arka plandaki sekmeleri duraklatabilir. Genişletme için Safari 15.4 veya üzeri gerekir.",
+    "wildcards": "Sayfadan doğrudan bir simge seçin ya da bir düğme veya bağlantının adını girin. Adın bir kısmı değişiyorsa joker karakter eşleştirmeyi açın ve o kısım için * kullanın. Görev tek bir kullanılabilir eşleşme belirleyemezse durur.",
+    "mobileForeground": "Uygulama, Safari’den bağımsız bir web sitesi oturumu kullanır. Uygulama içi görevler ön planda çalışır. Başka bir uygulamaya geçer veya aygıtı kilitlerseniz geri dönüp görevi yeniden başlatın. Safari genişletmesi için web sitesine erişim izni gerekir. Safari arka plandaki sekmeleri duraklatabilir.",
+    "workflowSteps": [
+      "“Uygulamada web sitesi aç” seçeneğini seçin. Sayfanızı açıp Yer İşaretleri’ne ekleyin.",
+      "“Bu sayfayı otomatikleştir”i açın. “Yalnızca tekrar tıkla”yı seçin, aralığı ayarlayın ve listenin yenileme düğmesini seçin. “Bu sayfa için iş akışları” altında iş akışına ad verin ve “Geçerli ayarları kaydet”i seçin.",
+      "Bir sonraki seferde sorgu ve parça kısmı dâhil aynı yer işaretli adresi açın. “İş akışını yükle”yi seçin, adımları kontrol edin ve “Başlat”a basın. İşiniz bittiğinde “Durdur”u seçin."
+    ]
   }
 }
