@@ -81,3 +81,5 @@ h1,h2,h3,p,figure{margin:0}h1{font-size:clamp(40px,5.3vw,72px);font-weight:750;l
 .privacy-page section p + p { margin-top: var(--space-3); }
 .support-list .text-link { margin-top: var(--space-2); }
 .support-list ol { padding-inline-start: var(--space-6); }
+.support-list article h3 { font-size: 20px; margin-bottom: 12px; }
+.help-page .support-list { margin-top: 24px; }

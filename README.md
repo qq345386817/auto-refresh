@@ -1,6 +1,6 @@
 # Auto Refresh & Clicker Website
 
-[Auto Refresh & Clicker product website](https://auto-rc.luopeike.com/en-US/) · [简体中文官网](https://auto-rc.luopeike.com/zh-Hans/)
+[Auto Refresh & Clicker product website](https://auto-rc.luopeike.com/) · [简体中文官网](https://auto-rc.luopeike.com/zh-Hans/)
 
 Static website for Auto Refresh & Clicker. The Apple app runs webpage tasks on iPhone, iPad, and Mac, either in its own browser or through the Safari extension. The homepage shows how to reopen a bookmark and run saved steps. Desktop Chrome has a separate extension.
 
@@ -14,7 +14,7 @@ Download links have localized accessible names and explicit App Store / Chrome W
 
 The shared design system is in `../website-design-system/` and the earlier editable design draft is in `../website-design/`. The system uses the icon’s amber-orange palette, system typography and original icon, with warm charcoal surfaces in dark appearance. `style/foundations.css` is generated from that system; `style/site.css` owns the shared layout and `style/landing.css` defines the homepage composition. No frontend framework or build dependencies are needed.
 
-Localized landing-page copy lives in `scripts/site-copy.json`. Step-by-step help, troubleshooting and page descriptions live in `scripts/help-copy.json`. To regenerate the 56 localized pages and four default pages:
+Localized landing-page copy lives in `scripts/site-copy.json`. Step-by-step help, troubleshooting and page descriptions live in `scripts/help-copy.json`. To regenerate the 56 canonical pages (English at root + 13 localized prefixes), root `favicon.ico`, and 28-URL high-value `sitemap.xml`:
 
 ```sh
 python3 scripts/build_site.py
@@ -35,8 +35,7 @@ The vertical mode selector supports click, Up, Down, Home and End. Without JavaS
 
 | Language | Home | Help | Support | Privacy |
 | --- | --- | --- | --- | --- |
-| Default | https://auto-rc.luopeike.com/ | https://auto-rc.luopeike.com/help | https://auto-rc.luopeike.com/support | https://auto-rc.luopeike.com/privacy-policy |
-| English | https://auto-rc.luopeike.com/en-US/ | https://auto-rc.luopeike.com/en-US/help | https://auto-rc.luopeike.com/en-US/support | https://auto-rc.luopeike.com/en-US/privacy-policy |
+| English (Default) | https://auto-rc.luopeike.com/ | https://auto-rc.luopeike.com/help | https://auto-rc.luopeike.com/support | https://auto-rc.luopeike.com/privacy-policy |
 | 简体中文 | https://auto-rc.luopeike.com/zh-Hans/ | https://auto-rc.luopeike.com/zh-Hans/help | https://auto-rc.luopeike.com/zh-Hans/support | https://auto-rc.luopeike.com/zh-Hans/privacy-policy |
 | 繁體中文 | https://auto-rc.luopeike.com/zh-Hant/ | https://auto-rc.luopeike.com/zh-Hant/help | https://auto-rc.luopeike.com/zh-Hant/support | https://auto-rc.luopeike.com/zh-Hant/privacy-policy |
 | 日本語 | https://auto-rc.luopeike.com/ja/ | https://auto-rc.luopeike.com/ja/help | https://auto-rc.luopeike.com/ja/support | https://auto-rc.luopeike.com/ja/privacy-policy |
@@ -53,10 +52,8 @@ The vertical mode selector supports click, Up, Down, Home and End. Without JavaS
 
 Sitemap: https://auto-rc.luopeike.com/sitemap.xml
 
-The fourteen localized URL sets are the canonical search pages. The four unprefixed
-English pages remain available as fallbacks and point to their `/en-US/`
-counterparts as canonical URLs. The sitemap lists only the 56 localized pages.
-`hreflang="x-default"` also points to the English pages. Run
+The fourteen language sets are the canonical search pages, with English served directly at the root (`/`, `/help`, `/support`, `/privacy-policy`) and legacy `/en-US/*` URLs redirected via single-hop `301` rules in `_redirects`. `sitemap.xml` lists the 28 high-value landing and help pages across all 14 languages while keeping support and privacy pages reachable through HTML navigation.
+`hreflang="x-default"` points to the root English pages. Run
 `python3 scripts/check_seo.py` before deploying SEO changes.
 
 Language menus use native HTML disclosure controls with ordinary links to the
@@ -82,8 +79,8 @@ After a deployment succeeds, preview and then submit only the canonical URLs
 whose content was added or updated:
 
 ```sh
-python3 scripts/submit_indexnow.py --url https://auto-rc.luopeike.com/en-US/
-python3 scripts/submit_indexnow.py --url https://auto-rc.luopeike.com/en-US/ --submit
+python3 scripts/submit_indexnow.py --url https://auto-rc.luopeike.com/
+python3 scripts/submit_indexnow.py --url https://auto-rc.luopeike.com/ --submit
 ```
 
 Repeat `--url` for multiple changed pages. The script rejects other hosts,
@@ -112,7 +109,8 @@ Localized help, support, and privacy pages are available under:
 
 Examples:
 
-- https://auto-rc.luopeike.com/en-US/
+- https://auto-rc.luopeike.com/
+- https://auto-rc.luopeike.com/help
 - https://auto-rc.luopeike.com/zh-Hans/
 - https://auto-rc.luopeike.com/ja/help
 - https://auto-rc.luopeike.com/de-DE/support

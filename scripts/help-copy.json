@@ -79,6 +79,26 @@
       "Choose “Open a website in the app”. Open your page and add it to Bookmarks.",
       "Open “Automate this page”. Choose “Repeat click only”, set its interval and select the list’s refresh button. Under “Workflows for this page”, name the workflow and choose “Save current settings”.",
       "Next time, open the same bookmarked address, including its query and fragment. Choose “Load workflow”, check the steps and press “Start”. Choose “Stop” when you’re done."
+    ],
+    "examplesTitle": "Practical setup examples",
+    "examplesIntro": "Ready-to-use configurations for the most common refresh and click patterns.",
+    "examples": [
+      [
+        "Reload a live dashboard every 30 seconds",
+        "Choose Auto Refresh, enter 30 seconds, and press Start. The countdown runs even after you close the extension popup, and you can reopen it anytime to check status or press Stop."
+      ],
+      [
+        "Click two buttons in sequence, then wait and reload",
+        "Choose Refresh & Click. Add Step 1 (click limit 1, wait 1s or 0s), add Step 2 (click limit 1, wait 59s), and enable “Reload and repeat steps”. Both buttons are clicked in order before the next refresh."
+      ],
+      [
+        "Update a filtered order list without losing filters",
+        "Apply your filters first, switch to Repeat click only, pick the list’s own refresh icon directly on the page, and set a 5–15 second interval. Only the list updates; page filters stay intact."
+      ],
+      [
+        "Match changing button numbers with wildcards",
+        "If a button title changes from “Approve (3)” to “Approve (4)”, enter Approve (*) and turn on wildcard matching so the step keeps matching as long as one button matches."
+      ]
     ]
   },
   "zh-Hans": {
@@ -161,6 +181,26 @@
       "点「在 App 内打开网页」，打开常用网页，把它加到「收藏」。",
       "打开「自动操作当前网页」，选择「仅重复点击」，设好间隔，再选中列表的刷新按钮。在「此网页的流程」中给流程起名，点「保存当前设置」。",
       "下次从收藏回到同一完整网址（包括查询参数和 # 后的部分），点「载入流程」，核对步骤后点「开始」。完成后点「停止」。"
+    ],
+    "examplesTitle": "实用配置示例",
+    "examplesIntro": "以下为几种最常见的自动刷新与顺序点击配置参考。",
+    "examples": [
+      [
+        "每 30 秒自动刷新监控看板",
+        "选择“自动刷新”，将间隔设为 30 秒并点击“开始”。关闭扩展弹窗后倒计时仍继续运行，随时重新打开即可查看状态或停止。"
+      ],
+      [
+        "按顺序点击两个按钮，等待后重新刷新循环",
+        "选择“刷新并点击”：步骤 1 设点击上限 1、等待 1 秒（或 0 秒连续点击），步骤 2 设点击上限 1、等待 59 秒，并开启“完成后重新刷新并循环”，两个按钮会按顺序完成点击后再重载。"
+      ],
+      [
+        "保留筛选条件定时更新订单列表",
+        "先在页面设置好筛选条件，切换到“仅重复点击”，直接选中列表自带的刷新图标并设置 5–15 秒间隔，即可只刷新列表不重置筛选。"
+      ],
+      [
+        "用通配符匹配带变化数字的按钮",
+        "如果按钮文字在“确认 (3)”“确认 (4)”之间变化，输入 确认 (*) 并开启通配符匹配，只要页面上存在唯一匹配按钮即可稳定点击。"
+      ]
     ]
   },
   "zh-Hant": {
@@ -243,6 +283,26 @@
       "點選「在 App 內打開網頁」，開啟常用網頁，將它加入「書籤」。",
       "開啟「自動操作目前網頁」，選擇「僅重複點擊」並設定間隔，選取清單的更新按鈕。在「此網頁的流程」為流程命名，再點選「儲存目前設定」。",
       "下次從書籤回到相同的完整網址（包含查詢參數及 # 後的部分），點選「載入流程」，確認步驟後點「開始」。完成後點「停止」。"
+    ],
+    "examplesTitle": "實用設定範例",
+    "examplesIntro": "以下為最常見的自動重新整理與多步驟點擊設定參考。",
+    "examples": [
+      [
+        "每 30 秒自動重新整理監控面板",
+        "選擇「自動重新整理」，設定間隔 30 秒並按開始；關閉擴充視窗後任務仍持續執行。"
+      ],
+      [
+        "依序點擊兩個按鈕，等待後重整並循環",
+        "選擇「重新整理並點擊」，步驟 1 設上限 1、等待 1 秒（或 0 秒），步驟 2 設上限 1、等待 59 秒，並開啟「完成後重新整理並循環」。"
+      ],
+      [
+        "不重設篩選條件更新訂單列表",
+        "先套用頁面篩選，改用「僅重複點擊」選取列表內的重新整理圖示並設定間隔，只更新列表資料。"
+      ],
+      [
+        "用萬用字元比對變動編號的按鈕",
+        "當按鈕名稱在「確認 (3)」與「確認 (4)」間變動時，輸入 確認 (*) 並啟用萬用字元比對。"
+      ]
     ]
   },
   "ja": {
@@ -325,6 +385,26 @@
       "「アプリ内でウェブページを開く」を選び、いつも使うページを開いて「ブックマーク」に追加します。",
       "「このページを自動化」で「クリックのみ繰り返す」を選んで間隔を設定し、一覧の更新ボタンを選びます。「このページの手順」で名前を付け、「現在の設定を保存」を選びます。",
       "次回はブックマークから同じURLを開きます。クエリや # 以降の部分も同じにしてください。「手順を読み込む」で内容を確認して「開始」、終わったら「停止」を選びます。"
+    ],
+    "examplesTitle": "実践的な設定例",
+    "examplesIntro": "よく使われる自動更新と連続クリックの代表的な設定パターンです。",
+    "examples": [
+      [
+        "30 秒ごとにダッシュボードを自動更新",
+        "「自動更新」で 30 秒を設定して開始します。ポップアップを閉じてもカウントダウンは継続します。"
+      ],
+      [
+        "2 つのボタンを順番にクリックしてから再更新",
+        "「更新してクリック」で手順 1（上限 1・待機 1 秒または 0 秒）と手順 2（上限 1・待機 59 秒）を設定し、「手順完了後に再更新して繰り返す」をオンにします。"
+      ],
+      [
+        "フィルターを保ったまま一覧だけ更新",
+        "先に絞り込みを設定し、「繰り返しクリックのみ」で一覧内の更新アイコンを直接選択して 5〜15 秒間隔で実行します。"
+      ],
+      [
+        "数字が変わるボタンをワイルドカードで一致",
+        "ボタン名が「承認 (3)」「承認 (4)」のように変わる場合は 承認 (*) と入力し、ワイルドカード一致を有効にします。"
+      ]
     ]
   },
   "ko": {
@@ -407,6 +487,26 @@
       "‘앱에서 웹페이지 열기’를 선택하고 자주 쓰는 페이지를 연 뒤 ‘북마크’에 추가하세요.",
       "‘이 페이지 자동화’에서 ‘클릭만 반복’를 선택하고 간격을 정한 다음 목록의 새로 고침 버튼을 선택하세요. ‘이 페이지의 작업 순서’에서 이름을 입력한 뒤 ‘현재 설정 저장’를 누르세요.",
       "다음에는 북마크에서 같은 주소를 여세요. 쿼리와 # 뒤의 내용도 같아야 합니다. ‘작업 순서 불러오기’로 단계를 확인하고 ‘시작’을 누르세요. 마치면 ‘중지’를 누르세요."
+    ],
+    "examplesTitle": "실전 설정 예시",
+    "examplesIntro": "가장 자주 쓰는 자동 새로고침과 순차 클릭 설정 패턴입니다.",
+    "examples": [
+      [
+        "30초마다 라이브 대시보드 자동 새로고침",
+        "자동 새로고침에서 30초를 입력하고 시작하세요. 팝업을 닫아도 카운트다운은 계속 진행됩니다."
+      ],
+      [
+        "두 버튼을 순서대로 클릭한 뒤 대기 후 새로고침",
+        "새로고침 후 클릭에서 1단계(횟수 제한 1, 대기 1초 또는 0초), 2단계(횟수 제한 1, 대기 59초)를 설정하고 완료 후 다시 새로고침 반복을 켜세요."
+      ],
+      [
+        "필터를 유지한 채 주문 목록 업데이트",
+        "필터를 먼저 적용한 뒤 반복 클릭 전용에서 목록의 새로고침 아이콘을 선택하고 5~15초 간격을 설정하세요."
+      ],
+      [
+        "숫자가 바뀌는 버튼에 와일드카드 사용",
+        "버튼 텍스트가 “승인 (3)”에서 “승인 (4)”로 바뀐다면 승인 (*)을 입력하고 와일드카드 매칭을 켜세요."
+      ]
     ]
   },
   "de-DE": {
@@ -489,6 +589,26 @@
       "Wähle „Webseite in der App öffnen“, öffne deine Seite und füge ein Lesezeichen hinzu.",
       "Öffne „Diese Seite automatisieren“. Wähle „Wiederholt klicken“ und das Aktualisieren-Symbol der Liste. Stelle das Intervall ein, gib dem Ablauf unter „Abläufe für diese Seite“ einen Namen und speichere die Einstellungen.",
       "Rufe beim nächsten Mal dieselbe Adresse über das Lesezeichen auf, einschließlich Suchparametern und URL-Fragment. Wähle „Ablauf laden“, prüfe die Schritte und klicke auf „Start“. Mit „Stoppen“ beendest du den Ablauf."
+    ],
+    "examplesTitle": "Praktische Einrichtungsbeispiele",
+    "examplesIntro": "Bewährte Konfigurationen für die häufigsten Aktualisierungs- und Klick-Aufgaben.",
+    "examples": [
+      [
+        "Dashboard alle 30 Sekunden neu laden",
+        "Wählen Sie „Automatisch aktualisieren“, geben Sie 30 Sekunden ein und starten Sie die Aufgabe. Der Countdown läuft auch bei geschlossenem Popup weiter."
+      ],
+      [
+        "Zwei Schaltflächen nacheinander klicken, dann neu laden",
+        "Wählen Sie „Aktualisieren & Klicken“: Schritt 1 (Klicklimit 1, 1 s oder 0 s warten), Schritt 2 (Klicklimit 1, 59 s warten) und aktivieren Sie das erneute Laden in der Schleife."
+      ],
+      [
+        "Gefilterte Liste ohne Filterverlust aktualisieren",
+        "Setzen Sie zuerst Ihre Filter, wählen Sie „Nur wiederholt klicken“, markieren Sie das Aktualisieren-Symbol der Liste und stellen Sie 5–15 Sekunden ein."
+      ],
+      [
+        "Wechselnde Zahlen in Beschriftungen per Platzhalter treffen",
+        "Ändert sich eine Schaltfläche von „Bestätigen (3)“ zu „Bestätigen (4)“, geben Sie Bestätigen (*) ein und aktivieren Sie Platzhalter."
+      ]
     ]
   },
   "fr-FR": {
@@ -571,6 +691,26 @@
       "Choisissez « Ouvrir un site dans l’app », ouvrez votre page habituelle et ajoutez-la aux favoris.",
       "Dans « Automatiser cette page », choisissez « Clics seuls répétés » et réglez l’intervalle, puis sélectionnez le bouton d’actualisation de la liste. Nommez le scénario sous « Scénarios pour cette page » et choisissez « Enregistrer les réglages actuels ».",
       "Rouvrez le favori à la même adresse, paramètres et fragment compris. Choisissez « Charger le scénario », vérifiez les étapes et touchez « Démarrer ». Pour terminer, choisissez « Arrêter »."
+    ],
+    "examplesTitle": "Exemples de configuration pratiques",
+    "examplesIntro": "Des réglages prêts à l’emploi pour les scénarios d’actualisation et de clics les plus courants.",
+    "examples": [
+      [
+        "Recharger un tableau de bord toutes les 30 secondes",
+        "Choisissez « Actualisation auto », indiquez 30 secondes puis démarrez. Le compte à rebours continue même après fermeture de la fenêtre."
+      ],
+      [
+        "Cliquer sur deux boutons à la suite puis recharger",
+        "Dans « Actualiser et cliquer », ajoutez l’étape 1 (limite 1, délai 1 s ou 0 s), l’étape 2 (limite 1, délai 59 s) et activez le rechargement en boucle."
+      ],
+      [
+        "Mettre à jour une liste filtrée sans perdre les filtres",
+        "Appliquez vos filtres, passez en « Clic répété uniquement », sélectionnez l’icône d’actualisation de la liste et réglez 5 à 15 secondes."
+      ],
+      [
+        "Gérer un libellé variable avec des jokers",
+        "Si un bouton passe de « Valider (3) » à « Valider (4) », saisissez Valider (*) et activez la correspondance par joker."
+      ]
     ]
   },
   "es-ES": {
@@ -653,6 +793,26 @@
       "Elige «Abrir un sitio en la app», abre tu página y añádela a «Favoritos».",
       "En «Automatiza esta página», elige «Solo clics repetidos», ajusta el intervalo y selecciona el botón de actualizar de la lista. Asigna un nombre al flujo en «Flujos de esta página» y pulsa «Guardar la configuración actual».",
       "Vuelve a la misma dirección desde Favoritos, incluidos los parámetros y el fragmento. Elige «Cargar flujo», revisa los pasos y pulsa «Iniciar». Cuando termines, pulsa «Detener»."
+    ],
+    "examplesTitle": "Ejemplos prácticos de configuración",
+    "examplesIntro": "Configuraciones listas para los escenarios más habituales de recarga y clics.",
+    "examples": [
+      [
+        "Recargar un panel cada 30 segundos",
+        "Elige «Actualización automática», escribe 30 segundos y pulsa Iniciar. La cuenta atrás sigue activa al cerrar la ventana emergente."
+      ],
+      [
+        "Pulsar dos botones en secuencia y luego recargar",
+        "En «Actualizar y hacer clic», añade el paso 1 (límite 1, espera 1 s o 0 s), el paso 2 (límite 1, espera 59 s) y activa recargar y repetir pasos."
+      ],
+      [
+        "Actualizar una lista filtrada sin perder filtros",
+        "Aplica tus filtros, cambia a «Solo clic repetido», selecciona el icono de actualización de la lista y fija un intervalo de 5 a 15 segundos."
+      ],
+      [
+        "Coincidir textos cambiantes con comodines",
+        "Si un botón cambia de «Aprobar (3)» a «Aprobar (4)», escribe Aprobar (*) y activa la coincidencia con comodines."
+      ]
     ]
   },
   "pt-PT": {
@@ -735,6 +895,26 @@
       "Escolha «Abrir um site na aplicação», abra a página que costuma utilizar e adicione-a aos favoritos.",
       "Em «Automatizar esta página», escolha «Apenas cliques repetidos», defina o intervalo e selecione o botão de atualização da lista. Dê um nome ao fluxo em «Fluxos desta página» e escolha «Guardar as definições atuais».",
       "Da próxima vez, abra o favorito no mesmo endereço, incluindo os parâmetros e o fragmento. Escolha «Carregar fluxo», confirme os passos e prima «Iniciar». Para terminar, prima «Parar»."
+    ],
+    "examplesTitle": "Exemplos práticos de configuração",
+    "examplesIntro": "Configurações diretas para os padrões mais comuns de atualização e clique.",
+    "examples": [
+      [
+        "Recarregar um painel a cada 30 segundos",
+        "Escolha «Atualização automática», defina 30 segundos e prima Iniciar. A contagem continua mesmo após fechar a janela da extensão."
+      ],
+      [
+        "Clicar em dois botões em sequência e depois recarregar",
+        "Em «Atualizar e clicar», adicione o passo 1 (limite 1, espera 1 s ou 0 s), o passo 2 (limite 1, espera 59 s) e ative recarregar e repetir passos."
+      ],
+      [
+        "Atualizar uma lista filtrada sem perder filtros",
+        "Aplique os filtros, mude para «Apenas clique repetido», selecione o ícone de atualização da lista e defina 5–15 segundos."
+      ],
+      [
+        "Corresponder textos variáveis com curingas",
+        "Se um botão mudar de «Aprovar (3)» para «Aprovar (4)», introduza Aprovar (*) e ative a correspondência com curingas."
+      ]
     ]
   },
   "ar-SA": {
@@ -817,6 +997,26 @@
       "اختر «فتح موقع داخل التطبيق»، وافتح الصفحة التي تستخدمها ثم أضفها إلى «المفضلة».",
       "افتح «أتمتة هذه الصفحة»، واختر «تكرار النقر فقط» وحدّد الفاصل الزمني واختر زر التحديث في القائمة. اكتب اسمًا للتسلسل ضمن «مسارات العمل لهذه الصفحة» ثم اختر «حفظ الإعدادات الحالية».",
       "في المرة التالية افتح العنوان نفسه من المفضلة، بما في ذلك معاملات الاستعلام والجزء الذي يلي علامة #. اختر «تحميل سير العمل»، وراجع الخطوات ثم اضغط على «بدء». عند الانتهاء اضغط على «إيقاف»."
+    ],
+    "examplesTitle": "أمثلة عملية للإعداد",
+    "examplesIntro": "إعدادات جاهزة لأكثر أنماط التحديث والنقر استخداماً.",
+    "examples": [
+      [
+        "تحديث لوحة متابعة كل 30 ثانية",
+        "اختر «التحديث التلقائي» واضبط الفاصل على 30 ثانية ثم اضغط بدء؛ يستمر العد التنازلي حتى بعد إغلاق نافذة الإضافة."
+      ],
+      [
+        "النقر على زرين بالتتابع ثم إعادة التحميل",
+        "في «التحديث والنقر»، أضف الخطوة 1 (حد نقر 1 وانتظار 1 أو 0 ثانية) والخطوة 2 (حد نقر 1 وانتظار 59 ثانية) وفعّل إعادة التحميل وتكرار الخطوات."
+      ],
+      [
+        "تحديث قائمة مفلترة دون فقدان الفلاتر",
+        "اضبط الفلاتر أولاً، ثم اختر «النقر المتكرر فقط» وحدد أيقونة التحديث الخاصة بالقائمة بفاصل 5 إلى 15 ثانية."
+      ],
+      [
+        "مطابقة العناوين المتغيرة بأحرف البدل",
+        "إذا تغير اسم الزر بين «موافقة (3)» و«موافقة (4)»، أدخل موافقة (*) وفعّل المطابقة بأحرف البدل."
+      ]
     ]
   },
   "hi": {
@@ -899,6 +1099,26 @@
       "«ऐप में वेबसाइट खोलें» चुनें। अपना पेज खोलें और उसे बुकमार्क करें।",
       "«इस पेज पर काम अपने आप करें» खोलें। «सिर्फ़ बार-बार क्लिक करें» चुनें, अंतराल तय करें और सूची का रीफ़्रेश बटन चुनें। «इस पेज की सहेजी प्रक्रियाएँ» में नाम डालें और «मौजूदा सेटिंग सहेजें» चुनें।",
       "अगली बार, क्वेरी और फ़्रैगमेंट समेत पूरा बुकमार्क किया गया पता खोलें। «प्रक्रिया लोड करें» चुनें, चरण जाँचें और «शुरू करें» दबाएँ। काम पूरा होने पर «रोकें» चुनें।"
+    ],
+    "examplesTitle": "व्यावहारिक सेटअप उदाहरण",
+    "examplesIntro": "सबसे सामान्य रिफ्रेश और क्लिक कार्यों के लिए तैयार कॉन्फ़िगरेशन।",
+    "examples": [
+      [
+        "हर 30 सेकंड में डैशबोर्ड रिफ्रेश करें",
+        "“ऑटो रिफ्रेश” चुनें, 30 सेकंड दर्ज करें और शुरू करें। एक्सटेंशन पॉपअप बंद करने पर भी काउंटडाउन चलता रहता है।"
+      ],
+      [
+        "दो बटन क्रम से क्लिक कर फिर पेज रिफ्रेश करें",
+        "“रिफ्रेश और क्लिक” में चरण 1 (सीमा 1, प्रतीक्षा 1 या 0 सेकंड) और चरण 2 (सीमा 1, प्रतीक्षा 59 सेकंड) जोड़ें तथा पुनः लोड कर दोहराना चालू करें।"
+      ],
+      [
+        "फ़िल्टर बनाए रखकर ऑर्डर सूची अपडेट करें",
+        "पहले फ़िल्टर लगाएँ, “केवल दोहराया क्लिक” चुनें और सूची के रिफ्रेश आइकन पर 5–15 सेकंड का अंतराल सेट करें।"
+      ],
+      [
+        "बदलते बटन नाम के लिए वाइल्डकार्ड उपयोग करें",
+        "यदि बटन का नाम “स्वीकृत (3)” से “स्वीकृत (4)” होता है, तो स्वीकृत (*) दर्ज कर वाइल्डकार्ड मिलान चालू करें।"
+      ]
     ]
   },
   "ru": {
@@ -981,6 +1201,26 @@
       "Нажмите «Открыть сайт в приложении». Откройте свою страницу и добавьте её в закладки.",
       "Откройте «Автоматизация страницы». Выберите «Только повторные клики», задайте интервал и укажите кнопку обновления списка. В разделе «Сценарии для этой страницы» задайте имя и нажмите «Сохранить текущие настройки».",
       "В следующий раз откройте тот же адрес из закладок целиком, с параметрами и фрагментом. Нажмите «Загрузить сценарий», проверьте шаги и нажмите «Запустить». По окончании нажмите «Остановить»."
+    ],
+    "examplesTitle": "Практические примеры настройки",
+    "examplesIntro": "Готовые схемы для самых частых задач автообновления и последовательных кликов.",
+    "examples": [
+      [
+        "Обновление дашборда каждые 30 секунд",
+        "Выберите «Автообновление», укажите 30 секунд и нажмите «Старт». Таймер продолжает работать после закрытия окна расширения."
+      ],
+      [
+        "Нажатие двух кнопок по очереди с последующей перезагрузкой",
+        "В режиме «Обновление и клик» задайте шаг 1 (лимит 1, пауза 1 с или 0 с), шаг 2 (лимит 1, пауза 59 с) и включите повтор с перезагрузкой."
+      ],
+      [
+        "Обновление списка без сброса фильтров",
+        "Сначала настройте фильтры, выберите «Только повторные клики», укажите иконку обновления списка и интервал 5–15 секунд."
+      ],
+      [
+        "Поиск кнопок с меняющимся числом через *",
+        "Если надпись меняется с «Принять (3)» на «Принять (4)», введите Принять (*) и включите поиск с подстановочным знаком."
+      ]
     ]
   },
   "nl-NL": {
@@ -1063,6 +1303,26 @@
       "Kies ‘Open een website in de app’. Open je pagina en voeg die toe aan Bladwijzers.",
       "Open ‘Deze pagina automatiseren’. Kies ‘Alleen herhaald klikken’, stel het interval in en selecteer de vernieuwknop van de lijst. Geef onder ‘Workflows voor deze pagina’ de workflow een naam en kies ‘Huidige instellingen bewaren’.",
       "Open de volgende keer hetzelfde gebladwijzerde adres, inclusief query en fragment. Kies ‘Workflow laden’, controleer de stappen en kies ‘Start’. Kies ‘Stop’ zodra je klaar bent."
+    ],
+    "examplesTitle": "Praktische instelvoorbeelden",
+    "examplesIntro": "Direct toepasbare instellingen voor de meest gebruikte vernieuw- en kliktaken.",
+    "examples": [
+      [
+        "Elke 30 seconden een dashboard verversen",
+        "Kies «Automatisch vernieuwen», vul 30 seconden in en start. De afteltimer blijft lopen nadat je het extensievenster sluit."
+      ],
+      [
+        "Twee knoppen na elkaar klikken en daarna herladen",
+        "Kies «Vernieuwen en klikken»: stap 1 (kliklimiet 1, 1 s of 0 s wachten), stap 2 (kliklimiet 1, 59 s wachten) en schakel herladen en herhalen in."
+      ],
+      [
+        "Gefilterde bestellijst verversen zonder filterverlies",
+        "Stel eerst je filters in, kies «Alleen herhaald klikken», selecteer het vernieuwpictogram van de lijst en stel 5–15 seconden in."
+      ],
+      [
+        "Veranderende knopnummers matchen met jokertekens",
+        "Verandert een knop van “Goedkeuren (3)” naar “Goedkeuren (4)”, vul dan Goedkeuren (*) in en schakel jokertekens in."
+      ]
     ]
   },
   "tr": {
@@ -1145,6 +1405,26 @@
       "“Uygulamada web sitesi aç” seçeneğini seçin. Sayfanızı açıp Yer İşaretleri’ne ekleyin.",
       "“Bu sayfayı otomatikleştir”i açın. “Yalnızca tekrar tıkla”yı seçin, aralığı ayarlayın ve listenin yenileme düğmesini seçin. “Bu sayfa için iş akışları” altında iş akışına ad verin ve “Geçerli ayarları kaydet”i seçin.",
       "Bir sonraki seferde sorgu ve parça kısmı dâhil aynı yer işaretli adresi açın. “İş akışını yükle”yi seçin, adımları kontrol edin ve “Başlat”a basın. İşiniz bittiğinde “Durdur”u seçin."
+    ],
+    "examplesTitle": "Pratik kurulum örnekleri",
+    "examplesIntro": "En yaygın yenileme ve sıralı tıklama ihtiyaçları için hazır ayar örnekleri.",
+    "examples": [
+      [
+        "Panoyu her 30 saniyede bir yenileme",
+        "«Otomatik yenileme» seçin, 30 saniye girin ve başlatın. Uzantı penceresini kapatsanız da geri sayım sürer."
+      ],
+      [
+        "İki düğmeye sırayla tıklayıp ardından yenileme",
+        "«Yenile ve tıkla» modunda Adım 1 (sınır 1, bekleme 1 sn veya 0 sn) ve Adım 2 (sınır 1, bekleme 59 sn) ekleyip yeniden yükleyip tekrarlama seçeneğini açın."
+      ],
+      [
+        "Filtreleri bozmadan sipariş listesini güncelleme",
+        "Önce filtrelerinizi seçin, «Yalnızca tekrarlı tıklama» ile listenin kendi yenileme simgesini seçip 5–15 saniye aralığı verin."
+      ],
+      [
+        "Değişen düğme numaralarını jokerle eşleştirme",
+        "Düğme adı “Onayla (3)” ve “Onayla (4)” arasında değişiyorsa Onayla (*) yazıp joker eşleştirmeyi açın."
+      ]
     ]
   }
 }

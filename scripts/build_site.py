@@ -24,6 +24,7 @@ ORIGIN = 'https://auto-rc.luopeike.com'
 SOFTWARE_VERSION = '2.0.8'
 SUPPORT_EMAIL = 'cameoshell09@gmail.com'
 PAGES = ('index', 'help', 'support', 'privacy-policy')
+SITEMAP_PAGES = ('index', 'help')
 ARROW = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"></path></svg>'
 LANGUAGES = (
     ('en-US', 'English'), ('zh-Hans', '简体中文'), ('zh-Hant', '繁體中文'),
@@ -121,6 +122,17 @@ def faq(c, opened=False):
     return f'<section class="section faq-section" id="faq" aria-labelledby="faq-title"><h2 id="faq-title">{e(c["faqTitle"])}</h2><div class="faq-list">{items}</div></section>'
 
 
+def use_cases_section(c):
+    cases = c.get('useCases')
+    if not cases:
+        return ''
+    cards = ''.join(f'<article><h3>{e(title)}</h3><p>{e(body)}</p></article>' for title, body in cases)
+    intro = f'<p>{e(c["useCasesIntro"])}</p>' if c.get('useCasesIntro') else ''
+    return (f'<section class="section use-cases-section" id="use-cases" aria-labelledby="use-cases-title">'
+            f'<div class="section-heading"><h2 id="use-cases-title">{e(c["useCasesTitle"])}</h2>{intro}</div>'
+            f'<div class="support-list">{cards}</div></section>')
+
+
 def workflow_image(c, locale, scene, alt, prefix):
     file = f"{prefix}images/web-workflows-v2/{locale}-{scene}.jpg"
     width, height = (1440, 900) if scene == 'overview' else (1100, 750)
@@ -137,14 +149,23 @@ def workflow_section(c, locale, prefix, link_prefix=''):
 
 
 def help_page(c, h, locale, prefix, link_prefix=''):
-    sections = [('workflows', h['workflowQuestion']), ('enable', h['enable'])] + list(zip(GUIDE_IDS, c['tabs'])) + [
-        ('troubleshooting', h['troubleshooting']), ('contact', h['contactTitle'])]
+    sections = [('workflows', h['workflowQuestion']), ('enable', h['enable'])] + list(zip(GUIDE_IDS, c['tabs']))
+    if h.get('examples'):
+        sections.append(('examples', h['examplesTitle']))
+    sections += [('troubleshooting', h['troubleshooting']), ('contact', h['contactTitle'])]
     contents = ''.join(f'<a href="#{anchor}">{e(label)}</a>' for anchor, label in sections)
     platforms = ''.join(f'<article><h3>{e(title)}</h3><p>{e(body)}</p></article>' for title, body in c['platforms'])
     tutorials = []
     for i, guide in enumerate(h['guides']):
         steps = ''.join(f'<li>{e(step)}</li>' for step in guide['steps'])
         tutorials.append(f'<section class="section tutorial" id="{GUIDE_IDS[i]}" aria-labelledby="{GUIDE_IDS[i]}-title"><h2 id="{GUIDE_IDS[i]}-title">{e(c["tabs"][i])}</h2><p class="tutorial-intro">{e(guide["intro"])}</p><ol class="tutorial-steps">{steps}</ol><aside class="platform-note"><p>{e(guide["note"])}</p></aside></section>')
+    examples_html = ''
+    if h.get('examples'):
+        example_cards = ''.join(f'<article><h3>{e(title)}</h3><p>{e(body)}</p></article>' for title, body in h['examples'])
+        examples_intro = f'<p class="tutorial-intro">{e(h["examplesIntro"])}</p>' if h.get('examplesIntro') else ''
+        examples_html = (f'<section class="section" id="examples" aria-labelledby="examples-title">'
+                         f'<h2 id="examples-title">{e(h["examplesTitle"])}</h2>{examples_intro}'
+                         f'<div class="support-list">{example_cards}</div></section>')
     issues = ''.join(f'<details><summary>{e(q)}</summary><div><p>{e(a)}</p></div></details>' for q, a in h['issues'])
     return (f'<main id="main-content" class="content-page help-page"><p class="eyebrow">Auto Refresh &amp; Clicker</p>'
             f'<h1>{e(h["title"])}</h1><p class="lead small">{e(h["intro"])}</p>'
@@ -157,6 +178,7 @@ def help_page(c, h, locale, prefix, link_prefix=''):
             f'<h3>Mac</h3><p>{e(h["foreground"])}</p></aside></section>'
             f'<section class="section" id="enable" aria-labelledby="enable-title"><h2 id="enable-title">{e(h["enable"])}</h2><div class="platform-guides">{platforms}</div></section>'
             + ''.join(tutorials)
+            + examples_html
             + f'<section class="section" id="troubleshooting" aria-labelledby="troubleshooting-title"><h2 id="troubleshooting-title">{e(h["troubleshooting"])}</h2><div class="faq-list">{issues}</div></section>'
             f'<section class="section help-contact" id="contact" aria-labelledby="contact-title"><h2 id="contact-title">{e(h["contactTitle"])}</h2><p>{e(h["contactBody"])}</p>{stores(c, "website_help")}<a class="text-link" href="{link_prefix}support">{e(h["contactLink"])}{ARROW}</a></section></main>')
 
@@ -206,11 +228,17 @@ def footer(c, links, home_href='./'):
 
 
 def page_path(locale, page):
+    if locale == 'en-US':
+        return '/' if page == 'index' else f'/{page}'
     return f'/{locale}/' if page == 'index' else f'/{locale}/{page}'
 
 
+def page_file_rel(locale, page):
+    return f'{page}.html' if locale == 'en-US' else f'{locale}/{page}.html'
+
+
 def page_lastmod(locale, page):
-    rel = f'{locale}/{page}.html'
+    rel = page_file_rel(locale, page)
     try:
         dirty = subprocess.run(['git', '-C', str(ROOT), 'status', '--porcelain', '--', rel],
                                check=True, capture_output=True, text=True).stdout.strip()
@@ -228,7 +256,7 @@ def page_lastmod(locale, page):
 def build_sitemap():
     urls = []
     for locale, _ in LANGUAGES:
-        for page in PAGES:
+        for page in SITEMAP_PAGES:
             modified = page_lastmod(locale, page)
             lastmod = f'<lastmod>{modified}</lastmod>' if modified else ''
             urls.append(f'  <url><loc>{ORIGIN}{page_path(locale, page)}</loc>{lastmod}</url>')
@@ -276,7 +304,7 @@ def page_header(c, locale, page, prefix, link_prefix, home_href, labels):
 
 def build_not_found():
     c = COPY['en-US']
-    header, links = page_header(c, 'en-US', 'index', '/', '/en-US/', '/en-US/', c['nav'])
+    header, links = page_header(c, 'en-US', 'index', '/', '/', '/', c['nav'])
     styles = ''.join(
         f'<link rel="stylesheet" href="/style/{name}?v={hashlib.sha256((ROOT / "style" / name).read_bytes()).hexdigest()[:12]}">'
         for name in ('foundations.css', 'site.css')
@@ -284,11 +312,11 @@ def build_not_found():
     document = f'''<!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Page not found — Auto Refresh &amp; Clicker</title><meta name="robots" content="noindex, follow">
-{theme_colors()}{styles}<link rel="icon" href="/favicon/favicon.ico"></head>
+{theme_colors()}{styles}<link rel="icon" href="/favicon.ico" sizes="any"></head>
 <body><a class="skip-link" href="#main-content">{e(c['skip'])}</a><div class="page"><div class="container narrow">{header}
 <main id="main-content" class="content-page"><h1>Page not found</h1>
-<p>Check the address or return to the homepage.</p><p><a href="/en-US/">Auto Refresh &amp; Clicker</a></p>
-</main>{footer(c, links, '/en-US/')}</div></div>{script_tag('/')}</body></html>
+<p>Check the address or return to the homepage.</p><p><a href="/">Auto Refresh &amp; Clicker</a></p>
+</main>{footer(c, links, '/')}</div></div>{script_tag('/')}</body></html>
 '''
     (ROOT / '404.html').write_text(document)
 
@@ -337,14 +365,14 @@ def build_page(path, locale, page, assets):
     h = HELP[locale]
     is_root = path.parent == ROOT
     prefix = '' if is_root else '../'
-    link_prefix = f'{locale}/' if is_root else ''
-    home_href = f'{locale}/' if is_root else './'
+    link_prefix = '/' if is_root else ''
+    home_href = '/' if is_root else './'
     header, links = page_header(c, locale, page, prefix, link_prefix, home_href, c['nav'])
     privacy_label = c['nav']['privacy-policy']
     if page == 'index':
         headline = e(c['demo']['heading']).replace('，', '，<wbr>') if locale in ('zh-Hans', 'zh-Hant') else e(c['demo']['heading'])
         main = f'''<main id="main-content" class="landing"><section class="opening" aria-labelledby="hero-title"><div class="opening-copy"><h1 id="hero-title">{headline}</h1><p class="lead">{e(c['intro'])}</p></div><div class="opening-actions">{stores(c, 'website_hero')}<p class="hero-note">{e(c['ctaText'])}</p><a class="text-link" href="#workflows">{e(c['jump'])}{ARROW}</a></div>{order_demo(c, locale)}</section>
-          {workflow_section(c, locale, prefix, link_prefix)}{showcase(c, h, locale, prefix, assets, link_prefix)}{setup(c, link_prefix=link_prefix)}<section class="section privacy-section"><h2>{e(c['privacyTitle'])}</h2><div><p>{e(c['privacyText'])}</p><a class="text-link" href="{link_prefix}privacy-policy">{e(privacy_label)}{ARROW}</a></div></section>{faq(c)}<section class="section closing"><div><h2>{e(c['cta'])}</h2></div><div>{stores(c, 'website_closing')}<p class="capture-caption">{e(c['priceNote'])}</p></div></section></main>'''
+          {workflow_section(c, locale, prefix, link_prefix)}{showcase(c, h, locale, prefix, assets, link_prefix)}{setup(c, link_prefix=link_prefix)}{use_cases_section(c)}<section class="section privacy-section"><h2>{e(c['privacyTitle'])}</h2><div><p>{e(c['privacyText'])}</p><a class="text-link" href="{link_prefix}privacy-policy">{e(privacy_label)}{ARROW}</a></div></section>{faq(c)}<section class="section closing"><div><h2>{e(c['cta'])}</h2></div><div>{stores(c, 'website_closing')}<p class="capture-caption">{e(c['priceNote'])}</p></div></section></main>'''
     elif page == 'help':
         main = help_page(c, h, locale, prefix, link_prefix)
     elif page == 'support':
@@ -374,15 +402,27 @@ def build_page(path, locale, page, assets):
     title = e(page_title + ' · Auto Refresh & Clicker')
     document = re.sub(r'<title>[\s\S]*?</title>', lambda _: f'<title>{title}</title>', document)
     document = re.sub(r'<meta property="og:title" content="[^"]*">', lambda _: f'<meta property="og:title" content="{title}">', document)
+    document = re.sub(r'^[ \t]*<link rel="icon" href="/favicon\.ico"[^>]*>\n?', '', document, flags=re.M)
+    document = document.replace(
+        f'<link rel="icon" type="image/png" sizes="32x32" href="{prefix}favicon/favicon-32x32.png">',
+        f'<link rel="icon" href="/favicon.ico" sizes="any">\n  <link rel="icon" type="image/png" sizes="32x32" href="{prefix}favicon/favicon-32x32.png">',
+    )
     if page == 'index':
-        url = f'https://auto-rc.luopeike.com/{locale}/'
+        url = ORIGIN + page_path(locale, page)
         image = f'https://auto-rc.luopeike.com/images/web-workflows-v2/{locale}-overview.jpg'
-        schema = {'@context': 'https://schema.org', '@type': 'SoftwareApplication',
-                  '@id': 'https://auto-rc.luopeike.com/#app', 'name': 'Auto Refresh & Clicker',
-                  'applicationCategory': 'UtilitiesApplication', 'operatingSystem': ['iOS', 'iPadOS', 'macOS'],
-                  'softwareVersion': SOFTWARE_VERSION, 'url': url, 'downloadUrl': APP_STORE,
-                  'description': c['intro'], 'screenshot': image, 'inLanguage': locale,
-                  'featureList': [c['workflowTitle'], *c['tabs']]}
+        app_schema = {'@type': 'SoftwareApplication',
+                      '@id': 'https://auto-rc.luopeike.com/#app', 'name': 'Auto Refresh & Clicker',
+                      'applicationCategory': 'UtilitiesApplication', 'operatingSystem': ['iOS', 'iPadOS', 'macOS'],
+                      'softwareVersion': SOFTWARE_VERSION, 'url': url, 'downloadUrl': APP_STORE,
+                      'description': c['intro'], 'screenshot': image, 'inLanguage': locale,
+                      'featureList': [c['workflowTitle'], *c['tabs']]}
+        faq_schema = {'@type': 'FAQPage',
+                      'inLanguage': locale,
+                      'mainEntity': [
+                          {'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}}
+                          for q, a in c['faq']
+                      ]}
+        schema = {'@context': 'https://schema.org', '@graph': [app_schema, faq_schema]}
         document = re.sub(r'<meta property="og:image" content="[^"]*">', f'<meta property="og:image" content="{image}">', document)
         document = re.sub(r'<script type="application/ld\+json">.*?</script>\s*', '', document, flags=re.S)
         markup = json.dumps(schema, ensure_ascii=False).replace('<', '\\u003c')
@@ -411,14 +451,13 @@ def main():
             path = ROOT / asset['file']
             if hashlib.sha256(path.read_bytes()).hexdigest() != asset['sha256']:
                 raise ValueError(f'Screenshot checksum mismatch: {path}')
+    shutil.copyfile(ROOT / 'favicon/favicon.ico', ROOT / 'favicon.ico')
     for locale in COPY:
         for page in PAGES:
-            build_page(ROOT / locale / f'{page}.html', locale, page, assets)
-    for page in PAGES:
-        build_page(ROOT / f'{page}.html', 'en-US', page, assets)
+            build_page(ROOT / page_file_rel(locale, page), locale, page, assets)
     build_not_found()
     build_sitemap()
-    print(f'Built {len(COPY) * len(PAGES)} localized pages, {len(PAGES)} English fallbacks, and a 404 page.')
+    print(f'Built {len(COPY) * len(PAGES)} canonical pages ({len(COPY) * len(SITEMAP_PAGES)} in sitemap), root favicon.ico, and a 404 page.')
 
 
 if __name__ == '__main__':

@@ -1,18 +1,18 @@
 #!/usr/bin/env python3
-"""Check that the sitemap and localized canonical links agree."""
+"""Check that the sitemap, root English canonicals, redirects, and hreflang links agree."""
 
 from html.parser import HTMLParser
 from pathlib import Path
 import re
 from urllib.parse import urljoin, urlparse
 from xml.etree import ElementTree
-from build_site import LANGUAGES
+from build_site import LANGUAGES, SITEMAP_PAGES, page_path
 
 
 ROOT = Path(__file__).resolve().parents[1]
 ORIGIN = "https://auto-rc.luopeike.com"
 LOCALES = tuple(code for code, _ in LANGUAGES)
-PAGES = ("/", "/help", "/support", "/privacy-policy")
+PAGES = ("index", "help", "support", "privacy-policy")
 
 
 class Links(HTMLParser):
@@ -71,7 +71,7 @@ def check_language_links(document, url, variants, locale):
     assert len(selected) == 1 and selected[0]['hreflang'] == locale, f'Wrong current language: {url}'
 
 
-def check_internal_page_links(document, url, expected, fallbacks):
+def check_internal_page_links(document, url, expected):
     for href in document.anchor_hrefs:
         if href.startswith(("mailto:", "#")):
             continue
@@ -79,23 +79,28 @@ def check_internal_page_links(document, url, expected, fallbacks):
         if urlparse(target).netloc != urlparse(ORIGIN).netloc:
             continue
         assert not target.endswith(".html"), f"Non-clean .html internal link on {url}: {href}"
-        assert target not in fallbacks, f"Non-canonical fallback link on {url}: {href} -> {target}"
+        assert not urlparse(target).path.startswith("/en-US"), f"Legacy /en-US link on {url}: {href} -> {target}"
         if "/images/" not in urlparse(target).path:
             assert target in expected, f"Unexpected internal page link on {url}: {href} -> {target}"
 
 
 def main():
+    assert (ROOT / "favicon.ico").exists(), "Missing root favicon.ico"
+    assert not (ROOT / "en-US").exists(), "Static en-US/ directory shadows _redirects on Cloudflare Pages"
+
     sitemap = ElementTree.parse(ROOT / "sitemap.xml").getroot()
     url_nodes = sitemap.findall(".//{*}url")
     urls = [node.findtext("{*}loc") for node in url_nodes]
     lastmods = [node.findtext("{*}lastmod") for node in url_nodes]
-    expected = {ORIGIN + f"/{locale}{page}" for locale in LOCALES for page in PAGES}
-    fallbacks = {ORIGIN + page for page in PAGES}
-    assert len(urls) == len(expected) and set(urls) == expected, "Sitemap URLs differ from localized canonical pages"
+    all_canonical = {ORIGIN + page_path(locale, page) for locale in LOCALES for page in PAGES}
+    expected_sitemap = {ORIGIN + page_path(locale, page) for locale in LOCALES for page in SITEMAP_PAGES}
+    assert len(urls) == len(expected_sitemap) and set(urls) == expected_sitemap, (
+        "Sitemap URLs differ from high-value canonical pages (index + help)"
+    )
     assert all(m is None or re.fullmatch(r"\d{4}-\d{2}-\d{2}", m) for m in lastmods), "Invalid sitemap lastmod format"
 
     for page in PAGES:
-        variants = {locale: ORIGIN + f"/{locale}{page}" for locale in LOCALES}
+        variants = {locale: ORIGIN + page_path(locale, page) for locale in LOCALES}
         variants["x-default"] = variants["en-US"]
         for locale in LOCALES:
             url = variants[locale]
@@ -105,15 +110,7 @@ def main():
             assert document.og_urls == [url], f"Wrong og:url: {url}"
             assert document.alternates == variants, f"Wrong hreflang group: {url}"
             check_language_links(document, url, variants, locale)
-            check_internal_page_links(document, url, expected, fallbacks)
-
-        fallback = ORIGIN + page
-        document = links(fallback)
-        assert document.canonical == [variants["en-US"]], f"Wrong fallback canonical: {fallback}"
-        assert document.og_urls == [variants["en-US"]], f"Wrong fallback og:url: {fallback}"
-        assert document.alternates == variants, f"Wrong fallback hreflang group: {fallback}"
-        check_language_links(document, fallback, variants, 'en-US')
-        check_internal_page_links(document, fallback, expected, fallbacks)
+            check_internal_page_links(document, url, all_canonical)
 
     for legacy in ("help_win.html", "how_to_use.html"):
         assert not (ROOT / legacy).exists(), f"Legacy file {legacy} shadows _redirects on Cloudflare Pages"
@@ -124,28 +121,44 @@ def main():
             continue
         source, target, status = line.split()
         assert not target.endswith(".html"), f"Redirect target must not end with .html: {line}"
-    for legacy_path in ("/help_win", "/help_win.html", "/how_to_use", "/how_to_use.html"):
-        assert f"{legacy_path} /en-US/help 301" in redirects_text, f"Missing 301 redirect for {legacy_path}"
+    required_redirects = (
+        "/en-US / 301",
+        "/en-US/ / 301",
+        "/en-US/index / 301",
+        "/en-US/index.html / 301",
+        "/en-US/help /help 301",
+        "/en-US/help.html /help 301",
+        "/en-US/support /support 301",
+        "/en-US/support.html /support 301",
+        "/en-US/privacy-policy /privacy-policy 301",
+        "/en-US/privacy-policy.html /privacy-policy 301",
+        "/help_win /help 301",
+        "/help_win.html /help 301",
+        "/how_to_use /help 301",
+        "/how_to_use.html /help 301",
+    )
+    for rule in required_redirects:
+        assert rule in redirects_text, f"Missing 301 redirect: {rule}"
 
-    reachable = {ORIGIN + '/en-US/'}
+    reachable = {ORIGIN + '/'}
     pending = list(reachable)
     while pending:
         url = pending.pop()
         for href in links(url).anchor_hrefs:
             target = urljoin(url, href).split('#')[0]
-            if target in expected and target not in reachable:
+            if target in all_canonical and target not in reachable:
                 reachable.add(target)
                 pending.append(target)
-    assert reachable == expected, 'Canonical pages are disconnected from HTML navigation'
+    assert reachable == all_canonical, 'Canonical pages are disconnected from HTML navigation'
 
     not_found = Links()
     not_found.feed((ROOT / '404.html').read_text(encoding='utf-8'))
     assert 'noindex' in not_found.robots and not not_found.canonical, '404 must not advertise a canonical content page'
-    assert {ORIGIN + f'/{locale}/' for locale in LOCALES} <= {
+    assert {ORIGIN + page_path(locale, 'index') for locale in LOCALES} <= {
         urljoin(ORIGIN, href) for href in not_found.anchor_hrefs
     }, '404 must offer working language homepage links'
 
-    print(f"Checked {len(urls)} sitemap URLs, {len(PAGES)} English fallbacks, crawlable language navigation and 404 page")
+    print(f"Checked {len(urls)} sitemap URLs, {len(all_canonical)} canonical pages, root favicon.ico, 301 redirects, and 404 page")
 
 
 if __name__ == "__main__":

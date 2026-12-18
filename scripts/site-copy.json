@@ -73,6 +73,22 @@
       [
         "Can I change a task while it is running?",
         "In the current Safari version, edit the configuration and choose Apply changes. The summary shows the active task. Choose Stop to end it."
+      ],
+      [
+        "How do I auto refresh a webpage in Safari on iPhone or iPad?",
+        "Install Auto Refresh & Clicker from the App Store, enable the Safari extension in Settings → Apps → Safari → Extensions, allow access to your website, then open the extension from Safari’s address bar to choose an interval and press Start. You can also open bookmarked pages directly inside the app."
+      ],
+      [
+        "Can I click two or more buttons in sequence after a page refresh?",
+        "Yes. In Refresh & Click, add multiple click steps in order and set a click limit for earlier steps so execution advances to the next button. Use a 0-second wait on a single-click step to click buttons back-to-back, and turn on “Reload and repeat steps” to wait after the last step before reloading."
+      ],
+      [
+        "How do I refresh a list without resetting page filters?",
+        "Switch to Repeat click only instead of full-page Auto Refresh. Select the list’s own refresh icon or button directly on the page and set your interval—the list updates without reloading the document or clearing active filters."
+      ],
+      [
+        "Does Auto Refresh & Clicker work on Chrome and Microsoft Edge?",
+        "Yes. Alongside the iPhone, iPad, and Mac app with its Safari extension on the App Store, a desktop browser extension is available for Google Chrome and Microsoft Edge with Auto Refresh, Refresh & Click, and Repeat click only."
       ]
     ],
     "cta": "Make the next refresh automatic.",
@@ -112,7 +128,27 @@
     "footerNav": "Footer navigation",
     "wildcardExample": "*Next*",
     "supportTitle": "Support",
-    "privacyPolicyTitle": "Privacy Policy"
+    "privacyPolicyTitle": "Privacy Policy",
+    "useCasesTitle": "Common automation workflows",
+    "useCasesIntro": "Built for live webpages in Safari on iPhone, iPad, and Mac, as well as desktop Chrome and Microsoft Edge.",
+    "useCases": [
+      [
+        "Live dashboards and status monitors",
+        "Auto-refresh monitoring boards, dispatch queues, inventory panels, and support ticket tables on a fixed countdown so updates appear without manual reloading."
+      ],
+      [
+        "Filtered order lists without losing state",
+        "Use Repeat click only to tap a page’s own refresh icon or load-more button while preserving search filters, selected tabs, and scroll position."
+      ],
+      [
+        "Multi-step refresh and click sequences",
+        "In Refresh & Click, reload first and run ordered clicks—with per-step waits (including 0-second back-to-back clicks), click limits, wildcard matching, and continuous looping."
+      ],
+      [
+        "Safari app, Safari extension, Chrome and Edge",
+        "Run saved bookmarks and named workflows inside the iPhone, iPad, and Mac app, directly inside Safari tabs via the Safari Web Extension, or on desktop Chrome and Microsoft Edge."
+      ]
+    ]
   },
   "zh-Hans": {
     "openImage": "查看完整尺寸截图",
@@ -188,6 +224,22 @@
       [
         "运行中可以修改配置吗？",
         "当前 Safari 版本支持修改配置后点击“应用更改”。任务摘要显示正在使用的配置，点击“停止”即可结束。"
+      ],
+      [
+        "如何在 iPhone 或 iPad 的 Safari 中自动刷新网页？",
+        "从 App Store 安装 Auto Refresh & Clicker 后，在“设置 → App → Safari 浏览器 → 扩展”中开启扩展并允许访问目标网站；打开网页后从地址栏唤起扩展，设置秒数间隔并点击“开始”即可，也可直接在 App 内打开书签网页运行。"
+      ],
+      [
+        "刷新网页后可以按顺序连续点击两个或多个按钮吗？",
+        "可以。选择“刷新并点击”，按顺序添加多个步骤并为前序步骤设置点击次数上限；单次点击步骤可将等待设为 0 秒以连续点击，再开启“完成后重新刷新并循环”即可等待结束后自动重载并重复。"
+      ],
+      [
+        "如何在不丢失筛选条件的情况下刷新订单或工单列表？",
+        "改用“仅重复点击”模式，直接选中列表区域自带的刷新图标并设置间隔。这样只触发按钮刷新列表，不会重载整页，也不会清空已有筛选条件。"
+      ],
+      [
+        "除了 Safari，是否支持 Chrome 和 Microsoft Edge？",
+        "支持。除了 App Store 提供的 iPhone、iPad、Mac 应用与 Safari 扩展外，桌面端还提供适用于 Google Chrome 和 Microsoft Edge 的浏览器扩展。"
       ]
     ],
     "cta": "让下一次刷新，自动完成。",
@@ -227,7 +279,27 @@
     "footerNav": "页脚导航",
     "wildcardExample": "*下一页*",
     "supportTitle": "支持",
-    "privacyPolicyTitle": "隐私政策"
+    "privacyPolicyTitle": "隐私政策",
+    "useCasesTitle": "常见自动化使用场景",
+    "useCasesIntro": "适用于 iPhone、iPad、Mac 上的 Safari 与 App 内网页，也支持桌面版 Chrome 和 Microsoft Edge。",
+    "useCases": [
+      [
+        "实时看板与状态监控",
+        "按固定倒计时自动刷新监控面板、工单队列、库存状态和运行状态页，无需手动反复按刷新。"
+      ],
+      [
+        "带筛选条件的列表不丢状态",
+        "使用“仅重复点击”定时点击页面自带的刷新图标或加载按钮，在更新数据的同时保留搜索词与筛选条件。"
+      ],
+      [
+        "刷新后按顺序执行多步点击",
+        "在“刷新并点击”中按顺序编排多个按钮，支持每步等待时间、0 秒连续点击、点击次数上限、通配符匹配以及“完成后重新刷新并循环”。"
+      ],
+      [
+        "覆盖 Safari、App 内置浏览器与 Chrome / Edge",
+        "在 iPhone、iPad、Mac 上既可用 App 收藏与已保存工作流，也可直接在 Safari 标签页运行扩展；桌面端还提供 Chrome 和 Microsoft Edge 扩展。"
+      ]
+    ]
   },
   "zh-Hant": {
     "openImage": "查看完整尺寸截圖",
@@ -303,6 +375,22 @@
       [
         "執行時可以修改設定嗎？",
         "目前 Safari 版本支援修改設定後點擊「套用變更」。任務摘要顯示正在使用的設定，點擊「停止」即可結束。"
+      ],
+      [
+        "如何在 iPhone 或 iPad 的 Safari 自動重新整理網頁？",
+        "從 App Store 安裝後，在「設定 → App → Safari → 延伸功能」開啟擴充功能並允許存取目標網站，接著於 Safari 網址列開啟擴充功能、設定秒數間隔並按開始即可。"
+      ],
+      [
+        "重整網頁後可以依序點擊兩個以上的按鈕嗎？",
+        "可以。在「重新整理並點擊」中依序新增多個步驟並設定前一步的點擊上限；單次點擊步驟可設 0 秒等待以連續點擊，並開啟「完成後重新整理並循環」。"
+      ],
+      [
+        "如何更新訂單列表而不重設篩選條件？",
+        "改用「僅重複點擊」模式，直接選取列表內的重新整理按鈕或圖示並設定間隔，即可只更新列表而不重載整頁。"
+      ],
+      [
+        "是否同時支援 Chrome 與 Microsoft Edge？",
+        "支援。除 App Store 的 iPhone、iPad、Mac App 與 Safari 延伸功能外，亦提供桌面版 Chrome 與 Microsoft Edge 擴充功能。"
       ]
     ],
     "cta": "讓下一次重新整理，自動完成。",
@@ -342,7 +430,27 @@
     "footerNav": "頁尾導覽",
     "wildcardExample": "*下一頁*",
     "supportTitle": "支援",
-    "privacyPolicyTitle": "隱私權政策"
+    "privacyPolicyTitle": "隱私權政策",
+    "useCasesTitle": "常見自動化使用情境",
+    "useCasesIntro": "適用於 iPhone、iPad、Mac 上的 Safari 與 App 內網頁，也支援桌面版 Chrome 與 Microsoft Edge。",
+    "useCases": [
+      [
+        "即時儀表板與狀態監控",
+        "依固定倒數自動重新整理監控面板、工單佇列、庫存與系統狀態頁，不必反覆手動重整。"
+      ],
+      [
+        "保留篩選條件更新列表",
+        "使用「僅重複點擊」定時點擊頁面自帶的重新整理圖示，更新列表同時保留篩選條件與目前畫面狀態。"
+      ],
+      [
+        "重整後依序執行多步驟點擊",
+        "在「重新整理並點擊」中依序設定多個按鈕，支援每步等待時間、0 秒連續點擊、點擊次數上限、萬用字元比對與循環執行。"
+      ],
+      [
+        "支援 Safari、App 內建瀏覽器與 Chrome / Edge",
+        "在 iPhone、iPad、Mac 可使用 App 書籤與已儲存工作流程，或直接於 Safari 分頁執行擴充功能；桌面端亦提供 Chrome 與 Edge 擴充功能。"
+      ]
+    ]
   },
   "ja": {
     "openImage": "元のサイズで表示",
@@ -418,6 +526,22 @@
       [
         "実行中に設定を変更できますか？",
         "現在の Safari 版では、設定を編集して変更を適用できます。タスクの概要で適用中の設定を確認し、停止ボタンで終了できます。"
+      ],
+      [
+        "iPhone や iPad の Safari でウェブページを自動更新するには？",
+        "App Store からインストール後、「設定 → アプリ → Safari → 機能拡張」で Auto Refresh & Clicker を有効にし、対象サイトへのアクセスを許可してください。Safari のツールバーから開いて秒数を指定し開始できます。"
+      ],
+      [
+        "更新後に複数のボタンを順番にクリックできますか？",
+        "はい。「更新してクリック」で手順を複数追加し、前のステップにクリック上限を設定すると次のボタンへ進みます。0 秒待機で連続クリックでき、「手順完了後に再更新して繰り返す」で循環実行も可能です。"
+      ],
+      [
+        "フィルターを解除せずに一覧を更新する方法は？",
+        "ページ全体を更新せず「繰り返しクリックのみ」を使い、一覧の更新アイコンを直接選択して間隔を設定してください。"
+      ],
+      [
+        "Safari 以外に Chrome や Microsoft Edge でも使えますか？",
+        "はい。App Store の iPhone・iPad・Mac アプリ（Safari 拡張機能付き）に加えて、デスクトップ向けの Google Chrome・Microsoft Edge 拡張機能も用意しています。"
       ]
     ],
     "cta": "次の更新は、自動で。",
@@ -457,7 +581,27 @@
     "footerNav": "フッターナビゲーション",
     "wildcardExample": "*次へ*",
     "supportTitle": "サポート",
-    "privacyPolicyTitle": "プライバシーポリシー"
+    "privacyPolicyTitle": "プライバシーポリシー",
+    "useCasesTitle": "主な活用シーン",
+    "useCasesIntro": "iPhone・iPad・Mac の Safari およびアプリ内ブラウザに加え、デスクトップ版 Chrome・Microsoft Edge でも利用できます。",
+    "useCases": [
+      [
+        "ダッシュボードや稼働状況の自動更新",
+        "監視画面、注文キュー、在庫一覧、サポートチケット画面を指定秒数ごとに自動リロードし、最新状態を保ちます。"
+      ],
+      [
+        "絞り込み条件を保ったまま一覧を更新",
+        "「繰り返しクリックのみ」でページ内の更新アイコンを定期クリックすれば、検索条件やフィルターをリセットせずに一覧だけ更新できます。"
+      ],
+      [
+        "リロード後の連続マルチステップクリック",
+        "「更新してクリック」で複数ボタンを順番にクリック。ステップごとの待機時間（0 秒連続クリック対応）、回数上限、ワイルドカード一致、自動ループに対応します。"
+      ],
+      [
+        "Safari・アプリ内ブラウザ・Chrome / Edge 対応",
+        "iPhone・iPad・Mac ではアプリ内のブックマークと保存済みワークフロー、または Safari 機能拡張で実行可能。PC 向けに Chrome・Edge 拡張機能も提供しています。"
+      ]
+    ]
   },
   "ko": {
     "openImage": "원본 크기로 보기",
@@ -533,6 +677,22 @@
       [
         "실행 중 설정을 바꿀 수 있나요?",
         "현재 Safari 버전에서는 설정을 편집한 뒤 변경 사항을 적용할 수 있습니다. 요약에 현재 설정이 표시되며 중지를 누르면 종료됩니다."
+      ],
+      [
+        "iPhone이나 iPad의 Safari에서 웹페이지를 자동 새로고침하려면 어떻게 하나요?",
+        "App Store에서 앱을 설치한 뒤 설정 → 앱 → Safari → 확장 프로그램에서 Auto Refresh & Clicker를 켜고 웹사이트 접근을 허용하세요. Safari 주소창에서 확장 프로그램을 열어 간격을 입력하고 시작하면 됩니다."
+      ],
+      [
+        "새로고침 후 두 개 이상의 버튼을 순서대로 클릭할 수 있나요?",
+        "네. 새로고침 후 클릭에서 단계를 순서대로 추가하고 앞 단계에 클릭 제한을 지정하면 다음 버튼으로 넘어갑니다. 0초 대기로 연속 클릭하거나 완료 후 다시 새로고침해 반복할 수 있습니다."
+      ],
+      [
+        "페이지 필터를 잃지 않고 목록을 새로고침하려면 어떻게 하나요?",
+        "전체 새로고침 대신 반복 클릭 전용 모드를 선택하고 목록의 새로고침 아이콘을 직접 지정하면 필터를 유지한 채 목록만 갱신할 수 있습니다."
+      ],
+      [
+        "Chrome과 Microsoft Edge에서도 사용할 수 있나요?",
+        "네. App Store의 iPhone·iPad·Mac 앱 및 Safari 확장 프로그램과 함께 데스크톱용 Google Chrome 및 Microsoft Edge 확장 프로그램도 제공됩니다."
       ]
     ],
     "cta": "다음 새로고침은 자동으로.",
@@ -572,7 +732,27 @@
     "footerNav": "바닥글 탐색",
     "wildcardExample": "*다음*",
     "supportTitle": "지원",
-    "privacyPolicyTitle": "개인정보 처리방침"
+    "privacyPolicyTitle": "개인정보 처리방침",
+    "useCasesTitle": "주요 자동화 활용 사례",
+    "useCasesIntro": "iPhone·iPad·Mac의 Safari 및 앱 내 브라우저와 데스크톱 Chrome·Microsoft Edge에서 사용할 수 있습니다.",
+    "useCases": [
+      [
+        "실시간 대시보드 및 상태 모니터링",
+        "모니터링 보드, 주문 대기열, 재고 페이지, 티켓 목록을 일정한 초 단위 타이머로 자동 새로고침해 최신 상태를 유지합니다."
+      ],
+      [
+        "필터를 유지한 채 목록만 새로고침",
+        "반복 클릭 전용 모드로 페이지 내부의 새로고침 아이콘만 주기적으로 클릭해 검색어나 필터가 초기화되지 않도록 합니다."
+      ],
+      [
+        "새로고침 후 순차 다단계 클릭",
+        "새로고침 후 클릭 모드에서 여러 버튼을 순서대로 클릭하고, 단계별 대기 시간(0초 연속 클릭 포함), 클릭 횟수 제한, 와일드카드 매칭, 반복 루프를 설정할 수 있습니다."
+      ],
+      [
+        "Safari 앱·확장 프로그램 및 Chrome·Edge 지원",
+        "iPhone·iPad·Mac 앱에서 북마크와 저장된 워크플로를 실행하거나 Safari 탭에서 확장 프로그램을 사용하고, 데스크톱 Chrome·Edge 확장 프로그램도 이용할 수 있습니다."
+      ]
+    ]
   },
   "de-DE": {
     "openImage": "Aufnahme in voller Größe öffnen",
@@ -648,6 +828,22 @@
       [
         "Kann ich laufende Aufgaben ändern?",
         "In der aktuellen Safari-Version kannst du Einstellungen bearbeiten und Änderungen anwenden. Die Zusammenfassung zeigt die aktive Aufgabe. Mit „Stoppen“ beendest du sie."
+      ],
+      [
+        "Wie aktualisiere ich eine Webseite in Safari auf iPhone oder iPad automatisch?",
+        "Installieren Sie die App aus dem App Store, aktivieren Sie die Safari-Erweiterung unter Einstellungen → Apps → Safari → Erweiterungen, erlauben Sie den Website-Zugriff und starten Sie das Intervall direkt in Safari."
+      ],
+      [
+        "Kann ich nach einem Neuladen mehrere Schaltflächen nacheinander anklicken?",
+        "Ja. Fügen Sie in „Aktualisieren & Klicken“ mehrere Schritte hinzu, setzen Sie ein Klicklimit für frühere Schritte, nutzen Sie bei Bedarf 0 Sekunden Wartezeit und aktivieren Sie das erneute Laden in der Schleife."
+      ],
+      [
+        "Wie aktualisiere ich eine Liste, ohne gesetzte Filter zurückzusetzen?",
+        "Verwenden Sie „Nur wiederholt klicken“ und wählen Sie das Aktualisieren-Symbol innerhalb der Liste statt eines vollständigen Seiten-Reloads."
+      ],
+      [
+        "Funktioniert Auto Refresh & Clicker auch in Chrome und Microsoft Edge?",
+        "Ja. Neben der App für iPhone, iPad und Mac mit Safari-Erweiterung gibt es eine Desktop-Erweiterung für Google Chrome und Microsoft Edge."
       ]
     ],
     "cta": "Das nächste Neuladen? Automatisch.",
@@ -688,7 +884,27 @@
     "wildcardExample": "*Weiter*",
     "supportTitle": "Support",
     "privacyPolicyTitle": "Datenschutzerklärung",
-    "ipadCaption": "Safari im iPad-Simulator · Lokale Demoseite auf Deutsch"
+    "ipadCaption": "Safari im iPad-Simulator · Lokale Demoseite auf Deutsch",
+    "useCasesTitle": "Typische Automatisierungs-Workflows",
+    "useCasesIntro": "Entwickelt für echte Webseiten in Safari auf iPhone, iPad und Mac sowie für Desktop-Chrome und Microsoft Edge.",
+    "useCases": [
+      [
+        "Live-Dashboards und Statusmonitore",
+        "Aktualisieren Sie Monitoring-Boards, Bestelllisten, Bestände oder Ticket-Warteschlangen im festen Sekundentakt ohne manuelles Neuladen."
+      ],
+      [
+        "Gefilterte Listen ohne Filterverlust",
+        "Mit „Nur wiederholt klicken“ tippen Sie regelmäßig auf das interne Aktualisieren-Symbol der Liste, während Suchbegriffe und Filter erhalten bleiben."
+      ],
+      [
+        "Mehrstufige Klickfolgen nach dem Neuladen",
+        "In „Aktualisieren & Klicken“ führen Sie mehrere Klickschritte in fester Reihenfolge aus – mit Wartezeit pro Schritt (auch 0 s), Klicklimit, Platzhaltern und Endlosschleife."
+      ],
+      [
+        "Safari-App, Safari-Erweiterung, Chrome und Edge",
+        "Nutzen Sie gespeicherte Lesezeichen und Workflows in der iPhone-, iPad- und Mac-App, direkt in Safari-Tabs oder als Desktop-Erweiterung für Chrome und Microsoft Edge."
+      ]
+    ]
   },
   "fr-FR": {
     "openImage": "Ouvrir la capture en taille réelle",
@@ -764,6 +980,22 @@
       [
         "Puis-je modifier une tâche en cours ?",
         "La version Safari actuelle permet de modifier la configuration puis d’appliquer les changements. Le résumé affiche la tâche active. Choisissez Arrêter pour la terminer."
+      ],
+      [
+        "Comment actualiser automatiquement une page dans Safari sur iPhone ou iPad ?",
+        "Installez l’app depuis l’App Store, activez l’extension dans Réglages → Apps → Safari → Extensions, autorisez l’accès au site puis ouvrez l’extension depuis la barre Safari pour définir l’intervalle."
+      ],
+      [
+        "Puis-je cliquer sur deux boutons ou plus à la suite après une actualisation ?",
+        "Oui. Dans « Actualiser et cliquer », ajoutez plusieurs étapes dans l’ordre avec une limite de clics sur les étapes précédentes, un délai de 0 s si besoin, puis activez la répétition en boucle."
+      ],
+      [
+        "Comment rafraîchir une liste sans perdre les filtres actifs ?",
+        "Choisissez « Clic répété uniquement » et sélectionnez le bouton d’actualisation propre à la liste plutôt qu’un rechargement complet de la page."
+      ],
+      [
+        "Auto Refresh & Clicker fonctionne-t-il sur Chrome et Microsoft Edge ?",
+        "Oui. En plus de l’app iPhone, iPad et Mac avec extension Safari sur l’App Store, une extension desktop est disponible pour Google Chrome et Microsoft Edge."
       ]
     ],
     "cta": "La prochaine actualisation sera automatique.",
@@ -803,7 +1035,27 @@
     "footerNav": "Navigation de pied de page",
     "wildcardExample": "*Suivant*",
     "supportTitle": "Support",
-    "privacyPolicyTitle": "Politique de confidentialité"
+    "privacyPolicyTitle": "Politique de confidentialité",
+    "useCasesTitle": "Scénarios d’automatisation courants",
+    "useCasesIntro": "Conçu pour Safari sur iPhone, iPad et Mac ainsi que pour Google Chrome et Microsoft Edge sur ordinateur.",
+    "useCases": [
+      [
+        "Tableaux de bord et suivi en direct",
+        "Actualisez automatiquement vos tableaux de supervision, files de commandes, stocks ou tickets selon un compte à rebours précis."
+      ],
+      [
+        "Listes filtrées sans perdre les filtres",
+        "Utilisez « Clic répété uniquement » pour cliquer sur l’icône d’actualisation interne d’une liste sans recharger toute la page ni réinitialiser vos filtres."
+      ],
+      [
+        "Séquences de clics en plusieurs étapes",
+        "Dans « Actualiser et cliquer », rechargez puis enchaînez plusieurs boutons dans l’ordre avec délai par étape (y compris 0 s), limite de clics, jokers et boucle continue."
+      ],
+      [
+        "Safari, application Apple, Chrome et Edge",
+        "Exécutez vos workflows enregistrés dans l’app iPhone, iPad et Mac, directement dans les onglets Safari, ou via l’extension desktop pour Chrome et Microsoft Edge."
+      ]
+    ]
   },
   "es-ES": {
     "openImage": "Abrir captura a tamaño completo",
@@ -879,6 +1131,22 @@
       [
         "¿Puedo modificar una tarea en ejecución?",
         "En la versión actual de Safari, edita la configuración y aplica los cambios. El resumen muestra la tarea activa. Pulsa Detener para finalizarla."
+      ],
+      [
+        "¿Cómo actualizar automáticamente una página en Safari en iPhone o iPad?",
+        "Instala la app desde el App Store, activa la extensión en Ajustes → Apps → Safari → Extensiones, concede permiso al sitio y ábrela desde Safari para fijar el intervalo y pulsar Iniciar."
+      ],
+      [
+        "¿Puedo pulsar dos o más botones en orden tras recargar la página?",
+        "Sí. En «Actualizar y hacer clic», añade varios pasos con límite de clics en los anteriores, usa 0 segundos de espera para clics seguidos y activa la opción de recargar y repetir."
+      ],
+      [
+        "¿Cómo actualizo una lista sin restablecer los filtros de la página?",
+        "Usa «Solo clic repetido» y selecciona el botón de recarga propio de la lista en lugar de recargar todo el documento."
+      ],
+      [
+        "¿Funciona Auto Refresh & Clicker en Chrome y Microsoft Edge?",
+        "Sí. Además de la app para iPhone, iPad y Mac con extensión de Safari en el App Store, ofrece extensión de escritorio para Google Chrome y Microsoft Edge."
       ]
     ],
     "cta": "Haz automática la próxima actualización.",
@@ -918,7 +1186,27 @@
     "footerNav": "Navegación del pie de página",
     "wildcardExample": "*Siguiente*",
     "supportTitle": "Soporte",
-    "privacyPolicyTitle": "Política de privacidad"
+    "privacyPolicyTitle": "Política de privacidad",
+    "useCasesTitle": "Flujos de automatización habituales",
+    "useCasesIntro": "Pensado para Safari en iPhone, iPad y Mac, además de Google Chrome y Microsoft Edge en escritorio.",
+    "useCases": [
+      [
+        "Paneles en vivo y supervisión de estado",
+        "Recarga automáticamente paneles de control, colas de pedidos, inventario o tickets con un temporizador exacto en segundos."
+      ],
+      [
+        "Listas con filtros sin perder la selección",
+        "Usa «Solo clic repetido» para pulsar el icono de actualización propio de la lista sin recargar toda la página ni borrar los filtros."
+      ],
+      [
+        "Secuencias ordenadas de varios clics",
+        "En «Actualizar y hacer clic», recarga primero y ejecuta varios pasos en orden con espera por paso (incluso 0 s), límite de clics, comodines y bucle continuo."
+      ],
+      [
+        "App y extensión de Safari, Chrome y Edge",
+        "Ejecuta flujos guardados y marcadores en la app de iPhone, iPad y Mac, directamente en pestañas de Safari o con la extensión de Chrome y Microsoft Edge."
+      ]
+    ]
   },
   "pt-PT": {
     "openImage": "Abrir captura no tamanho original",
@@ -994,6 +1282,22 @@
       [
         "Posso alterar uma tarefa em execução?",
         "Na versão atual para Safari, edite a configuração e aplique as alterações. O resumo apresenta a tarefa ativa. Escolha Parar para terminar."
+      ],
+      [
+        "Como atualizar automaticamente uma página no Safari no iPhone ou iPad?",
+        "Instale a app na App Store, ative a extensão em Definições → Apps → Safari → Extensões, autorize o acesso ao site e inicie o temporizador na barra do Safari."
+      ],
+      [
+        "Posso clicar em dois ou mais botões em sequência após atualizar?",
+        "Sim. Em «Atualizar e clicar», adicione vários passos ordenados com limite de cliques nos anteriores, use 0 segundos de espera para cliques seguidos e ative a repetição com recarregamento."
+      ],
+      [
+        "Como atualizar uma lista sem repor os filtros da página?",
+        "Use «Apenas clique repetido» e selecione o próprio botão de atualização da lista para atualizar os dados sem recarregar toda a página."
+      ],
+      [
+        "O Auto Refresh & Clicker funciona no Chrome e no Microsoft Edge?",
+        "Sim. Além da app para iPhone, iPad e Mac com extensão Safari na App Store, está disponível uma extensão para Google Chrome e Microsoft Edge."
       ]
     ],
     "cta": "Torne automática a próxima atualização.",
@@ -1033,7 +1337,27 @@
     "footerNav": "Navegação do rodapé",
     "wildcardExample": "*Seguinte*",
     "supportTitle": "Suporte",
-    "privacyPolicyTitle": "Política de Privacidade"
+    "privacyPolicyTitle": "Política de Privacidade",
+    "useCasesTitle": "Fluxos de automatização comuns",
+    "useCasesIntro": "Criado para páginas reais no Safari para iPhone, iPad e Mac, bem como Chrome e Microsoft Edge no computador.",
+    "useCases": [
+      [
+        "Painéis em tempo real e monitorização",
+        "Atualize automaticamente painéis de estado, filas de encomendas, inventário ou pedidos de suporte num intervalo fixo em segundos."
+      ],
+      [
+        "Listas filtradas sem perder os filtros",
+        "Use «Apenas clique repetido» para clicar no ícone de atualização interno da lista, mantendo filtros e pesquisa intactos."
+      ],
+      [
+        "Sequências ordenadas de vários cliques",
+        "Em «Atualizar e clicar», recarregue primeiro e execute vários cliques por ordem, com espera por passo (incluindo 0 s), limite de cliques, curingas e repetição contínua."
+      ],
+      [
+        "Safari, app Apple, Chrome e Edge",
+        "Execute fluxos guardados na app para iPhone, iPad e Mac, diretamente em separadores do Safari ou na extensão de computador para Chrome e Microsoft Edge."
+      ]
+    ]
   },
   "ar-SA": {
     "openImage": "افتح اللقطة بالحجم الكامل",
@@ -1109,6 +1433,22 @@
       [
         "هل يمكن تعديل المهمة أثناء التشغيل؟",
         "في إصدار Safari الحالي، عدّل الإعدادات ثم طبّق التغييرات. يعرض الملخص المهمة النشطة. اختر إيقاف لإنهائها."
+      ],
+      [
+        "كيف أحدّث صفحة ويب تلقائياً في Safari على iPhone أو iPad؟",
+        "ثبّت التطبيق من App Store ثم فعّل الإضافة من الإعدادات ← التطبيقات ← Safari ← الملحقات واسمح بالوصول إلى الموقع، ثم افتح الإضافة من شريط Safari واضبط الفاصل الزمني."
+      ],
+      [
+        "هل يمكنني النقر على زرين أو أكثر بالتتابع بعد تحديث الصفحة؟",
+        "نعم. في «التحديث والنقر» أضف عدة خطوات بالترتيب مع تحديد عدد النقرات للخطوات السابقة، ويمكنك ضبط الانتظار على 0 ثانية للنقر المتتالي وتفعيل إعادة التحميل والتكرار."
+      ],
+      [
+        "كيف أحدّث قائمة طلبات دون إعادة ضبط الفلاتر؟",
+        "اختر «النقر المتكرر فقط» وحدد أيقونة التحديث الخاصة بالقائمة نفسها بدلاً من إعادة تحميل الصفحة بالكامل."
+      ],
+      [
+        "هل يعمل Auto Refresh & Clicker على Chrome وMicrosoft Edge؟",
+        "نعم. إلى جانب تطبيق iPhone وiPad وMac وإضافة Safari على App Store، تتوفر إضافة لمتصفحي Google Chrome وMicrosoft Edge."
       ]
     ],
     "cta": "اجعل التحديث القادم تلقائيًا.",
@@ -1148,7 +1488,27 @@
     "footerNav": "التنقل في تذييل الصفحة",
     "wildcardExample": "*التالي*",
     "supportTitle": "الدعم",
-    "privacyPolicyTitle": "سياسة الخصوصية"
+    "privacyPolicyTitle": "سياسة الخصوصية",
+    "useCasesTitle": "حالات استخدام شائعة للأتمتة",
+    "useCasesIntro": "مصمم لصفحات الويب الفعلية في Safari على iPhone وiPad وMac وكذلك Chrome وMicrosoft Edge على سطح المكتب.",
+    "useCases": [
+      [
+        "لوحات المتابعة ومراقبة الحالة المباشرة",
+        "حدّث لوحات المراقبة وقوائم الطلبات والمخزون وتذاكر الدعم تلقائياً وفق عدّاد ثابت بالثواني دون إعادة تحميل يدوية."
+      ],
+      [
+        "تحديث القوائم دون فقدان الفلاتر",
+        "استخدم وضع «النقر المتكرر فقط» للنقر على زر التحديث داخل القائمة مع الحفاظ على عوامل التصفية والبحث كما هي."
+      ],
+      [
+        "تسلسل نقرات متعدد الخطوات بعد التحديث",
+        "في وضع «التحديث والنقر»، أعد التحميل أولاً ثم نفّذ النقرات بالترتيب مع انتظار لكل خطوة (بما في ذلك 0 ثانية)، وحدود النقر، وأحرف البدل، والتكرار المستمر."
+      ],
+      [
+        "تطبيق وإضافة Safari إضافة إلى Chrome وEdge",
+        "شغّل المسارات المحفوظة داخل تطبيق iPhone وiPad وMac، أو مباشرة في تبويبات Safari، أو عبر إضافة سطح المكتب لمتصفحي Chrome وMicrosoft Edge."
+      ]
+    ]
   },
   "hi": {
     "openImage": "पूरी तस्वीर खोलें",
@@ -1224,6 +1584,22 @@
       [
         "चलते काम की सेटिंग बदल सकते हैं?",
         "Safari एक्सटेंशन में सेटिंग बदलकर «बदलाव लागू करें» चुनें। मौजूदा काम का सारांश देखें। काम खत्म करने के लिए «रोकें» चुनें।"
+      ],
+      [
+        "iPhone या iPad पर Safari में वेबपेज ऑटो-रिफ्रेश कैसे करें?",
+        "App Store से ऐप इंस्टॉल करें, Settings → Apps → Safari → Extensions में एक्सटेंशन चालू कर वेबसाइट अनुमति दें, फिर Safari से अंतराल चुनकर शुरू करें।"
+      ],
+      [
+        "क्या पेज रिफ्रेश के बाद दो या अधिक बटन क्रम से क्लिक किए जा सकते हैं?",
+        "हाँ। “रिफ्रेश और क्लिक” में क्रम से कई चरण जोड़ें, पहले चरणों पर क्लिक सीमा लगाएँ, लगातार क्लिक के लिए 0 सेकंड प्रतीक्षा चुनें और पुनः लोड कर दोहराना चालू करें।"
+      ],
+      [
+        "पेज फ़िल्टर रीसेट किए बिना ऑर्डर सूची कैसे रिफ्रेश करें?",
+        "पूरा पेज रिफ्रेश करने के बजाय “केवल दोहराया क्लिक” चुनें और सूची के अपने रिफ्रेश आइकन को सीधे चुनकर अंतराल सेट करें।"
+      ],
+      [
+        "क्या यह Chrome और Microsoft Edge पर भी काम करता है?",
+        "हाँ। App Store पर iPhone, iPad और Mac ऐप व Safari एक्सटेंशन के साथ डेस्कटॉप Chrome और Microsoft Edge के लिए भी एक्सटेंशन उपलब्ध है।"
       ]
     ],
     "cta": "अगला रीफ़्रेश अपने आप होने दें",
@@ -1264,7 +1640,27 @@
     "wildcardExample": "*अगला*",
     "supportTitle": "सहायता",
     "privacyPolicyTitle": "निजता नीति",
-    "ipadCaption": "iPad सिम्युलेटर पर Safari · हिन्दी में स्थानीय डेमो पेज"
+    "ipadCaption": "iPad सिम्युलेटर पर Safari · हिन्दी में स्थानीय डेमो पेज",
+    "useCasesTitle": "सामान्य ऑटोमेशन उपयोग",
+    "useCasesIntro": "iPhone, iPad और Mac पर Safari तथा इन-ऐप ब्राउज़र के साथ डेस्कटॉप Chrome और Microsoft Edge के लिए बनाया गया।",
+    "useCases": [
+      [
+        "लाइव डैशबोर्ड और स्टेटस मॉनिटरिंग",
+        "मॉनिटरिंग बोर्ड, ऑर्डर कतार, इन्वेंटरी और टिकट टेबल को तय सेकंड के काउंटडाउन पर ऑटो-रिफ्रेश करें।"
+      ],
+      [
+        "फ़िल्टर खोए बिना सूची अपडेट करें",
+        "“केवल दोहराया क्लिक” से पेज के अपने रिफ्रेश आइकन पर समय-समय पर क्लिक करें ताकि खोज और फ़िल्टर बने रहें।"
+      ],
+      [
+        "रिफ्रेश के बाद क्रमबद्ध मल्टी-स्टेप क्लिक",
+        "“रिफ्रेश और क्लिक” में पहले पेज लोड करें और फिर क्रम से कई बटन क्लिक करें—हर चरण की प्रतीक्षा (0 सेकंड सहित), क्लिक सीमा, वाइल्डकार्ड और लूप के साथ।"
+      ],
+      [
+        "Safari ऐप व एक्सटेंशन, और Chrome व Edge",
+        "iPhone, iPad और Mac ऐप में सहेजे गए वर्कफ़्लो चलाएँ, Safari टैब में एक्सटेंशन उपयोग करें, या डेस्कटॉप Chrome और Microsoft Edge एक्सटेंशन इंस्टॉल करें।"
+      ]
+    ]
   },
   "ru": {
     "openImage": "Открыть снимок в полном размере",
@@ -1340,6 +1736,22 @@
       [
         "Можно ли изменить задачу на ходу?",
         "Измените настройки в расширении Safari и нажмите «Применить изменения». Текущие параметры видны в сводке. Чтобы завершить задачу, нажмите «Остановить»."
+      ],
+      [
+        "Как автоматически обновлять страницу в Safari на iPhone или iPad?",
+        "Установите приложение из App Store, включите расширение в Настройки → Приложения → Safari → Расширения, разрешите доступ к сайту и запустите интервал прямо из Safari."
+      ],
+      [
+        "Можно ли нажимать две или более кнопки по очереди после обновления?",
+        "Да. В режиме «Обновление и клик» добавьте шаги по порядку, задайте лимит кликов для предыдущих шагов, при необходимости укажите ожидание 0 с и включите повтор с перезагрузкой."
+      ],
+      [
+        "Как обновлять список без сброса выбранных фильтров?",
+        "Переключитесь на «Только повторные клики» и выберите собственную кнопку обновления списка вместо полной перезагрузки страницы."
+      ],
+      [
+        "Работает ли Auto Refresh & Clicker в Chrome и Microsoft Edge?",
+        "Да. Помимо приложения для iPhone, iPad и Mac с расширением Safari в App Store, доступно расширение для Google Chrome и Microsoft Edge."
       ]
     ],
     "cta": "Пусть страница обновится сама",
@@ -1380,7 +1792,27 @@
     "wildcardExample": "*Далее*",
     "supportTitle": "Поддержка",
     "privacyPolicyTitle": "Политика конфиденциальности",
-    "ipadCaption": "Safari в симуляторе iPad · Локальная демостраница на русском языке"
+    "ipadCaption": "Safari в симуляторе iPad · Локальная демостраница на русском языке",
+    "useCasesTitle": "Частые сценарии автоматизации",
+    "useCasesIntro": "Создано для реальных веб-страниц в Safari на iPhone, iPad и Mac, а также в Chrome и Microsoft Edge на компьютере.",
+    "useCases": [
+      [
+        "Живые дашборды и мониторинг статуса",
+        "Автоматически обновляйте панели мониторинга, очереди заказов, остатки и таблицы тикетов по точному таймеру в секундах."
+      ],
+      [
+        "Списки с фильтрами без сброса состояния",
+        "Используйте «Только повторные клики», чтобы нажимать встроенную кнопку обновления списка, сохраняя фильтры и поиск."
+      ],
+      [
+        "Последовательные многошаговые клики после обновления",
+        "В режиме «Обновление и клик» сначала перезагружается страница, затем по очереди выполняются клики с паузой (включая 0 с), лимитом нажатий, подстановкой * и циклом."
+      ],
+      [
+        "Safari, приложение Apple, Chrome и Edge",
+        "Запускайте сохранённые сценарии в приложении для iPhone, iPad и Mac, прямо во вкладках Safari или в расширении для Chrome и Microsoft Edge."
+      ]
+    ]
   },
   "nl-NL": {
     "openImage": "Volledige schermafbeelding openen",
@@ -1456,6 +1888,22 @@
       [
         "Kan ik een taak aanpassen terwijl deze loopt?",
         "In de huidige Safari-versie pas je de instellingen aan en kies je Wijzigingen toepassen. Het overzicht toont de actieve taak. Kies Stop om te beëindigen."
+      ],
+      [
+        "Hoe vernieuw ik automatisch een webpagina in Safari op iPhone of iPad?",
+        "Installeer de app uit de App Store, schakel de extensie in via Instellingen → Apps → Safari → Extensies, geef websitetoegang en start het interval in Safari."
+      ],
+      [
+        "Kan ik na het vernieuwen twee of meer knoppen achter elkaar klikken?",
+        "Ja. Voeg in «Vernieuwen en klikken» meerdere stappen in volgorde toe met een kliklimiet voor eerdere stappen, gebruik zo nodig 0 seconden wachttijd en schakel herladen en herhalen in."
+      ],
+      [
+        "Hoe ververs ik een bestellijst zonder filters kwijt te raken?",
+        "Gebruik «Alleen herhaald klikken» en selecteer de eigen vernieuwknop van de lijst in plaats van de hele pagina te herladen."
+      ],
+      [
+        "Werkt Auto Refresh & Clicker ook in Chrome en Microsoft Edge?",
+        "Ja. Naast de iPhone-, iPad- en Mac-app met Safari-extensie in de App Store is er een desktopextensie voor Google Chrome en Microsoft Edge."
       ]
     ],
     "cta": "Laat de volgende vernieuwing automatisch gaan.",
@@ -1496,7 +1944,27 @@
     "footerNav": "Voettekstnavigatie",
     "wildcardExample": "*Volgende*",
     "supportTitle": "Support",
-    "privacyPolicyTitle": "Privacybeleid"
+    "privacyPolicyTitle": "Privacybeleid",
+    "useCasesTitle": "Veelgebruikte automatiseringsworkflows",
+    "useCasesIntro": "Gemaakt voor echte webpagina’s in Safari op iPhone, iPad en Mac, én voor Chrome en Microsoft Edge op desktop.",
+    "useCases": [
+      [
+        "Live dashboards en statusoverzichten",
+        "Ververs monitoringschermen, wachtrijen, voorraadpagina’s en ticketlijsten automatisch op een vaste afteltimer."
+      ],
+      [
+        "Gefilterde lijsten zonder filterverlies",
+        "Gebruik «Alleen herhaald klikken» om op het vernieuwpictogram van de lijst te klikken zonder de hele pagina te herladen of filters te wissen."
+      ],
+      [
+        "Meerstaps klikreeksen na vernieuwen",
+        "Herlaad in «Vernieuwen en klikken» eerst de pagina en voer daarna klikken in volgorde uit—met wachttijd per stap (ook 0 s), kliklimiet, jokertekens en herhaallus."
+      ],
+      [
+        "Safari-app, Safari-extensie, Chrome en Edge",
+        "Voer opgeslagen workflows uit in de iPhone-, iPad- en Mac-app, rechtstreeks in Safari-tabbladen of met de desktopextensie voor Chrome en Microsoft Edge."
+      ]
+    ]
   },
   "tr": {
     "openImage": "Tam boyutlu yakalamayı aç",
@@ -1572,6 +2040,22 @@
       [
         "Çalışan bir görevi değiştirebilir miyim?",
         "Güncel Safari sürümünde ayarları düzenleyip Değişiklikleri uygula’yı seçin. Özet alanı etkin görevi gösterir. Sonlandırmak için Durdur’u seçin."
+      ],
+      [
+        "iPhone veya iPad’de Safari’de bir web sayfasını otomatik nasıl yenilerim?",
+        "Uygulamayı App Store’dan yükleyin, Ayarlar → Uygulamalar → Safari → Genişletmeler bölümünden uzantıyı açıp site izni verin ve Safari içinden süreyi ayarlayıp başlatın."
+      ],
+      [
+        "Sayfa yenilendikten sonra iki veya daha fazla düğmeye sırayla tıklayabilir miyim?",
+        "Evet. «Yenile ve tıkla» modunda adımları sırayla ekleyin, önceki adımlara tıklama sınırı koyun, art arda tıklama için 0 saniye bekleme kullanın ve yeniden yükleyip tekrarlama seçeneğini açın."
+      ],
+      [
+        "Sayfa filtrelerini sıfırlamadan bir listeyi nasıl yenilerim?",
+        "Tam sayfa yenileme yerine «Yalnızca tekrarlı tıklama» modunu seçip listenin kendi yenileme düğmesini veya simgesini hedefleyin."
+      ],
+      [
+        "Auto Refresh & Clicker, Chrome ve Microsoft Edge’de de çalışır mı?",
+        "Evet. App Store’daki iPhone, iPad ve Mac uygulaması ile Safari uzantısına ek olarak masaüstü Google Chrome ve Microsoft Edge uzantısı da sunulur."
       ]
     ],
     "cta": "Bir sonraki yenilemeyi otomatikleştirin.",
@@ -1612,6 +2096,26 @@
     "footerNav": "Alt bilgi gezinmesi",
     "wildcardExample": "*Sonraki*",
     "supportTitle": "Destek",
-    "privacyPolicyTitle": "Gizlilik Politikası"
+    "privacyPolicyTitle": "Gizlilik Politikası",
+    "useCasesTitle": "Yaygın otomasyon senaryoları",
+    "useCasesIntro": "iPhone, iPad ve Mac’te Safari ve uygulama içi tarayıcının yanı sıra masaüstü Chrome ve Microsoft Edge için tasarlandı.",
+    "useCases": [
+      [
+        "Canlı panolar ve durum izleme",
+        "İzleme panolarını, sipariş kuyruklarını, stok sayfalarını ve destek listelerini sabit saniye aralığıyla otomatik yenileyin."
+      ],
+      [
+        "Filtreleri kaybetmeden liste yenileme",
+        "«Yalnızca tekrarlı tıklama» ile sayfanın kendi yenileme simgesine tıklayarak arama ve filtre ayarlarınızı koruyun."
+      ],
+      [
+        "Yenileme sonrası sıralı çok adımlı tıklama",
+        "«Yenile ve tıkla» modunda önce sayfayı yenileyin, ardından adım başına bekleme (0 sn dahil), tıklama sınırı, joker karakter ve sürekli döngüyle sırayla tıklayın."
+      ],
+      [
+        "Safari uygulaması, Safari uzantısı, Chrome ve Edge",
+        "iPhone, iPad ve Mac uygulamasında kayıtlı iş akışlarını çalıştırın, Safari sekmelerinde uzantıyı kullanın veya masaüstü Chrome ve Microsoft Edge uzantısını kurun."
+      ]
+    ]
   }
 }
