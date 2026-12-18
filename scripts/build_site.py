@@ -18,9 +18,10 @@ DEMO = json.loads((ROOT / 'preview_demo/repeat-copy.json').read_text())
 SCENES = ('02-auto-refresh', '01-refresh-click', '04-repeat-click')
 GUIDE_IDS = ('auto-refresh', 'refresh-click', 'repeat-click')
 APP_STORE = 'https://apps.apple.com/app/id6502815806'
+ASC_PROVIDER_TOKEN = '117873208'
 CHROME_STORE = 'https://chromewebstore.google.com/detail/auto-refresh-clicker/npnkajomnfmgoakdnjcafbnmcgfkgghc'
 ORIGIN = 'https://auto-rc.luopeike.com'
-SOFTWARE_VERSION = '2.0.7'
+SOFTWARE_VERSION = '2.0.8'
 SUPPORT_EMAIL = 'cameoshell09@gmail.com'
 PAGES = ('index', 'help', 'support', 'privacy-policy')
 ARROW = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"></path></svg>'
@@ -101,8 +102,12 @@ def import_captures(directory):
     }, ensure_ascii=False, indent=2) + '\n')
 
 
-def stores(c):
-    return f'''<div class="actions store-actions"><a class="button button-primary" href="{APP_STORE}" aria-label="{e(c['store'])}"><span>App Store</span>{ARROW}</a><a class="button button-secondary" href="{CHROME_STORE}" aria-label="{e(c['chrome'])}"><span>Chrome Web Store</span>{ARROW}</a></div>'''
+def app_store_url(campaign):
+    return f'https://apps.apple.com/app/apple-store/id6502815806?pt={ASC_PROVIDER_TOKEN}&ct={campaign}&mt=8'
+
+
+def stores(c, campaign='website_hero'):
+    return f'''<div class="actions store-actions"><a class="button button-primary" href="{app_store_url(campaign)}" aria-label="{e(c['store'])}"><span>App Store</span>{ARROW}</a><a class="button button-secondary" href="{CHROME_STORE}" aria-label="{e(c['chrome'])}"><span>Chrome Web Store</span>{ARROW}</a></div>'''
 
 
 def setup(c, guide=True, link_prefix=''):
@@ -153,7 +158,7 @@ def help_page(c, h, locale, prefix, link_prefix=''):
             f'<section class="section" id="enable" aria-labelledby="enable-title"><h2 id="enable-title">{e(h["enable"])}</h2><div class="platform-guides">{platforms}</div></section>'
             + ''.join(tutorials)
             + f'<section class="section" id="troubleshooting" aria-labelledby="troubleshooting-title"><h2 id="troubleshooting-title">{e(h["troubleshooting"])}</h2><div class="faq-list">{issues}</div></section>'
-            f'<section class="section help-contact" id="contact" aria-labelledby="contact-title"><h2 id="contact-title">{e(h["contactTitle"])}</h2><p>{e(h["contactBody"])}</p><a class="text-link" href="{link_prefix}support">{e(h["contactLink"])}{ARROW}</a></section></main>')
+            f'<section class="section help-contact" id="contact" aria-labelledby="contact-title"><h2 id="contact-title">{e(h["contactTitle"])}</h2><p>{e(h["contactBody"])}</p>{stores(c, "website_help")}<a class="text-link" href="{link_prefix}support">{e(h["contactLink"])}{ARROW}</a></section></main>')
 
 
 def order_demo(c, locale):
@@ -293,7 +298,7 @@ def support_page(c, h, document, link_prefix):
     purchase = re.findall(r'<article>.*?</article>', section, flags=re.S)[1]
     workflow_steps = ''.join(f'<li>{e(step)}</li>' for step in h['workflowSteps'])
     return (f'<main id="main-content" class="content-page"><h1>{e(c["supportTitle"])}</h1>'
-            f'<p class="lead small">{e(h["supportDescription"])}</p>{stores(c)}'
+            f'<p class="lead small">{e(h["supportDescription"])}</p>{stores(c, "website_support")}'
             f'<p><a class="text-link" href="mailto:{SUPPORT_EMAIL}">{SUPPORT_EMAIL}</a></p>'
             f'<section class="section support-list">'
             f'<article><h2>{e(c["workflowTitle"])}</h2><ol>{workflow_steps}</ol>'
@@ -338,8 +343,8 @@ def build_page(path, locale, page, assets):
     privacy_label = c['nav']['privacy-policy']
     if page == 'index':
         headline = e(c['demo']['heading']).replace('，', '，<wbr>') if locale in ('zh-Hans', 'zh-Hant') else e(c['demo']['heading'])
-        main = f'''<main id="main-content" class="landing"><section class="opening" aria-labelledby="hero-title"><div class="opening-copy"><h1 id="hero-title">{headline}</h1><p class="lead">{e(c['intro'])}</p></div><div class="opening-actions">{stores(c)}<p class="hero-note">{e(c['ctaText'])}</p><a class="text-link" href="#workflows">{e(c['jump'])}{ARROW}</a></div>{order_demo(c, locale)}</section>
-          {workflow_section(c, locale, prefix, link_prefix)}{showcase(c, h, locale, prefix, assets, link_prefix)}{setup(c, link_prefix=link_prefix)}<section class="section privacy-section"><h2>{e(c['privacyTitle'])}</h2><div><p>{e(c['privacyText'])}</p><a class="text-link" href="{link_prefix}privacy-policy">{e(privacy_label)}{ARROW}</a></div></section>{faq(c)}<section class="section closing"><div><h2>{e(c['cta'])}</h2></div><div>{stores(c)}<p class="capture-caption">{e(c['priceNote'])}</p></div></section></main>'''
+        main = f'''<main id="main-content" class="landing"><section class="opening" aria-labelledby="hero-title"><div class="opening-copy"><h1 id="hero-title">{headline}</h1><p class="lead">{e(c['intro'])}</p></div><div class="opening-actions">{stores(c, 'website_hero')}<p class="hero-note">{e(c['ctaText'])}</p><a class="text-link" href="#workflows">{e(c['jump'])}{ARROW}</a></div>{order_demo(c, locale)}</section>
+          {workflow_section(c, locale, prefix, link_prefix)}{showcase(c, h, locale, prefix, assets, link_prefix)}{setup(c, link_prefix=link_prefix)}<section class="section privacy-section"><h2>{e(c['privacyTitle'])}</h2><div><p>{e(c['privacyText'])}</p><a class="text-link" href="{link_prefix}privacy-policy">{e(privacy_label)}{ARROW}</a></div></section>{faq(c)}<section class="section closing"><div><h2>{e(c['cta'])}</h2></div><div>{stores(c, 'website_closing')}<p class="capture-caption">{e(c['priceNote'])}</p></div></section></main>'''
     elif page == 'help':
         main = help_page(c, h, locale, prefix, link_prefix)
     elif page == 'support':
